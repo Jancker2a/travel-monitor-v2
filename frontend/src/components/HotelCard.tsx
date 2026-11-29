@@ -220,7 +220,7 @@ export const HotelCard: React.FC<Props> = ({
             onToggleWatchlist(hotel);
           }}
           title={isWatched ? "Удалить из избранного" : "Добавить в избранное"}
-          className={`absolute top-2.5 right-2.5 w-9 h-9 rounded-xl flex items-center justify-center backdrop-blur-md transition-all shadow-md cursor-pointer ${
+          className={`absolute top-2.5 right-2.5 w-11 h-11 min-w-[44px] min-h-[44px] rounded-xl flex items-center justify-center backdrop-blur-md transition-all shadow-md cursor-pointer ${
             isWatched
               ? "bg-amber-500 text-white ring-2 ring-white scale-105"
               : "bg-white/85 text-slate-700 hover:bg-white hover:text-amber-500 hover:scale-105"
@@ -310,11 +310,11 @@ export const HotelCard: React.FC<Props> = ({
           </div>
 
           {/* Hopper Verdict Advice Pill */}
-          <div className="mt-2.5 p-2 rounded-xl bg-slate-50/90 border border-slate-200/70 flex items-center justify-between gap-2">
+          <div className="mt-2.5 p-2 rounded-xl bg-slate-50/90 border border-slate-200/70 flex items-start sm:items-center justify-between gap-2 min-w-0">
             <div className="flex items-center gap-1.5 shrink-0">
               {forecastPill}
             </div>
-            <p className="text-[11.5px] text-slate-600 truncate font-semibold">
+            <p className="text-[11.5px] text-slate-600 line-clamp-2 sm:truncate font-semibold min-w-0 flex-1 text-right sm:text-left">
               {intelligence.recommendation || "Следите за обновлениями цены"}
             </p>
           </div>
@@ -398,7 +398,7 @@ export const HotelCard: React.FC<Props> = ({
                 e.stopPropagation();
                 onOpenPassport(hotel.hotel_id);
               }}
-              className="flex-1 py-2.5 px-3 rounded-xl text-xs font-black text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 shadow-2xs hover:shadow-xs transition-all flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer active:scale-98"
+              className="flex-1 min-h-[44px] py-2.5 px-3 rounded-xl text-xs font-black text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 shadow-2xs hover:shadow-xs transition-all flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer active:scale-98"
               title="Открыть AI Паспорт отеля"
             >
               <FileText className="w-3.5 h-3.5 shrink-0" />
@@ -411,7 +411,7 @@ export const HotelCard: React.FC<Props> = ({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={(e) => e.stopPropagation()}
-                className="flex-1 py-2.5 px-3 rounded-xl text-xs font-black text-white bg-blue-600 hover:bg-blue-700 shadow-sm hover:shadow transition-all flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer active:scale-98"
+                className="flex-1 min-h-[44px] py-2.5 px-3 rounded-xl text-xs font-black text-white bg-blue-600 hover:bg-blue-700 shadow-sm hover:shadow transition-all flex items-center justify-center gap-1.5 whitespace-nowrap cursor-pointer active:scale-98"
                 title="Открыть предложение на Fly.pl"
               >
                 <span>На Fly.pl</span>
@@ -421,7 +421,7 @@ export const HotelCard: React.FC<Props> = ({
               <button
                 type="button"
                 disabled
-                className="flex-1 py-2.5 px-3 rounded-xl text-xs font-black text-slate-400 bg-slate-100 border border-slate-200 cursor-not-allowed text-center whitespace-nowrap"
+                className="flex-1 min-h-[44px] py-2.5 px-3 rounded-xl text-xs font-black text-slate-400 bg-slate-100 border border-slate-200 cursor-not-allowed text-center whitespace-nowrap"
               >
                 Нет ссылки
               </button>

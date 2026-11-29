@@ -1,7 +1,9 @@
 import React from "react";
-import { ExternalLink, Star, ArrowUpDown, ArrowUp, ArrowDown, Bell } from "lucide-react";
+import { ExternalLink, Star, ArrowUpDown, ArrowUp, ArrowDown } from "lucide-react";
 import { FilterType, SearchHotelItem } from "../types";
 import { LoadingSpinner } from "./common/LoadingSpinner";
+import { DealScoreLegend } from "./common/DealScoreLegend";
+import { HotelCard } from "./HotelCard";
 
 interface HotelTableViewProps {
   hotels: SearchHotelItem[];
@@ -43,10 +45,12 @@ export const HotelTableView: React.FC<HotelTableViewProps> = ({
   return (
     <div className="space-y-4" id="tableSection">
       {/* Table Section Title */}
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between gap-2 flex-wrap">
         <h3 className="text-base font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
           <span>🏨</span>
-          <span>Все отели • клик по отелю откроет паспорт справа</span>
+          <span>
+            Все отели<span className="hidden md:inline"> • клик по отелю откроет паспорт справа</span>
+          </span>
         </h3>
         <span className="text-sm text-slate-500 font-semibold">
           Показано <b className="text-slate-900 font-black">{hotels.length}</b>
@@ -54,49 +58,64 @@ export const HotelTableView: React.FC<HotelTableViewProps> = ({
         </span>
       </div>
 
-      {/* Deal Score Legend */}
-      <div className="deal-legend bg-slate-50 border border-slate-200/90 rounded-2xl p-3.5 text-xs text-slate-700 leading-relaxed shadow-2xs">
-        <strong className="text-slate-900 font-bold">Как читать Deal Score:</strong>{" "}
-        <span className="inline-flex items-center gap-0.5 font-extrabold text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200">
-          🔥 Hot
-        </span>{" "}
-        = очень сильная возможность,{" "}
-        <span className="inline-flex items-center gap-0.5 font-extrabold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200">
-          ✅ Good
-        </span>{" "}
-        = хороший момент,{" "}
-        <span className="inline-flex items-center gap-0.5 font-extrabold text-slate-700 bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200">
-          ↔ Normal
-        </span>{" "}
-        = обычный уровень (~50),{" "}
-        <span className="inline-flex items-center gap-0.5 font-extrabold text-red-700 bg-red-50 px-1.5 py-0.5 rounded border border-red-200">
-          📈 Bad
-        </span>{" "}
-        = подорожало за 48ч и vs средней,{" "}
-        <span className="inline-flex items-center gap-0.5 font-extrabold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded border border-blue-200">
-          ⏳ Warm-up
-        </span>{" "}
-        = пока мало истории. Confidence: Low / Medium / High — степень надежности оценки. TripAdvisor слегка сдвигает Deal Score; без отзывов влияние минимально.
-      </div>
+      {/* Deal Score Legend: collapsible on <640px, always open on >=640px */}
+      <DealScoreLegend isLastMinute={isLastMinute} />
 
-      {/* Hotels Table or Full Skeleton */}
+      {/* Hotels Table (Desktop >=768px) or Cards Grid (Mobile <768px) */}
       {isLoading && hotels.length === 0 ? (
-        <LoadingSpinner
-          variant="skeleton-table"
-          label="Загрузка каталога отелей..."
-          description="Вычисляем актуальный Deal Score, 48ч динамику и исторический минимум"
-        />
-      ) : (
-        <div className="hotels-table-container relative">
-          {isLoading && (
+        <>
+          <div className="md:hidden">
             <LoadingSpinner
-              variant="overlay"
-              size="lg"
-              label="Обновление каталога отелей..."
-              description="Синхронизация котировок и пересчёт Deal Score"
+              variant="skeleton-cards"
+              label="Загрузка каталога отелей..."
+              description="Вычисляем актуальный Deal Score, 48ч динамику и исторический минимум"
             />
-          )}
-          <table className="hotels-table" id="hotelsTable">
+          </div>
+          <div className="hidden md:block">
+            <LoadingSpinner
+              variant="skeleton-table"
+              label="Загрузка каталога отелей..."
+              description="Вычисляем актуальный Deal Score, 48ч динамику и исторический минимум"
+            />
+          </div>
+        </>
+      ) : (
+        <>
+          {/* Mobile <768px: Cards Grid */}
+          <div className="md:hidden relative">
+            {isLoading && (
+              <LoadingSpinner
+                variant="overlay"
+                size="lg"
+                label="Обновление каталога отелей..."
+                description="Синхронизация котировок и пересчёт Deal Score"
+              />
+            )}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {hotels.map((hotel) => (
+                <HotelCard
+                  key={hotel.current_offer.cohort_hash}
+                  hotel={hotel}
+                  onOpenPassport={onOpenPassport}
+                  onToggleWatchlist={onToggleWatchlist}
+                  isWatched={watchedCohortHashes.has(hotel.current_offer.cohort_hash)}
+                  isLastMinute={isLastMinute}
+                />
+              ))}
+            </div>
+          </div>
+
+          {/* Desktop >=768px: Full Table */}
+          <div className="hidden md:block hotels-table-container relative">
+            {isLoading && (
+              <LoadingSpinner
+                variant="overlay"
+                size="lg"
+                label="Обновление каталога отелей..."
+                description="Синхронизация котировок и пересчёт Deal Score"
+              />
+            )}
+            <table className="hotels-table" id="hotelsTable">
           <thead>
             <tr className="bg-sky-50/80 border-b border-sky-100 text-sky-900 text-xs uppercase tracking-wider font-extrabold select-none">
               <th
@@ -366,9 +385,9 @@ export const HotelTableView: React.FC<HotelTableViewProps> = ({
                           />
                         </div>
 
-                        {/* Large Hover Zoom Popover */}
+                        {/* Large Hover Zoom Popover (desktop hover only) */}
                         <div
-                          className={`hidden group-hover/thumb:block absolute left-0 ${
+                          className={`hidden lg:group-hover/thumb:block absolute left-0 ${
                             isNearBottom ? "bottom-0" : "top-0"
                           } z-50 w-[360px] sm:w-[400px] rounded-2xl overflow-hidden bg-white shadow-2xl border-2 border-white ring-1 ring-slate-900/15 pointer-events-none transition-all duration-200 animate-in fade-in zoom-in-95`}
                         >
@@ -613,6 +632,7 @@ export const HotelTableView: React.FC<HotelTableViewProps> = ({
           </tbody>
         </table>
       </div>
+        </>
       )}
     </div>
   );

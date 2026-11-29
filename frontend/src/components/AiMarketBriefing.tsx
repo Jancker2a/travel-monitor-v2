@@ -85,12 +85,12 @@ export const AiMarketBriefing: React.FC<AiMarketBriefingProps> = ({
   return (
     <details className="dashboard-fold ai-oracle-fold" id="aiOracleFold">
       <summary className="cursor-pointer select-none">
-        <div className="flex items-center gap-3">
-          <div className="ai-oracle-icon-box">
+        <div className="flex items-center gap-3 min-w-0 flex-1">
+          <div className="ai-oracle-icon-box shrink-0">
             <span>🧠</span>
           </div>
-          <div className="ai-oracle-title-wrap">
-            <div className="ai-oracle-title-row">
+          <div className="ai-oracle-title-wrap min-w-0 flex-1">
+            <div className="ai-oracle-title-row flex-wrap">
               <span className="ai-oracle-main-title">AI-анализ рынка и прогноз цен</span>
               <span className="ai-phase-badge">
                 {isLoading ? (
@@ -103,12 +103,12 @@ export const AiMarketBriefing: React.FC<AiMarketBriefingProps> = ({
                 )}
               </span>
             </div>
-            <div className="ai-oracle-subtitle">
+            <div className="ai-oracle-subtitle line-clamp-2 sm:line-clamp-none">
               <strong className="ai-oracle-headline">{headline}</strong> • {oracleData?.title || filterTitle} • {oracleData?.synthesized_by || "Аналитический движок (данные БД)"}
             </div>
           </div>
         </div>
-        <span className="fold-chevron">⌄</span>
+        <span className="fold-chevron shrink-0">⌄</span>
       </summary>
 
       <div className="fold-content p-4 sm:p-5 space-y-4 relative min-h-[140px]">
@@ -196,12 +196,12 @@ export const AiMarketBriefing: React.FC<AiMarketBriefingProps> = ({
                     <span className="ai-pick-badge">{pick.badge}</span>
                     <span className="ai-pick-why">{(pick as any).why_buy || pick.reason}</span>
                   </div>
-                  <div className="ai-pick-actions">
+                  <div className="ai-pick-actions flex flex-wrap gap-2">
                     {onOpenPassport && (
                       <button
                         type="button"
                         onClick={() => onOpenPassport(pick.hotel_id)}
-                        className="ai-pick-btn ai-pick-btn--chart gap-1.5"
+                        className="ai-pick-btn ai-pick-btn--chart gap-1.5 min-h-[44px] flex-1 justify-center"
                       >
                         <BarChart2 className="w-3.5 h-3.5" />
                         <span>Паспорт отеля</span>
@@ -212,7 +212,7 @@ export const AiMarketBriefing: React.FC<AiMarketBriefingProps> = ({
                         href={pick.booking_url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="ai-pick-btn ai-pick-btn--offer gap-1.5"
+                        className="ai-pick-btn ai-pick-btn--offer gap-1.5 min-h-[44px] flex-1 justify-center"
                       >
                         <span>Купить</span>
                         <ExternalLink className="w-3.5 h-3.5" />

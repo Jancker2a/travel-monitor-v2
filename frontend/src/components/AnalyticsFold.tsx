@@ -23,6 +23,8 @@ import {
   getSeasonalityOutlook,
 } from "../services/api";
 import { LoadingSpinner } from "./common/LoadingSpinner";
+import { useIsMobile } from "../hooks/useMediaQuery";
+import { usePlotlyResize } from "../hooks/usePlotlyResize";
 
 declare global {
   interface Window {
@@ -65,8 +67,14 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
   const ebTrajRef = useRef<HTMLDivElement>(null);
   const ebSurvRef = useRef<HTMLDivElement>(null);
   const offersCountRef = useRef<HTMLDivElement>(null);
+  const isMobile = useIsMobile();
 
   const resolvedType: FilterType = filterAnalytics?.filter_type || filterType;
+
+  const { triggerResize } = usePlotlyResize(
+    [ebTrajRef, ebSurvRef, offersCountRef],
+    [earlyBooking, offersTimeline, isMobile, filterId]
+  );
 
   // Fetch filter-specific DB analytics, departures, EB metrics & offers timeline
   useEffect(() => {
@@ -129,30 +137,19 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
     };
   }, [filterId, destination, adults, childrenCount]);
 
-  const triggerResize = () => {
-    [40, 150, 350].forEach((delay) => {
-      setTimeout(() => {
-        window.dispatchEvent(new Event("resize"));
-        if (window.Plotly && window.Plotly.Plots) {
-          [ebTrajRef.current, ebSurvRef.current, offersCountRef.current].forEach((el) => {
-            if (el) {
-              try {
-                window.Plotly.Plots.resize(el);
-              } catch (_) {}
-            }
-          });
-        }
-      }, delay);
-    });
-  };
-
   // Render Early Booking Plotly charts using real DB trajectory & survival arrays
   useEffect(() => {
     if (!earlyBooking || !earlyBooking.has_data || !window.Plotly) return;
 
-    if (ebTrajRef.current && earlyBooking.trajectory?.x?.length) {
+    const trajHeight = isMobile ? 220 : 260;
+    const chartMargin = isMobile
+      ? { t: 16, r: 10, b: 44, l: 38 }
+      : { t: 20, r: 15, b: 55, l: 48 };
+
+    if (ebTrajRef.current && Array.isArray(earlyBooking.trajectory?.x) && earlyBooking.trajectory.x.length > 0) {
       const traj = earlyBooking.trajectory;
-      const barColors = traj.y.map((v: number) =>
+      const yArr: number[] = Array.isArray(traj.y) ? traj.y : [];
+      const barColors = yArr.map((v: number) =>
         v > 0 ? "#ef4444" : v < 0 ? "#10b981" : "#94a3b8"
       );
       window.Plotly.react(
@@ -160,115 +157,130 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
         [
           {
             x: traj.x,
-            y: traj.y,
+            y: yArr,
             type: "bar",
             marker: { color: barColors },
-            text: traj.y.map((v: number) => `${v > 0 ? "+" : ""}${v.toFixed(1)}%`),
+            text: yArr.map((v: number) => `${v > 0 ? "+" : ""}${Number(v).toFixed(1)}%`),
             textposition: "auto",
             hovertemplate: "<b>%{x}</b><br>Δ к стартовому горизонту: %{y:.1f}%<extra></extra>",
           },
         ],
         {
-          margin: { t: 20, r: 15, b: 55, l: 48 },
+          height: trajHeight,
+          margin: chartMargin,
           yaxis: {
-            title: "Δ цены (%)",
+            title: isMobile ? undefined : "Δ цены (%)",
             zeroline: true,
             zerolinecolor: "#94a3b8",
             zerolinewidth: 1.5,
             gridcolor: "#f1f5f9",
             tickfont: { size: 10, color: "#64748b" },
+            automargin: true,
           },
           xaxis: {
-            title: "Горизонт до вылета",
+            title: isMobile ? undefined : "Горизонт до вылета",
             tickfont: { size: 10, color: "#334155" },
+            automargin: true,
           },
           paper_bgcolor: "rgba(0,0,0,0)",
           plot_bgcolor: "rgba(0,0,0,0)",
-          font: { family: "Inter, sans-serif", size: 11 },
+          font: { family: "Inter, sans-serif", size: isMobile ? 10 : 11 },
         },
         { responsive: true, displayModeBar: false }
       );
     }
 
-    if (ebSurvRef.current && earlyBooking.survival?.x?.length) {
+    if (ebSurvRef.current && Array.isArray(earlyBooking.survival?.x) && earlyBooking.survival.x.length > 0) {
       const surv = earlyBooking.survival;
+      const survY: number[] = Array.isArray(surv.y) ? surv.y : [];
       window.Plotly.react(
         ebSurvRef.current,
         [
           {
             x: surv.x,
-            y: surv.y,
+            y: survY,
             type: "scatter",
             mode: "lines+markers",
             fill: "tozeroy",
             fillcolor: "rgba(37, 99, 235, 0.12)",
             line: { color: "#2563eb", width: 2.5 },
-            marker: { size: 5, color: "#1d4ed8" },
+            marker: { size: isMobile ? 4 : 5, color: "#1d4ed8" },
             hovertemplate: "<b>%{x} дн. до вылета</b><br>Сохранилось когорт: %{y:.1f}%<extra></extra>",
           },
         ],
         {
-          margin: { t: 20, r: 15, b: 55, l: 48 },
+          height: trajHeight,
+          margin: chartMargin,
           xaxis: {
-            title: "Дней до вылета (D)",
+            title: isMobile ? undefined : "Дней до вылета (D)",
             autorange: "reversed",
             tickfont: { size: 10, color: "#64748b" },
             gridcolor: "#f1f5f9",
+            nticks: isMobile ? 4 : undefined,
+            automargin: true,
           },
           yaxis: {
-            title: "% когорт в наличии",
+            title: isMobile ? undefined : "% когорт в наличии",
             range: [0, 105],
             gridcolor: "#f1f5f9",
             tickfont: { size: 10, color: "#64748b" },
+            automargin: true,
           },
           paper_bgcolor: "rgba(0,0,0,0)",
           plot_bgcolor: "rgba(0,0,0,0)",
-          font: { family: "Inter, sans-serif", size: 11 },
+          font: { family: "Inter, sans-serif", size: isMobile ? 10 : 11 },
         },
         { responsive: true, displayModeBar: false }
       );
     }
-  }, [earlyBooking]);
+  }, [earlyBooking, isMobile]);
 
   // Render Offers Count Timeline Chart
   useEffect(() => {
-    if (!offersTimeline.length || !offersCountRef.current || !window.Plotly) return;
+    const safeTimeline = Array.isArray(offersTimeline) ? offersTimeline : [];
+    if (!safeTimeline.length || !offersCountRef.current || !window.Plotly) return;
 
     window.Plotly.react(
       offersCountRef.current,
       [
         {
-          x: offersTimeline.map((item) => item.day),
-          y: offersTimeline.map((item) => item.count),
+          x: safeTimeline.map((item) => item.day),
+          y: safeTimeline.map((item) => item.count),
           type: "scatter",
           mode: "lines+markers",
           line: { color: "#059669", width: 2 },
-          marker: { size: 5, color: "#059669" },
+          marker: { size: isMobile ? 4 : 5, color: "#059669" },
           hovertemplate: "<b>%{x}</b><br>Когорт в замере: <b>%{y}</b><extra></extra>",
         },
       ],
       {
-        margin: { t: 15, r: 20, b: 45, l: 50 },
+        height: isMobile ? 220 : 270,
+        margin: isMobile
+          ? { t: 16, r: 10, b: 44, l: 38 }
+          : { t: 15, r: 20, b: 45, l: 50 },
         xaxis: {
-          title: "День",
+          title: isMobile ? undefined : "День",
           type: "date",
           tickformat: "%d.%m",
           tickfont: { size: 10, color: "#64748b" },
           gridcolor: "#f1f5f9",
+          nticks: isMobile ? 4 : undefined,
+          automargin: true,
         },
         yaxis: {
-          title: "Когорт",
+          title: isMobile ? undefined : "Когорт",
           gridcolor: "#f1f5f9",
           tickfont: { size: 10, color: "#64748b" },
+          automargin: true,
         },
         hovermode: "closest",
         paper_bgcolor: "rgba(0,0,0,0)",
         plot_bgcolor: "rgba(0,0,0,0)",
-        font: { family: "Inter, sans-serif", size: 11 },
+        font: { family: "Inter, sans-serif", size: isMobile ? 10 : 11 },
       },
       { responsive: true, displayModeBar: false }
     );
-  }, [offersTimeline]);
+  }, [offersTimeline, isMobile]);
 
   // Real price moves for the current filter (fallback to global drops only in standalone search mode)
   const dropsList: FilterPriceMoveItem[] =
@@ -431,7 +443,37 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
               <p className="text-xs text-slate-500 mb-3">
                 Зафиксированные в БД отели с падением от −10% относительно средней цены по аналогичному составу туристов.
               </p>
-              <div className="overflow-x-auto max-h-[380px] overflow-y-auto scrollbar-thin">
+              {/* Mobile cards */}
+              <div className="sm:hidden space-y-2.5 max-h-[380px] overflow-y-auto">
+                {hotHistory.map((c, i) => (
+                  <div
+                    key={i}
+                    className="p-3 rounded-xl border border-slate-200 bg-slate-50/60 space-y-1.5"
+                  >
+                    <div className="flex items-start justify-between gap-2">
+                      <span className="font-bold text-slate-900 text-xs min-w-0 break-words">
+                        {c.hotel_name || c.departure}
+                      </span>
+                      <span className="shrink-0 text-xs font-extrabold text-emerald-700 bg-emerald-100 px-2 py-0.5 rounded-full">
+                        {typeof c.drop_pct === "number" ? `${c.drop_pct.toFixed(1)}%` : c.drop}
+                      </span>
+                    </div>
+                    <div className="flex items-center justify-between text-[11px] text-slate-600 gap-2 flex-wrap">
+                      <span>Вылет: {c.checkin_date || c.dates}</span>
+                      <span>
+                        <strong className="text-emerald-700">
+                          {(c.min_price_pln ?? c.min ?? 0).toLocaleString("ru-RU")} zł
+                        </strong>{" "}
+                        <span className="text-slate-400">
+                          (ср. {(c.avg_price_pln ?? c.median ?? 0).toLocaleString("ru-RU")} zł)
+                        </span>
+                      </span>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              {/* Desktop table */}
+              <div className="hidden sm:block overflow-x-auto max-h-[380px] overflow-y-auto scrollbar-thin">
                 <table className="w-full text-left border-collapse text-xs">
                   <thead className="sticky top-0 z-10">
                     <tr className="border-b border-slate-200 bg-slate-50 text-slate-600 font-semibold uppercase">
@@ -607,7 +649,7 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
                     </p>
                   </div>
 
-                  <div className="grid grid-cols-2 sm:grid-cols-5 gap-2 shrink-0">
+                  <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 shrink-0">
                     <div className="bg-white border border-slate-200 rounded-xl px-2.5 py-2 text-center">
                       <div className="text-[10px] font-semibold text-slate-500">Норма рынка</div>
                       <div className="text-xs font-extrabold text-slate-900 mt-0.5">
@@ -642,7 +684,7 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
                 </div>
 
                 {seasonality.months.length > 0 && (
-                  <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2">
+                  <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2">
                     {seasonality.months.map((m) => (
                       <button
                         key={m.month}
@@ -746,13 +788,23 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
                   </div>
 
                   <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-                    <div className="bg-white border border-slate-200 rounded-xl p-4 shadow-xs">
+                    <div className="bg-white border border-slate-200 rounded-xl p-3.5 sm:p-4 shadow-xs overflow-hidden">
                       <div className="text-xs font-bold text-slate-800 mb-2">📊 Траектория цен по горизонтам</div>
-                      <div ref={ebTrajRef} id="ebTrajectoryChart" className="w-full h-[260px]" />
+                      <div
+                        ref={ebTrajRef}
+                        id="ebTrajectoryChart"
+                        className="w-full"
+                        style={{ height: isMobile ? "220px" : "260px" }}
+                      />
                     </div>
-                    <div className="bg-white border border-slate-200 rounded-xl p-4 shadow-xs">
+                    <div className="bg-white border border-slate-200 rounded-xl p-3.5 sm:p-4 shadow-xs overflow-hidden">
                       <div className="text-xs font-bold text-slate-800 mb-2">📉 Выживаемость когорт до вылета</div>
-                      <div ref={ebSurvRef} id="ebSurvivalChart" className="w-full h-[260px]" />
+                      <div
+                        ref={ebSurvRef}
+                        id="ebSurvivalChart"
+                        className="w-full"
+                        style={{ height: isMobile ? "220px" : "260px" }}
+                      />
                     </div>
                   </div>
                 </>
@@ -778,7 +830,7 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
                 <p className="text-xs text-slate-500 mb-3">
                   Минимальная цена в текущем 24ч срезе на каждую дату вылета. Клик по ячейке фильтрует таблицу.
                 </p>
-                <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-7 gap-2">
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-2">
                   {calendarDates.slice(0, 28).map((cd) => {
                     const isCheapest = cd.min_price <= calMinAll * 1.05;
                     const isExpensive = calMedianAll > 0 && cd.min_price >= calMedianAll * 1.12;
@@ -823,7 +875,12 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
             {offersTimeline.length === 0 ? (
               <LoadingSpinner variant="card" size="sm" label="Загрузка динамики когорт..." />
             ) : (
-              <div ref={offersCountRef} id="offersCountChart" className="w-full h-[270px]" />
+              <div
+                ref={offersCountRef}
+                id="offersCountChart"
+                className="w-full"
+                style={{ height: isMobile ? "220px" : "270px" }}
+              />
             )}
           </div>
         </details>
@@ -884,7 +941,7 @@ export const AnalyticsFold: React.FC<AnalyticsFoldProps> = ({
             <span className="text-slate-400 font-bold text-sm">⌄</span>
           </summary>
           <div className="p-4 sm:p-5">
-            <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3">
               <div className="bg-slate-50 border border-slate-200/80 p-3 rounded-xl text-center">
                 <div className="text-[11px] text-slate-500 uppercase font-semibold">Активных отелей</div>
                 <div className="text-lg font-extrabold text-slate-900 mt-0.5">

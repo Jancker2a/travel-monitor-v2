@@ -730,27 +730,27 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
   return (
     <div className="bg-white rounded-2xl border border-slate-200 shadow-md overflow-hidden transition-all">
       {/* Clean Sub-Header Action Bar */}
-      <div className="px-5 py-3 bg-slate-50 border-b border-slate-200/90 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex items-center gap-2.5">
-          <span className="text-xs font-extrabold text-slate-800 uppercase tracking-wider flex items-center gap-2">
+      <div className="px-4 sm:px-5 py-3 bg-slate-50 border-b border-slate-200/90 flex flex-wrap items-center justify-between gap-2.5 sm:gap-3">
+        <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-wrap">
+          <span className="text-xs font-extrabold text-slate-800 uppercase tracking-wider flex items-center gap-2 flex-wrap">
             <span>Параметры поискового запроса</span>
-            <span className="text-[10px] font-semibold bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full border border-blue-200/80">
+            <span className="text-[10px] font-semibold bg-blue-50 text-blue-700 px-2 py-0.5 rounded-full border border-blue-200/80 whitespace-nowrap">
               Fly.pl 1:1 Live Sync
             </span>
           </span>
-          <span className="hidden md:inline text-xs text-slate-300">|</span>
-          <span className="hidden md:inline text-xs text-slate-500">
+          <span className="hidden lg:inline text-xs text-slate-300">|</span>
+          <span className="hidden lg:inline text-xs text-slate-500">
             Мгновенный запрос к базе цен и парсинг актуальных офферов
           </span>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 shrink-0">
           <a
             href={flyPlDirectUrl}
             onClick={handleOpenFlyPl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-slate-100 text-slate-700 transition-all border border-slate-300 shadow-2xs"
+            className="inline-flex items-center gap-1.5 min-h-[40px] sm:min-h-0 px-3 py-1.5 rounded-xl text-xs font-semibold bg-white hover:bg-slate-100 text-slate-700 transition-all border border-slate-300 shadow-2xs"
             title="Открыть эту точную поисковую выдачу на официальном сайте Fly.pl"
           >
             <ExternalLink className="w-3.5 h-3.5 text-blue-600" />
@@ -759,29 +759,29 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
           <button
             type="button"
             onClick={handleReset}
-            className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl text-xs font-medium text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 transition-all"
+            className="inline-flex items-center gap-1 min-h-[40px] sm:min-h-0 px-2.5 py-1.5 rounded-xl text-xs font-medium text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 transition-all cursor-pointer"
             title="Сбросить все параметры к эталонным"
           >
-            <RotateCcw className="w-3 h-3 text-slate-400" />
+            <RotateCcw className="w-3.5 h-3.5 text-slate-400" />
             <span className="hidden sm:inline">Сбросить</span>
           </button>
         </div>
       </div>
 
-      <form onSubmit={handleSubmit} className="p-5 space-y-4">
+      <form onSubmit={handleSubmit} className="p-3.5 sm:p-5 space-y-4">
         {/* AI Natural Language Search Prompt Bar */}
         <div className="bg-gradient-to-r from-blue-50/90 via-indigo-50/70 to-sky-50/90 border border-blue-200/90 rounded-2xl p-3 sm:p-3.5 shadow-2xs">
           <div className="flex items-center justify-between mb-2 flex-wrap gap-1">
             <span className="text-xs font-black text-blue-950 flex items-center gap-1.5 uppercase tracking-wide">
-              <Sparkles className="w-3.5 h-3.5 text-blue-600" />
+              <Sparkles className="w-3.5 h-3.5 text-blue-600 shrink-0" />
               <span>Быстрое заполнение формы по фразе</span>
             </span>
             <span className="text-[11px] text-blue-700/80 font-medium">
               Понимает страну, состав семьи, даты, бюджет и звёзды
             </span>
           </div>
-          <div className="flex items-center gap-2">
-            <div className="relative flex-1">
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
+            <div className="relative flex-1 min-w-0">
               <input
                 type="text"
                 value={aiPrompt}
@@ -793,10 +793,10 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   }
                 }}
                 placeholder="Например: Египет в декабре 2 взр 7 ночей 5 звезд до 7000 zł..."
-                className="w-full bg-white border border-blue-200/90 rounded-xl pl-3.5 pr-28 py-2 text-xs sm:text-sm font-medium text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 shadow-2xs"
+                className="w-full min-h-[44px] sm:min-h-0 bg-white border border-blue-200/90 rounded-xl pl-3.5 pr-3.5 sm:pr-28 py-2 text-xs sm:text-sm font-medium text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 shadow-2xs"
               />
               {aiFeedback && (
-                <span className="absolute right-2 top-1.5 text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-lg border border-emerald-200 shadow-2xs">
+                <span className="mt-1.5 inline-block sm:mt-0 sm:absolute sm:right-2 sm:top-1.5 text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-lg border border-emerald-200 shadow-2xs">
                   {aiFeedback}
                 </span>
               )}
@@ -804,7 +804,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
             <button
               type="button"
               onClick={handleApplyAiPrompt}
-              className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition-all shadow-sm hover:shadow flex items-center gap-1.5 shrink-0 active:scale-95 cursor-pointer"
+              className="w-full sm:w-auto min-h-[44px] sm:min-h-0 justify-center px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition-all shadow-sm hover:shadow flex items-center gap-1.5 shrink-0 active:scale-95 cursor-pointer"
             >
               <Sparkles className="w-3.5 h-3.5" />
               <span>Распознать</span>
@@ -814,9 +814,9 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
 
         {/* ROW 1: DESTINATIONS */}
         <div>
-          <div className="flex items-center justify-between mb-2">
+          <div className="flex items-center justify-between mb-2 flex-wrap gap-1.5">
             <label className="text-xs font-bold text-slate-700 flex items-center gap-1.5 uppercase tracking-wide">
-              <Compass className="w-4 h-4 text-blue-600" />
+              <Compass className="w-4 h-4 text-blue-600 shrink-0" />
               <span>1. Страна назначения</span>
             </label>
             <span className="text-[11px] text-slate-400">
@@ -832,7 +832,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   key={d.id}
                   type="button"
                   onClick={() => handleDestinationChange(d.id)}
-                  className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold shrink-0 transition-all ${
+                  className={`inline-flex items-center gap-1.5 min-h-[40px] sm:min-h-0 px-3.5 py-2 rounded-xl text-xs font-bold shrink-0 transition-all cursor-pointer ${
                     isActive
                       ? "bg-blue-600 text-white shadow-md shadow-blue-500/25 ring-2 ring-blue-600/30 scale-[1.02]"
                       : "bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200/80"
@@ -858,7 +858,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                     key={reg.id}
                     type="button"
                     onClick={() => setRegion(reg.id)}
-                    className={`px-2.5 py-1 rounded-lg text-xs font-medium shrink-0 transition-colors ${
+                    className={`min-h-[38px] sm:min-h-0 px-2.5 py-1.5 sm:py-1 rounded-lg text-xs font-medium shrink-0 transition-colors cursor-pointer ${
                       isRegActive
                         ? "bg-blue-100 text-blue-800 font-bold border border-blue-300"
                         : "bg-slate-50 hover:bg-slate-100 text-slate-600 border border-slate-200"
@@ -873,21 +873,21 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
         </div>
 
         {/* ROW 2: AIRPORTS */}
-        <div className="bg-slate-50/70 p-3.5 rounded-xl border border-slate-200/80 space-y-2">
-          <div className="flex items-center justify-between">
-            <label className="text-xs font-bold text-slate-700 flex items-center gap-1.5 uppercase tracking-wide">
-              <Plane className="w-4 h-4 text-blue-600" />
+        <div className="bg-slate-50/70 p-3 sm:p-3.5 rounded-xl border border-slate-200/80 space-y-2">
+          <div className="flex items-center justify-between flex-wrap gap-2">
+            <label className="text-xs font-bold text-slate-700 flex items-center gap-1.5 uppercase tracking-wide flex-wrap">
+              <Plane className="w-4 h-4 text-blue-600 shrink-0" />
               <span>2. Аэропорты вылета (Польша & BER)</span>
               <span className="ml-1 text-[11px] font-bold text-blue-600 bg-blue-100 px-1.5 py-0.2 rounded-full">
                 {selectedAirports.length}
               </span>
             </label>
 
-            <div className="flex items-center gap-2 text-xs">
+            <div className="flex items-center gap-2 text-xs flex-wrap">
               <button
                 type="button"
                 onClick={selectAllAirports}
-                className="text-blue-600 hover:text-blue-700 font-semibold text-[11px]"
+                className="text-blue-600 hover:text-blue-700 font-semibold text-[11px] min-h-[36px] sm:min-h-0 inline-flex items-center cursor-pointer"
               >
                 Все аэропорты Польши
               </button>
@@ -895,7 +895,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
               <button
                 type="button"
                 onClick={selectOnlyWarsaw}
-                className="text-slate-500 hover:text-slate-700 text-[11px]"
+                className="text-slate-500 hover:text-slate-700 text-[11px] min-h-[36px] sm:min-h-0 inline-flex items-center cursor-pointer"
               >
                 Только Варшава
               </button>
@@ -910,7 +910,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   key={a.code}
                   type="button"
                   onClick={() => toggleAirport(a.code)}
-                  className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+                  className={`inline-flex items-center gap-1 min-h-[40px] sm:min-h-0 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
                     isSelected
                       ? "bg-blue-600 text-white shadow-sm"
                       : "bg-white text-slate-700 hover:bg-slate-100 border border-slate-200"
@@ -928,19 +928,19 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
         </div>
 
         {/* ROW 3: DATES, DURATION, TRAVELERS (CORE FILTER COCKPIT) */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-3">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3">
           {/* Dates Range with Presets */}
-          <div className="md:col-span-5 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-2">
+          <div className="md:col-span-2 lg:col-span-5 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-2">
             <div className="flex items-center justify-between">
               <label className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5 uppercase">
-                <Calendar className="w-3.5 h-3.5 text-blue-600" />
+                <Calendar className="w-3.5 h-3.5 text-blue-600 shrink-0" />
                 <span>3. Даты вылета (диапазон)</span>
               </label>
             </div>
 
             <div className="grid grid-cols-2 gap-2">
-              <div>
-                <label className="text-[10px] text-slate-500 font-medium block">
+              <div className="min-w-0">
+                <label className="text-[10px] text-slate-500 font-medium block mb-0.5">
                   Вылет с
                 </label>
                 <input
@@ -948,11 +948,11 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   min={todayStr}
                   value={startDateMin}
                   onChange={(e) => setStartDateMin(e.target.value)}
-                  className="w-full bg-white text-xs font-semibold text-slate-800 px-2.5 py-1.5 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full min-h-[44px] sm:min-h-0 bg-white text-xs font-semibold text-slate-800 px-2.5 py-1.5 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
-              <div>
-                <label className="text-[10px] text-slate-500 font-medium block">
+              <div className="min-w-0">
+                <label className="text-[10px] text-slate-500 font-medium block mb-0.5">
                   Вылет по
                 </label>
                 <input
@@ -960,17 +960,17 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   min={startDateMin || todayStr}
                   value={startDateMax}
                   onChange={(e) => setStartDateMax(e.target.value)}
-                  className="w-full bg-white text-xs font-semibold text-slate-800 px-2.5 py-1.5 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                  className="w-full min-h-[44px] sm:min-h-0 bg-white text-xs font-semibold text-slate-800 px-2.5 py-1.5 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
                 />
               </div>
             </div>
 
             {/* Quick Date Presets */}
-            <div className="flex flex-wrap items-center gap-1 pt-1 text-[11px]">
+            <div className="flex flex-wrap items-center gap-1.5 pt-1 text-[11px]">
               <button
                 type="button"
                 onClick={() => applyDatePreset("benchmark")}
-                className="px-2 py-0.5 rounded-md bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold"
+                className="min-h-[36px] sm:min-h-0 px-2.5 py-1 sm:px-2 sm:py-0.5 rounded-md bg-blue-100 hover:bg-blue-200 text-blue-800 font-semibold cursor-pointer"
                 title="Эталонный поиск: вылет сегодня + 3 недели (1 взрослый • 7-8 ночей)"
               >
                 📏 Эталон (+3 нед)
@@ -978,7 +978,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
               <button
                 type="button"
                 onClick={() => applyDatePreset("lastminute")}
-                className="px-2 py-0.5 rounded-md bg-amber-100 hover:bg-amber-200 text-amber-800 font-semibold"
+                className="min-h-[36px] sm:min-h-0 px-2.5 py-1 sm:px-2 sm:py-0.5 rounded-md bg-amber-100 hover:bg-amber-200 text-amber-800 font-semibold cursor-pointer"
                 title="Ближайшие 7 дней"
               >
                 ⚡ Горящие (7 дн)
@@ -986,14 +986,14 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
               <button
                 type="button"
                 onClick={() => applyDatePreset("ny")}
-                className="px-2 py-0.5 rounded-md bg-emerald-100 hover:bg-emerald-200 text-emerald-800 font-semibold"
+                className="min-h-[36px] sm:min-h-0 px-2.5 py-1 sm:px-2 sm:py-0.5 rounded-md bg-emerald-100 hover:bg-emerald-200 text-emerald-800 font-semibold cursor-pointer"
               >
                 🎄 Новый Год
               </button>
               <button
                 type="button"
                 onClick={() => applyDatePreset("summer")}
-                className="px-2 py-0.5 rounded-md bg-purple-100 hover:bg-purple-200 text-purple-800 font-semibold"
+                className="min-h-[36px] sm:min-h-0 px-2.5 py-1 sm:px-2 sm:py-0.5 rounded-md bg-purple-100 hover:bg-purple-200 text-purple-800 font-semibold cursor-pointer"
               >
                 ☀️ Лето 2027
               </button>
@@ -1001,7 +1001,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
           </div>
 
           {/* Duration Selector */}
-          <div className="md:col-span-3 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-2">
+          <div className="lg:col-span-3 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-2">
             <label className="text-[11px] font-bold text-slate-700 flex items-center justify-between uppercase">
               <span>4. Длительность</span>
               <span className="text-blue-600 font-extrabold">
@@ -1011,7 +1011,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
 
             <div className="grid grid-cols-2 gap-2 text-xs">
               <div>
-                <label className="text-[10px] text-slate-500 font-medium block">
+                <label className="text-[10px] text-slate-500 font-medium block mb-0.5">
                   От (ночей)
                 </label>
                 <select
@@ -1021,7 +1021,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                     setMinNights(v);
                     if (v > maxNights) setMaxNights(v);
                   }}
-                  className="w-full bg-white text-xs font-semibold text-slate-800 px-2 py-1.5 rounded-lg border border-slate-200 focus:outline-none"
+                  className="w-full min-h-[44px] sm:min-h-0 bg-white text-xs font-semibold text-slate-800 px-2 py-1.5 rounded-lg border border-slate-200 focus:outline-none"
                 >
                   {[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 21].map((n) => (
                     <option key={n} value={n}>
@@ -1031,7 +1031,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                 </select>
               </div>
               <div>
-                <label className="text-[10px] text-slate-500 font-medium block">
+                <label className="text-[10px] text-slate-500 font-medium block mb-0.5">
                   До (ночей)
                 </label>
                 <select
@@ -1041,7 +1041,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                     setMaxNights(v);
                     if (v < minNights) setMinNights(v);
                   }}
-                  className="w-full bg-white text-xs font-semibold text-slate-800 px-2 py-1.5 rounded-lg border border-slate-200 focus:outline-none"
+                  className="w-full min-h-[44px] sm:min-h-0 bg-white text-xs font-semibold text-slate-800 px-2 py-1.5 rounded-lg border border-slate-200 focus:outline-none"
                 >
                   {[3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 21, 28].map((n) => (
                     <option key={n} value={n}>
@@ -1053,7 +1053,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
             </div>
 
             {/* Quick duration presets */}
-            <div className="flex items-center gap-1 pt-1 text-[11px]">
+            <div className="flex flex-wrap items-center gap-1.5 pt-1 text-[11px]">
               {[
                 { min: 7, max: 8, label: "7–8 дн" },
                 { min: 7, max: 10, label: "7–10 дн" },
@@ -1067,7 +1067,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                     setMinNights(dp.min);
                     setMaxNights(dp.max);
                   }}
-                  className={`px-1.5 py-0.5 rounded text-[10px] font-semibold transition-colors ${
+                  className={`min-h-[36px] sm:min-h-0 px-2 py-1 sm:px-1.5 sm:py-0.5 rounded text-[10px] font-semibold transition-colors cursor-pointer ${
                     minNights === dp.min && maxNights === dp.max
                       ? "bg-blue-600 text-white"
                       : "bg-white hover:bg-slate-200 text-slate-600 border border-slate-200"
@@ -1080,7 +1080,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
           </div>
 
           {/* Travelers & Children Selector (1:1 with Fly.pl) */}
-          <div className="md:col-span-4 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-2">
+          <div className="lg:col-span-4 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-2">
             <label className="text-[11px] font-bold text-slate-700 flex items-center justify-between uppercase">
               <span className="flex items-center gap-1.5">
                 <Users className="w-3.5 h-3.5 text-blue-600" />
@@ -1092,7 +1092,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
             </label>
 
             {/* Quick travelers presets */}
-            <div className="flex items-center gap-1 pb-1 text-[11px] flex-wrap">
+            <div className="flex items-center gap-1.5 pb-1 text-[11px] flex-wrap">
               {[
                 { ad: 1, ch: 0, label: "👤 1 взр" },
                 { ad: 2, ch: 0, label: "👥 2 взр" },
@@ -1108,7 +1108,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                       setAdults(tp.ad);
                       handleChildrenCountChange(tp.ch);
                     }}
-                    className={`px-2 py-0.5 rounded text-[10px] font-semibold transition-all ${
+                    className={`min-h-[36px] sm:min-h-0 px-2.5 py-1 sm:px-2 sm:py-0.5 rounded text-[10px] font-semibold transition-all cursor-pointer ${
                       isActive
                         ? "bg-blue-600 text-white shadow-2xs font-bold ring-1 ring-blue-600"
                         : "bg-white hover:bg-slate-200 text-slate-600 border border-slate-200"
@@ -1122,14 +1122,14 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
 
             <div className="grid grid-cols-2 gap-2 text-xs">
               <div>
-                <label className="text-[10px] text-slate-500 font-medium block">
+                <label className="text-[10px] text-slate-500 font-medium block mb-0.5">
                   Взрослые
                 </label>
-                <div className="flex items-center bg-white rounded-lg border border-slate-200 overflow-hidden">
+                <div className="flex items-center bg-white rounded-lg border border-slate-200 overflow-hidden min-h-[44px] sm:min-h-0">
                   <button
                     type="button"
                     onClick={() => handleAdultsChange(adults - 1)}
-                    className="px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold"
+                    className="min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold flex items-center justify-center cursor-pointer"
                   >
                     –
                   </button>
@@ -1139,7 +1139,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   <button
                     type="button"
                     onClick={() => handleAdultsChange(adults + 1)}
-                    className="px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold"
+                    className="min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold flex items-center justify-center cursor-pointer"
                   >
                     +
                   </button>
@@ -1147,14 +1147,14 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
               </div>
 
               <div>
-                <label className="text-[10px] text-slate-500 font-medium block">
+                <label className="text-[10px] text-slate-500 font-medium block mb-0.5">
                   Дети (до 17 лет)
                 </label>
-                <div className="flex items-center bg-white rounded-lg border border-slate-200 overflow-hidden">
+                <div className="flex items-center bg-white rounded-lg border border-slate-200 overflow-hidden min-h-[44px] sm:min-h-0">
                   <button
                     type="button"
                     onClick={() => handleChildrenCountChange(childrenCount - 1)}
-                    className="px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold"
+                    className="min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold flex items-center justify-center cursor-pointer"
                   >
                     –
                   </button>
@@ -1164,7 +1164,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   <button
                     type="button"
                     onClick={() => handleChildrenCountChange(childrenCount + 1)}
-                    className="px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold"
+                    className="min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 px-2.5 py-1 text-slate-600 hover:bg-slate-100 font-bold flex items-center justify-center cursor-pointer"
                   >
                     +
                   </button>
@@ -1187,7 +1187,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                       <select
                         value={age}
                         onChange={(e) => handleChildAgeChange(idx, Number(e.target.value))}
-                        className="bg-white text-[11px] font-semibold text-slate-800 px-1.5 py-1 rounded border border-slate-200 flex-1"
+                        className="min-h-[40px] sm:min-h-0 bg-white text-[11px] font-semibold text-slate-800 px-1.5 py-1 rounded border border-slate-200 flex-1"
                       >
                         {Array.from({ length: 18 }, (_, a) => (
                           <option key={a} value={a}>
@@ -1204,9 +1204,9 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
         </div>
 
         {/* ROW 4: CATERING, HOTEL CATEGORY & PRICE (ADVANCED EXPANDABLE) */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-3 pt-1">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-3 pt-1">
           {/* Catering */}
-          <div className="md:col-span-4 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5">
+          <div className="lg:col-span-4 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5">
             <label className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5 uppercase">
               <Utensils className="w-3.5 h-3.5 text-blue-600" />
               <span>6. Питание (Catering)</span>
@@ -1214,7 +1214,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
             <select
               value={catering}
               onChange={(e) => setCatering(e.target.value)}
-              className="w-full bg-white text-xs font-semibold text-slate-800 px-2.5 py-1.5 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full min-h-[44px] sm:min-h-0 bg-white text-xs font-semibold text-slate-800 px-2.5 py-1.5 rounded-lg border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500"
             >
               {CATERING_OPTIONS.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -1225,7 +1225,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
           </div>
 
           {/* Hotel Category / Stars */}
-          <div className="md:col-span-3 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5">
+          <div className="lg:col-span-3 bg-slate-50 p-3 rounded-xl border border-slate-200 space-y-1.5">
             <label className="text-[11px] font-bold text-slate-700 flex items-center gap-1.5 uppercase">
               <Star className="w-3.5 h-3.5 text-amber-500" />
               <span>7. Категория отеля</span>
@@ -1236,7 +1236,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   key={s.val}
                   type="button"
                   onClick={() => setStarsMin(s.val)}
-                  className={`py-1.5 rounded-lg text-xs font-semibold text-center transition-colors ${
+                  className={`min-h-[44px] sm:min-h-0 py-1.5 rounded-lg text-xs font-semibold text-center transition-colors cursor-pointer ${
                     starsMin === s.val
                       ? "bg-amber-500 text-white shadow-sm font-bold"
                       : "bg-white hover:bg-slate-100 text-slate-700 border border-slate-200"
@@ -1249,7 +1249,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
           </div>
 
           {/* 8. Budget Range: От - До (PLN) with digits-only validation */}
-          <div className="md:col-span-3 bg-slate-50 p-2.5 rounded-xl border border-slate-200 space-y-1.5">
+          <div className="lg:col-span-3 bg-slate-50 p-2.5 rounded-xl border border-slate-200 space-y-1.5">
             <label className="text-[11px] font-bold text-slate-700 flex items-center justify-between uppercase">
               <span>8. Бюджет тура (PLN)</span>
               <span className="text-emerald-600 font-extrabold text-[11px]">
@@ -1274,7 +1274,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   value={minPrice}
                   onChange={(e) => handleMinPriceChange(e.target.value)}
                   placeholder="0"
-                  className="w-full bg-white text-xs font-bold text-slate-800 pl-7 pr-6 py-1 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                  className="w-full min-h-[44px] sm:min-h-0 bg-white text-xs font-bold text-slate-800 pl-7 pr-6 py-1.5 sm:py-1 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
                 />
                 <span className="absolute right-2 top-1/2 -translate-y-1/2 text-[10px] font-semibold text-slate-400">
                   zł
@@ -1291,7 +1291,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   value={maxPrice}
                   onChange={(e) => handleMaxPriceChange(e.target.value)}
                   placeholder="20 000"
-                  className="w-full bg-white text-xs font-bold text-slate-800 pl-7 pr-6 py-1 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
+                  className="w-full min-h-[44px] sm:min-h-0 bg-white text-xs font-bold text-slate-800 pl-7 pr-6 py-1.5 sm:py-1 rounded-lg border border-slate-200 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-colors"
                 />
                 <span className="absolute right-2 top-1/2 -translate-y-1/2 text-[10px] font-semibold text-slate-400">
                   zł
@@ -1307,7 +1307,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   setMinPrice("");
                   setMaxPrice("");
                 }}
-                className={`px-1.5 py-0.5 text-[10px] font-semibold rounded transition-colors ${
+                className={`min-h-[36px] sm:min-h-0 px-2 py-1 sm:px-1.5 sm:py-0.5 text-[10px] font-semibold rounded transition-colors cursor-pointer ${
                   !minPrice && !maxPrice
                     ? "bg-slate-800 text-white font-bold"
                     : "bg-white hover:bg-slate-100 text-slate-500 border border-slate-200"
@@ -1320,7 +1320,7 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
                   key={p}
                   type="button"
                   onClick={() => setMaxPrice(String(p))}
-                  className={`flex-1 py-0.5 text-[10px] font-semibold rounded transition-colors whitespace-nowrap ${
+                  className={`min-h-[36px] sm:min-h-0 flex-1 py-1 sm:py-0.5 px-1.5 text-[10px] font-semibold rounded transition-colors whitespace-nowrap cursor-pointer ${
                     maxPrice === String(p)
                       ? "bg-emerald-600 text-white font-bold"
                       : "bg-white hover:bg-slate-100 text-slate-700 border border-slate-200"
@@ -1333,11 +1333,11 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
           </div>
 
           {/* Search Trigger Button */}
-          <div className="md:col-span-2 flex flex-col justify-end">
+          <div className="lg:col-span-2 flex flex-col justify-end">
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full h-11 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl flex items-center justify-center gap-2 transition-all shadow-md shadow-blue-500/25 active:scale-[0.98] disabled:opacity-60"
+              className="w-full min-h-[44px] h-11 bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-wider rounded-xl flex items-center justify-center gap-2 transition-all shadow-md shadow-blue-500/25 active:scale-[0.98] disabled:opacity-60 cursor-pointer"
             >
               {isLoading ? (
                 <RefreshCw className="w-4 h-4 animate-spin" />
@@ -1350,16 +1350,16 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
         </div>
 
         {/* BOTTOM CONTROLS: LIVE REFRESH & SORTING */}
-        <div className="pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3 text-xs">
-          <label className="inline-flex items-center gap-2 cursor-pointer select-none">
+        <div className="pt-2.5 border-t border-slate-100 flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-3 text-xs">
+          <label className="inline-flex items-center gap-2 cursor-pointer select-none min-h-[40px] sm:min-h-0">
             <input
               type="checkbox"
               checked={forceLive}
               onChange={(e) => setForceLive(e.target.checked)}
-              className="rounded text-blue-600 focus:ring-blue-500 w-4 h-4 cursor-pointer"
+              className="rounded text-blue-600 focus:ring-blue-500 w-4 h-4 cursor-pointer shrink-0"
             />
             <span className="flex items-center gap-1.5 font-semibold text-slate-700">
-              <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+              <Sparkles className="w-3.5 h-3.5 text-amber-500 shrink-0" />
               Принудительный LIVE-запрос к Fly.pl
               <span className="text-[10px] text-slate-400 font-normal hidden sm:inline">
                 (обратиться к живому скраперу прямо сейчас)
@@ -1367,13 +1367,13 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
             </span>
           </label>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 w-full sm:w-auto">
             <span className="text-slate-400 font-semibold shrink-0">Сортировка:</span>
-            <div className="relative shrink-0">
+            <div className="relative flex-1 sm:flex-initial shrink-0">
               <select
                 value={orderBy}
                 onChange={(e) => setOrderBy(e.target.value)}
-                className="appearance-none bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-700 pl-3.5 pr-10 py-1.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
+                className="appearance-none w-full sm:w-auto min-h-[44px] sm:min-h-0 bg-slate-50 hover:bg-slate-100 text-xs font-semibold text-slate-700 pl-3.5 pr-10 py-2 sm:py-1.5 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
               >
                 <option value="price">Сначала дешёвые (цена ↑)</option>
                 <option value="rating">По рейтингу TripAdvisor</option>
@@ -1402,11 +1402,11 @@ export const SearchHeader: React.FC<Props> = ({ onSearch, isLoading, initialPres
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-2 shrink-0 self-start md:self-auto">
+            <div className="flex flex-wrap items-center gap-2 shrink-0 w-full md:w-auto">
               <button
                 type="button"
                 onClick={onSaveMonitor}
-                className="px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm hover:shadow transition-all cursor-pointer whitespace-nowrap active:scale-[0.98]"
+                className="w-full sm:w-auto min-h-[44px] sm:min-h-0 px-4 py-2.5 rounded-xl bg-amber-600 hover:bg-amber-700 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-sm hover:shadow transition-all cursor-pointer whitespace-nowrap active:scale-[0.98]"
                 title="Настроить авто-сканирование и Telegram-уведомления"
               >
                 <BellRing className="w-4 h-4 text-white shrink-0" />

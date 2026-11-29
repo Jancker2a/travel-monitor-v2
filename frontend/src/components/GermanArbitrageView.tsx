@@ -22,6 +22,7 @@ import {
 import { getArbitrageDeals, getArbitrageStatus } from "../services/api";
 import { ArbitrageStatus } from "../types";
 import { LoadingSpinner } from "./common/LoadingSpinner";
+import { useIsTabletOrMobile } from "../hooks/useMediaQuery";
 
 export interface ArbitrageDeal {
   hotel_id: string;
@@ -82,8 +83,10 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
   const [isLoading, setIsLoading] = useState(false);
   const [minSavings, setMinSavings] = useState(300);
 
-  // View mode: Table (default) vs Cards
+  // View mode: Table (default on desktop >=1024px), always Cards on <1024px
+  const isTabletOrMobile = useIsTabletOrMobile();
   const [viewMode, setViewMode] = useState<"table" | "cards">("table");
+  const effectiveViewMode = isTabletOrMobile ? "cards" : viewMode;
 
   // Filtering states
   const [searchQuery, setSearchQuery] = useState("");
@@ -304,8 +307,8 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
             )}
           </div>
 
-          <div className="flex items-center gap-3 shrink-0 self-start lg:self-center">
-            <div className="flex items-center gap-2 text-xs bg-slate-800/90 px-3 py-1.5 rounded-xl border border-slate-700 shadow-xs">
+          <div className="flex items-center gap-2.5 sm:gap-3 shrink-0 self-start lg:self-center flex-wrap w-full lg:w-auto">
+            <div className="flex items-center gap-2 text-xs bg-slate-800/90 px-3 py-1.5 min-h-[44px] lg:min-h-0 rounded-xl border border-slate-700 shadow-xs flex-1 sm:flex-initial justify-between sm:justify-start">
               <span className="text-slate-400 font-semibold">Мин. выгода:</span>
               <select
                 value={minSavings}
@@ -321,9 +324,10 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
             </div>
 
             <button
+              type="button"
               onClick={loadDeals}
               disabled={isLoading}
-              className="p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white transition-colors border border-slate-700 shadow-xs cursor-pointer disabled:opacity-50"
+              className="min-w-[44px] min-h-[44px] lg:min-w-0 lg:min-h-0 p-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white transition-colors border border-slate-700 shadow-xs cursor-pointer disabled:opacity-50 flex items-center justify-center shrink-0"
               title="Обновить предложения"
             >
               <RefreshCw className={`w-4 h-4 ${isLoading ? "animate-spin text-blue-400" : ""}`} />
@@ -335,8 +339,8 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
       {/* 2. Controls Toolbar: View Switcher, Search, Filters & Sorting */}
       <div className="bg-white p-3.5 sm:p-4 rounded-2xl border border-slate-200 shadow-xs space-y-3">
         <div className="flex items-center justify-between flex-wrap gap-3">
-          {/* View Mode Toggle: Таблица vs Карточки */}
-          <div className="flex items-center gap-2">
+          {/* View Mode Toggle: Таблица vs Карточки (desktop >=1024px) */}
+          <div className="hidden lg:flex items-center gap-2">
             <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider">
               Режим:
             </span>
@@ -371,7 +375,7 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
           </div>
 
           {/* Quick Counter */}
-          <div className="text-xs font-semibold text-slate-600 flex items-center gap-2">
+          <div className="text-xs font-semibold text-slate-600 flex items-center gap-2 flex-wrap">
             <span>
               Показано: <b className="text-slate-900 font-extrabold">{sortedDeals.length}</b> из {deals.length}
             </span>
@@ -384,21 +388,21 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
         </div>
 
         {/* Filter Inputs Row */}
-        <div className="flex items-center gap-2.5 flex-wrap pt-1 border-t border-slate-100">
+        <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5 pt-2 border-t border-slate-100">
           {/* Search Input */}
-          <div className="relative min-w-[200px] flex-1">
+          <div className="relative col-span-2 sm:flex-1 sm:min-w-[200px]">
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="🔍 Поиск по отелю, туроператору или городу..."
-              className="w-full pl-3.5 pr-8 py-2 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 font-medium text-slate-900"
+              className="w-full min-h-[44px] lg:min-h-0 pl-3.5 pr-8 py-2 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500/20 focus:border-blue-500 font-medium text-slate-900"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => setSearchQuery("")}
-                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-0.5"
+                className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1 cursor-pointer"
               >
                 <X className="w-3.5 h-3.5" />
               </button>
@@ -406,11 +410,11 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
           </div>
 
           {/* Country Filter */}
-          <div className="relative">
+          <div className="relative w-full sm:w-auto">
             <select
               value={selectedCountry}
               onChange={(e) => setSelectedCountry(e.target.value)}
-              className="appearance-none text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
+              className="appearance-none w-full sm:w-auto max-w-full min-h-[44px] lg:min-h-0 text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
             >
               <option value="all">Все страны</option>
               {availableCountries.map((c) => (
@@ -423,11 +427,11 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
           </div>
 
           {/* Polish Departure Airport Filter */}
-          <div className="relative">
+          <div className="relative w-full sm:w-auto">
             <select
               value={selectedAirport}
               onChange={(e) => setSelectedAirport(e.target.value)}
-              className="appearance-none text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
+              className="appearance-none w-full sm:w-auto max-w-full min-h-[44px] lg:min-h-0 text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
             >
               <option value="all">Все аэропорты Польши</option>
               {availableAirports.map((ap) => (
@@ -440,11 +444,11 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
           </div>
 
           {/* Stars Filter */}
-          <div className="relative">
+          <div className="relative w-full sm:w-auto">
             <select
               value={selectedStars}
               onChange={(e) => setSelectedStars(e.target.value)}
-              className="appearance-none text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
+              className="appearance-none w-full sm:w-auto max-w-full min-h-[44px] lg:min-h-0 text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
             >
               <option value="all">Все звёзды</option>
               <option value="5">5★ отели</option>
@@ -455,7 +459,7 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
           </div>
 
           {/* Sort By Select */}
-          <div className="relative">
+          <div className="relative w-full sm:w-auto">
             <select
               value={`${sortField}_${sortAsc ? "asc" : "desc"}`}
               onChange={(e) => {
@@ -463,7 +467,7 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
                 setSortField(f as SortField);
                 setSortAsc(d === "asc");
               }}
-              className="appearance-none text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
+              className="appearance-none w-full sm:w-auto max-w-full min-h-[44px] lg:min-h-0 text-xs sm:text-sm py-2 pl-3 pr-8 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl font-semibold text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500/20 cursor-pointer transition-colors"
             >
               <option value="savings_pln_desc">💰 Выгода zł (макс сначала)</option>
               <option value="savings_pln_asc">💰 Выгода zł (мин сначала)</option>
@@ -484,7 +488,7 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
             <button
               type="button"
               onClick={handleClearFilters}
-              className="text-xs font-bold text-rose-600 hover:text-rose-700 bg-rose-50 hover:bg-rose-100 px-3 py-2 rounded-xl transition-colors cursor-pointer border border-rose-200"
+              className="col-span-2 sm:col-span-1 min-h-[44px] lg:min-h-0 text-xs font-bold text-rose-600 hover:text-rose-700 bg-rose-50 hover:bg-rose-100 px-3 py-2 rounded-xl transition-colors cursor-pointer border border-rose-200"
             >
               Сбросить
             </button>
@@ -492,7 +496,7 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
         </div>
       </div>
 
-      {/* 3. Main Content: Table View vs Cards View */}
+      {/* 3. Main Content: Table View (>=1024px) vs Cards View (<1024px or toggle) */}
       {isLoading ? (
         <LoadingSpinner
           variant="card"
@@ -501,7 +505,7 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
           description="Поиск сопоставимых предложений немецких туроператоров с учетом состава пассажиров, дат и трансфера"
         />
       ) : sortedDeals.length === 0 ? (
-        <div className="bg-white rounded-3xl p-12 text-center border border-slate-200 shadow-sm max-w-xl mx-auto">
+        <div className="bg-white rounded-3xl p-8 sm:p-12 text-center border border-slate-200 shadow-sm max-w-xl mx-auto">
           <div className="text-4xl mb-3">🔍</div>
           <h3 className="text-base font-bold text-slate-800 mb-1">
             {deals.length === 0
@@ -515,21 +519,23 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
           </p>
           {isFiltered ? (
             <button
+              type="button"
               onClick={handleClearFilters}
-              className="text-xs font-bold text-blue-600 hover:text-blue-700 bg-blue-50 px-4 py-2 rounded-xl transition-colors cursor-pointer"
+              className="min-h-[44px] lg:min-h-0 text-xs font-bold text-blue-600 hover:text-blue-700 bg-blue-50 px-4 py-2 rounded-xl transition-colors cursor-pointer"
             >
               Сбросить фильтры
             </button>
           ) : (
             <button
+              type="button"
               onClick={() => setMinSavings(100)}
-              className="text-xs font-bold text-blue-600 hover:text-blue-700 bg-blue-50 px-4 py-2 rounded-xl transition-colors cursor-pointer"
+              className="min-h-[44px] lg:min-h-0 text-xs font-bold text-blue-600 hover:text-blue-700 bg-blue-50 px-4 py-2 rounded-xl transition-colors cursor-pointer"
             >
               Попробовать с порогом от 100 zł
             </button>
           )}
         </div>
-      ) : viewMode === "table" ? (
+      ) : effectiveViewMode === "table" ? (
         /* TABLE VIEW */
         <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-xs">
           <div className="overflow-x-auto">
@@ -644,9 +650,9 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
                               />
                             </div>
 
-                            {/* Large Hover Zoom Popover */}
+                            {/* Large Hover Zoom Popover (desktop hover only) */}
                             <div
-                              className={`hidden group-hover/thumb:block absolute left-0 ${
+                              className={`hidden lg:group-hover/thumb:block absolute left-0 ${
                                 isNearBottom ? "bottom-0" : "top-0"
                               } z-50 w-[360px] sm:w-[400px] rounded-2xl overflow-hidden bg-white shadow-2xl border-2 border-white ring-1 ring-slate-900/15 pointer-events-none transition-all duration-200 animate-in fade-in zoom-in-95`}
                             >
@@ -904,8 +910,8 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
                   {onOpenPassport && (
                     <button
                       type="button"
-                      onClick={() => onOpenPassport(d.hotel_id)}
-                      className="absolute top-3 left-3 bg-slate-900/75 hover:bg-slate-900 text-white text-[11px] font-bold px-2.5 py-1 rounded-xl shadow-md backdrop-blur-xs flex items-center gap-1 transition-colors cursor-pointer"
+                      onClick={() => onOpenPassport?.(d.hotel_id)}
+                      className="absolute top-3 left-3 min-h-[40px] lg:min-h-0 bg-slate-900/75 hover:bg-slate-900 text-white text-[11px] font-bold px-3 py-1.5 rounded-xl shadow-md backdrop-blur-xs flex items-center gap-1 transition-colors cursor-pointer"
                     >
                       <Sparkles className="w-3 h-3 text-amber-400" />
                       <span>Паспорт</span>
@@ -994,36 +1000,36 @@ export const GermanArbitrageView: React.FC<GermanArbitrageViewProps> = ({
                   <div className="w-full py-1.5 px-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-bold text-center">
                     {d.verdict}
                   </div>
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2 flex-wrap sm:flex-nowrap">
                     <a
                       href={d.berlin_booking_url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 py-2 px-3 rounded-xl bg-[#034ea2] hover:bg-[#023b7a] text-white text-xs font-bold text-center flex items-center justify-center gap-1 transition-colors shadow-xs"
+                      className="flex-1 min-h-[44px] py-2 px-3 rounded-xl bg-[#034ea2] hover:bg-[#023b7a] text-white text-xs font-bold text-center flex items-center justify-center gap-1 transition-colors shadow-xs whitespace-nowrap"
                     >
                       <span>
                         {d.berlin_booking_url && d.berlin_booking_url.includes("check24")
                           ? "🇩🇪 Check24 BER"
                           : "🇩🇪 BER Вылет"}
                       </span>
-                      <ExternalLink className="w-3.5 h-3.5" />
+                      <ExternalLink className="w-3.5 h-3.5 shrink-0" />
                     </a>
                     {d.polish_booking_url && (
                       <a
                         href={d.polish_booking_url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex-1 py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold text-center flex items-center justify-center gap-1 transition-colors border border-slate-200"
+                        className="flex-1 min-h-[44px] py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold text-center flex items-center justify-center gap-1 transition-colors border border-slate-200 whitespace-nowrap"
                       >
                         <span>🇵🇱 Польша</span>
-                        <ExternalLink className="w-3.5 h-3.5" />
+                        <ExternalLink className="w-3.5 h-3.5 shrink-0" />
                       </a>
                     )}
                     {onToggleWatchlist && (
                       <button
                         type="button"
                         onClick={() => onToggleWatchlist(d)}
-                        className={`p-2 rounded-xl border transition-colors cursor-pointer ${
+                        className={`min-w-[44px] min-h-[44px] p-2 rounded-xl border transition-colors cursor-pointer flex items-center justify-center shrink-0 ${
                           watched
                             ? "bg-amber-50 text-amber-500 border-amber-300"
                             : "bg-slate-100 hover:bg-slate-200 text-slate-400 hover:text-slate-600 border-slate-200"

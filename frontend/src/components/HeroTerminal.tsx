@@ -125,11 +125,11 @@ export const HeroTerminal: React.FC<HeroTerminalProps> = ({
           <div className="kpi-card-icon-box kpi-icon--price">
             <Tag className="w-5 h-5" />
           </div>
-          <div className="kpi-card-info">
-            <div className="kpi-card-number">
+          <div className="kpi-card-info min-w-0 flex-1">
+            <div className="kpi-card-number truncate max-w-full">
               {kpi.minPricePln ? `${kpi.minPricePln.toLocaleString("ru-RU")} zł` : "—"}
             </div>
-            <div className="kpi-card-title truncate max-w-[280px]" title={kpi.minPriceHotel || "Минимальная цена"}>
+            <div className="kpi-card-title max-w-full min-w-0 line-clamp-2 sm:truncate" title={kpi.minPriceHotel || "Минимальная цена"}>
               {kpi.minPriceHotel ? `${kpi.minPriceHotel} (${kpi.minPriceDate || ""})` : "Мин. цена в туре"}
             </div>
           </div>
@@ -147,13 +147,13 @@ export const HeroTerminal: React.FC<HeroTerminalProps> = ({
           <div className="kpi-card-icon-box kpi-icon--buy">
             <Flame className="w-5 h-5" />
           </div>
-          <div className="kpi-card-info">
-            <div className="kpi-card-number text-emerald-600">
+          <div className="kpi-card-info min-w-0 flex-1">
+            <div className="kpi-card-number text-emerald-600 truncate max-w-full">
               {kpi.buyNowCount !== undefined ? pluralizeHotels(kpi.buyNowCount) : "—"}
             </div>
-            <div className="kpi-card-title flex items-center gap-1">
+            <div className="kpi-card-title flex items-center gap-1 flex-wrap min-w-0 max-w-full">
               <span>К покупке сейчас</span>
-              <span className="text-[10px] font-black bg-emerald-100 text-emerald-800 px-1 py-0.2 rounded">
+              <span className="text-[10px] font-black bg-emerald-100 text-emerald-800 px-1 py-0.2 rounded shrink-0">
                 Score 80+
               </span>
             </div>
@@ -176,8 +176,8 @@ export const HeroTerminal: React.FC<HeroTerminalProps> = ({
           <div className="kpi-card-icon-box kpi-icon--drop">
             <TrendingDown className="w-5 h-5" />
           </div>
-          <div className="kpi-card-info min-w-0">
-            <div className="kpi-card-number text-blue-600 flex items-baseline gap-1.5 flex-wrap">
+          <div className="kpi-card-info min-w-0 flex-1">
+            <div className="kpi-card-number text-blue-600 flex items-baseline gap-1.5 flex-wrap min-w-0 max-w-full">
               {kpi.dropped48hCount && kpi.dropped48hCount > 0 ? (
                 <>
                   <span>{pluralizeHotels(kpi.dropped48hCount)}</span>
@@ -192,7 +192,7 @@ export const HeroTerminal: React.FC<HeroTerminalProps> = ({
               )}
             </div>
             <div
-              className="kpi-card-title truncate max-w-[280px]"
+              className="kpi-card-title max-w-full min-w-0 line-clamp-2 sm:truncate"
               title={
                 kpi.dropped48hTopHotel
                   ? `Максимальное снижение: ${kpi.dropped48hTopHotel} (−${kpi.dropped48hMaxPln || 0} zł / −${kpi.dropped48hMaxPct || 0}%)`
@@ -200,7 +200,7 @@ export const HeroTerminal: React.FC<HeroTerminalProps> = ({
               }
             >
               {kpi.dropped48hCount && kpi.dropped48hCount > 0 && kpi.dropped48hTopHotel ? (
-                <span>
+                <span className="break-words">
                   Топ: <b className="text-slate-800 font-bold">{kpi.dropped48hTopHotel}</b>{" "}
                   {kpi.dropped48hMaxPct ? (
                     <span className="text-emerald-600 font-extrabold">(−{kpi.dropped48hMaxPct}%)</span>
@@ -218,13 +218,13 @@ export const HeroTerminal: React.FC<HeroTerminalProps> = ({
           <div className="kpi-card-icon-box kpi-icon--time">
             <Clock className="w-5 h-5" />
           </div>
-          <div className="kpi-card-info">
-            <div className="kpi-card-number text-slate-700">
+          <div className="kpi-card-info min-w-0 flex-1">
+            <div className="kpi-card-number text-slate-700 truncate max-w-full">
               {kpi.lastUpdatedText || "только что"}
             </div>
             <div className="kpi-status-tag">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              <span>LIVE мониторинг</span>
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+              <span className="truncate">LIVE мониторинг</span>
             </div>
           </div>
         </div>

@@ -150,42 +150,43 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
 
   return (
     <>
-      {/* Mobile Backdrop */}
+      {/* Backdrop (click-outside works everywhere) */}
       {isOpen && (
         <div
           onClick={onToggle}
-          className="fixed inset-0 bg-slate-900/60 z-30 lg:hidden backdrop-blur-sm"
+          className="fixed inset-0 bg-slate-900/60 z-40 backdrop-blur-sm"
         />
       )}
 
       {/* Main Sidebar */}
       <aside
         id="sidebar"
-        className={`fixed top-0 bottom-0 left-0 z-40 bg-slate-900 text-slate-200 w-72 flex flex-col border-r border-slate-800 transition-transform duration-300 ease-in-out ${
+        className={`fixed top-0 bottom-0 left-0 z-50 bg-slate-900 text-slate-200 w-[min(85vw,320px)] sm:w-72 flex flex-col border-r border-slate-800 transition-transform duration-300 ease-in-out ${
           isOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
         {/* Sidebar Header */}
-        <div className="p-4 border-b border-slate-800 flex items-center justify-between">
-          <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-white shadow-md shadow-blue-500/20">
+        <div className="p-4 border-b border-slate-800 flex items-center justify-between gap-2">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-white shadow-md shadow-blue-500/20 shrink-0">
               ✈️
             </div>
-            <div>
+            <div className="min-w-0">
               <div className="text-sm font-extrabold tracking-tight text-white flex items-center gap-1.5">
-                <span>TRAVEL MONITOR</span>
-                <span className="text-[9px] font-bold bg-blue-500/20 text-blue-400 px-1 py-0.2 rounded border border-blue-500/30">
+                <span className="truncate">TRAVEL MONITOR</span>
+                <span className="text-[9px] font-bold bg-blue-500/20 text-blue-400 px-1 py-0.2 rounded border border-blue-500/30 shrink-0">
                   v2.0
                 </span>
               </div>
-              <p className="text-[10px] text-slate-400">Радар цен & Meta-Search</p>
+              <p className="text-[10px] text-slate-400 truncate">Радар цен & Meta-Search</p>
             </div>
           </div>
 
           <button
             id="sidebarClose"
+            type="button"
             onClick={onToggle}
-            className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors"
+            className="min-w-[44px] min-h-[44px] lg:min-w-0 lg:min-h-0 lg:p-1.5 flex items-center justify-center rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors shrink-0"
             title="Свернуть панель"
           >
             <ChevronLeft className="w-4 h-4" />
@@ -195,51 +196,54 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
         {/* Global Nav Modes */}
         <div className="p-3 border-b border-slate-800 space-y-1">
           <button
+            type="button"
             onClick={() => {
               onOpenSearch();
             }}
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold transition-all ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2 min-h-[44px] lg:min-h-0 rounded-xl text-xs font-semibold transition-all ${
               activeTab === "search"
                 ? "bg-blue-600 text-white shadow-sm shadow-blue-500/30"
                 : "text-slate-300 hover:bg-slate-800 hover:text-white"
             }`}
           >
-            <Search className="w-4 h-4 text-blue-400" />
+            <Search className="w-4 h-4 text-blue-400 shrink-0" />
             <span>🔍 Интерактивный поиск v2</span>
           </button>
 
           <button
+            type="button"
             onClick={() => {
               onOpenArbitrage();
             }}
-            className={`w-full flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold transition-all ${
+            className={`w-full flex items-center gap-2.5 px-3 py-2 min-h-[44px] lg:min-h-0 rounded-xl text-xs font-semibold transition-all ${
               activeTab === "arbitrage"
                 ? "bg-blue-600 text-white shadow-sm shadow-blue-500/30"
                 : "text-slate-300 hover:bg-slate-800 hover:text-white"
             }`}
           >
-            <Scale className="w-4 h-4 text-emerald-400" />
+            <Scale className="w-4 h-4 text-emerald-400 shrink-0" />
             <span>🇩🇪 Немецкий арбитраж (BER)</span>
           </button>
 
           {onOpenMonitors && (
             <div className="space-y-1">
               <button
+                type="button"
                 onClick={() => {
                   onOpenMonitors();
                 }}
-                className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold transition-all ${
+                className={`w-full flex items-center justify-between px-3 py-2 min-h-[44px] lg:min-h-0 rounded-xl text-xs font-semibold transition-all ${
                   activeTab === "my_monitors"
                     ? "bg-blue-600 text-white shadow-sm shadow-blue-500/30"
                     : "text-slate-300 hover:bg-slate-800 hover:text-white"
                 }`}
               >
-                <div className="flex items-center gap-2.5">
-                  <Bell className="w-4 h-4 text-amber-400" />
-                  <span>📡 Мои мониторинги</span>
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <Bell className="w-4 h-4 text-amber-400 shrink-0" />
+                  <span className="truncate">📡 Мои мониторинги</span>
                 </div>
                 {userMonitors && userMonitors.length > 0 && (
-                  <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-blue-500/30 text-blue-200 font-bold border border-blue-400/30">
+                  <span className="text-[10px] px-1.5 py-0.2 rounded-full bg-blue-500/30 text-blue-200 font-bold border border-blue-400/30 shrink-0">
                     {userMonitors.length}
                   </span>
                 )}
@@ -249,13 +253,13 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
               {userMonitors && userMonitors.length > 0 && (
                 <div className="pl-3 pr-1 py-1 space-y-0.5 border-l-2 border-slate-800 ml-3">
                   {userMonitors.map((m) => {
-                    const isSelected = activeUserMonitorId === m.id && activeTab === "search";
+                    const isSelected = activeUserMonitorId === m.id;
                     return (
                       <button
                         key={m.id}
                         type="button"
                         onClick={() => onSelectUserMonitor && onSelectUserMonitor(m)}
-                        className={`w-full text-left flex items-center justify-between px-2 py-1.5 rounded-lg text-[11px] transition-colors ${
+                        className={`w-full text-left flex items-center justify-between px-2 py-1.5 min-h-[40px] lg:min-h-0 rounded-lg text-[11px] transition-colors ${
                           isSelected
                             ? "bg-sky-500/20 text-sky-300 font-bold border border-sky-500/40"
                             : "text-slate-400 hover:text-slate-200 hover:bg-slate-800/60 font-medium"
@@ -296,7 +300,7 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
               if (isSecondary) {
                 return (
                   <details key={grp.group} className="space-y-1 group/sec">
-                    <summary className="px-2 py-1 text-[11px] font-bold text-slate-400 hover:text-slate-200 flex items-center justify-between cursor-pointer select-none list-none">
+                    <summary className="px-2 py-1.5 min-h-[40px] lg:min-h-0 text-[11px] font-bold text-slate-400 hover:text-slate-200 flex items-center justify-between cursor-pointer select-none list-none">
                       <span className="flex items-center gap-1.5">
                         <span>{grp.icon}</span>
                         <span>{grp.group}</span>
@@ -309,8 +313,9 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
                         return (
                           <button
                             key={item.id}
+                            type="button"
                             onClick={() => onSelectFilter(item.id)}
-                            className={`w-full text-left flex items-center justify-between px-3 py-1.5 rounded-lg text-xs transition-colors ${
+                            className={`w-full text-left flex items-center justify-between px-3 py-1.5 min-h-[44px] lg:min-h-0 rounded-lg text-xs transition-colors ${
                               isSelected
                                 ? "bg-sky-500/20 text-sky-300 font-semibold border border-sky-500/40"
                                 : "text-slate-400 hover:text-slate-100 hover:bg-slate-800/60"
@@ -318,7 +323,7 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
                           >
                             <span className="truncate">{item.title}</span>
                             {item.badge && (
-                              <span className="text-[9px] bg-amber-500/20 text-amber-300 px-1 py-0.2 rounded border border-amber-500/30 font-bold">
+                              <span className="text-[9px] bg-amber-500/20 text-amber-300 px-1 py-0.2 rounded border border-amber-500/30 font-bold shrink-0">
                                 {item.badge}
                               </span>
                             )}
@@ -341,8 +346,9 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
                     return (
                       <button
                         key={item.id}
+                        type="button"
                         onClick={() => onSelectFilter(item.id)}
-                        className={`w-full text-left flex items-center justify-between px-3 py-1.5 rounded-lg text-xs transition-colors ${
+                        className={`w-full text-left flex items-center justify-between px-3 py-1.5 min-h-[44px] lg:min-h-0 rounded-lg text-xs transition-colors ${
                           isSelected
                             ? "bg-sky-500/20 text-sky-300 font-semibold border border-sky-500/40"
                             : "text-slate-400 hover:text-slate-100 hover:bg-slate-800/60"
@@ -350,7 +356,7 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
                       >
                         <span className="truncate">{item.title}</span>
                         {item.badge && (
-                          <span className="text-[9px] bg-amber-500/20 text-amber-300 px-1 py-0.2 rounded border border-amber-500/30 font-bold">
+                          <span className="text-[9px] bg-amber-500/20 text-amber-300 px-1 py-0.2 rounded border border-amber-500/30 font-bold shrink-0">
                             {item.badge}
                           </span>
                         )}
@@ -375,7 +381,7 @@ export const SidebarNavigation: React.FC<SidebarNavigationProps> = ({
                 <button
                   type="button"
                   onClick={onOpenAuth}
-                  className="w-full py-2 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs text-center transition-all cursor-pointer shadow-sm hover:shadow-md"
+                  className="w-full py-2.5 min-h-[44px] lg:min-h-0 lg:py-2 px-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs text-center transition-all cursor-pointer shadow-sm hover:shadow-md"
                 >
                   Войти / Регистрация
                 </button>

@@ -11,6 +11,9 @@ import { HotelPassport, SearchHotelItem, HotelHistoryPoint } from "../types";
 import { getHotelPassport, getHotelNormalizedHistory } from "../services/api";
 import { FILTER_PRESETS } from "../constants/presets";
 import { LoadingSpinner } from "./common/LoadingSpinner";
+import { useMediaQuery } from "../hooks/useMediaQuery";
+import { usePlotlyResize } from "../hooks/usePlotlyResize";
+import { useBodyScrollLock } from "../hooks/useBodyScrollLock";
 
 declare global {
   interface Window {
@@ -51,13 +54,18 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
   const [customHistoryTitle, setCustomHistoryTitle] = useState<string>("");
 
   const chartContainerRef = useRef<HTMLDivElement>(null);
+  const isCompactMobile = useMediaQuery("(max-width: 639px)");
+
+  useBodyScrollLock(Boolean(hotelId), onClose);
 
   // Fetch passport data
   useEffect(() => {
     if (!hotelId) {
       setPassport(null);
+      setIsLoading(false);
       return;
     }
+    let cancelled = false;
     setIsLoading(true);
     setActivePhotoIdx(0);
     setActiveTab("ai");
@@ -113,9 +121,19 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
       };
 
     getHotelPassport(hotelId, filterId || undefined, hints)
-      .then((data) => setPassport(data))
-      .catch((err) => console.error("Failed to load hotel passport:", err))
-      .finally(() => setIsLoading(false));
+      .then((data) => {
+        if (!cancelled) setPassport(data);
+      })
+      .catch((err) => {
+        if (!cancelled) console.error("Failed to load hotel passport:", err);
+      })
+      .finally(() => {
+        if (!cancelled) setIsLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
   }, [hotelId, filterId, hotelItem, searchTravelers, searchAirports]);
 
   const filterPreset = filterId ? FILTER_PRESETS[filterId] : undefined;
@@ -161,14 +179,26 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
   }, [chartSource, passport]);
 
   const activeHistoryPoints: HotelHistoryPoint[] = useMemo(() => {
-    if (resolvedChartSource === "custom" && customHistoryPoints && customHistoryPoints.length > 0) {
+    if (resolvedChartSource === "custom" && Array.isArray(customHistoryPoints) && customHistoryPoints.length > 0) {
       return customHistoryPoints;
     }
-    if (resolvedChartSource === "reference" && passport?.reference_history?.history_points) {
+    if (resolvedChartSource === "reference" && Array.isArray(passport?.reference_history?.history_points)) {
       return passport.reference_history.history_points;
     }
-    return passport?.history_points || [];
+    return Array.isArray(passport?.history_points) ? passport.history_points : [];
   }, [resolvedChartSource, customHistoryPoints, passport]);
+
+  usePlotlyResize(
+    [chartContainerRef],
+    [
+      Boolean(hotelId),
+      activeTab,
+      resolvedChartSource,
+      historyRange,
+      activeHistoryPoints.length,
+      isCompactMobile,
+    ]
+  );
 
   // Render Plotly Price History Chart when history tab is activated
   useEffect(() => {
@@ -177,9 +207,11 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
     }
 
     // Real Tour History
-    const allHistory = activeHistoryPoints;
+    const allHistory = Array.isArray(activeHistoryPoints) ? activeHistoryPoints : [];
     if (!allHistory.length || (passport.data_maturity_tier === 0 && resolvedChartSource === "current")) {
-      window.Plotly.purge(chartContainerRef.current);
+      try {
+        window.Plotly.purge(chartContainerRef.current);
+      } catch (_) {}
       return;
     }
 
@@ -363,33 +395,41 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
       });
     }
 
+    const chartHeight = isCompactMobile ? 230 : 320;
     const layout = {
       title: {
         text: isReferenceActive
-          ? `Каноническая история: ${passport.reference_history?.title || "1:1"} (${dynamicPartyLabel} • ${userNights}н)`
+          ? (isCompactMobile
+              ? `Каноническая 1:1 (${dynamicPartyLabel} • ${userNights}н)`
+              : `Каноническая история: ${passport.reference_history?.title || "1:1"} (${dynamicPartyLabel} • ${userNights}н)`)
           : isCustomActive
-            ? `История из радара: ${customHistoryTitle} (${dynamicPartyLabel} • ${userNights}н)`
-            : `Динамика цены тура (${dynamicPartyLabel} • ${userNights} ночей, с перелётом)`,
-        font: { size: 12.5, family: "Inter, sans-serif", color: "#0f172a" },
-        x: 0.05,
+            ? `История: ${customHistoryTitle} (${dynamicPartyLabel} • ${userNights}н)`
+            : `Динамика цены тура (${dynamicPartyLabel} • ${userNights}н)`,
+        font: { size: isCompactMobile ? 11 : 12.5, family: "Inter, sans-serif", color: "#0f172a" },
+        x: isCompactMobile ? 0.02 : 0.05,
       },
-      margin: { l: 55, r: 25, t: 40, b: 40 },
-      height: 320,
+      margin: isCompactMobile
+        ? { l: 42, r: 10, t: 32, b: 36 }
+        : { l: 55, r: 25, t: 40, b: 40 },
+      height: chartHeight,
       paper_bgcolor: "transparent",
       plot_bgcolor: "transparent",
       xaxis: {
         type: "date",
         gridcolor: "#f1f5f9",
         tickfont: { size: 10, color: "#64748b" },
+        nticks: isCompactMobile ? 4 : undefined,
+        automargin: true,
       },
       yaxis: {
-        title: "Цена тура (PLN)",
+        title: isCompactMobile ? undefined : "Цена тура (PLN)",
         gridcolor: "#f1f5f9",
         tickfont: { size: 10, color: "#64748b" },
+        automargin: true,
       },
       shapes,
       annotations,
-      font: { family: "Inter, sans-serif", size: 11 },
+      font: { family: "Inter, sans-serif", size: isCompactMobile ? 10 : 11 },
     };
 
     const config = {
@@ -402,7 +442,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
     } catch (e) {
       console.warn("Plotly tour chart error:", e);
     }
-  }, [activeTab, passport, historyRange, resolvedChartSource, customHistoryPoints, activeHistoryPoints]);
+  }, [activeTab, passport, historyRange, resolvedChartSource, customHistoryPoints, activeHistoryPoints, isCompactMobile]);
 
   const genericPlaceholder =
     "https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80";
@@ -614,19 +654,19 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                 type="button"
                 onClick={onToggleWatchlist}
                 id="drawerHeaderFavBtn"
-                className={`px-3 py-1.5 rounded-lg border text-[12.5px] font-bold flex items-center gap-1.5 transition-all cursor-pointer ${isWatched
+                className={`min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 px-2.5 sm:px-3 py-1.5 rounded-lg border text-[12.5px] font-bold flex items-center justify-center gap-1.5 transition-all cursor-pointer shrink-0 ${isWatched
                   ? "bg-amber-500 hover:bg-amber-600 text-white border-amber-600 shadow-xs"
                   : "bg-white hover:bg-amber-50 text-slate-700 hover:text-amber-600 border-slate-200"
                   }`}
                 title={isWatched ? "Удалить из избранного" : "Добавить в избранное"}
               >
-                <Star className={`w-3.5 h-3.5 ${isWatched ? "fill-white text-white" : "text-amber-500 fill-amber-400"}`} />
-                <span>{isWatched ? "В избранном" : "В избранное"}</span>
+                <Star className={`w-4 h-4 sm:w-3.5 sm:h-3.5 ${isWatched ? "fill-white text-white" : "text-amber-500 fill-amber-400"}`} />
+                <span className="hidden sm:inline">{isWatched ? "В избранном" : "В избранное"}</span>
               </button>
             )}
             {(passport?.tripadvisor_url || hotelItem?.hotel_name) && (
               <a
-                className="btn-drawer-header-ta"
+                className="btn-drawer-header-ta !hidden sm:!inline-flex"
                 href={
                   passport?.tripadvisor_url ||
                   `https://www.tripadvisor.com/Search?q=${encodeURIComponent((hotelItem?.hotel_name || passport?.display_name || "") + " hotel review")}`
@@ -641,7 +681,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
             )}
             {(passport?.youtube_search_url || hotelItem?.hotel_name) && (
               <a
-                className="btn-drawer-header-yt"
+                className="btn-drawer-header-yt !hidden sm:!inline-flex"
                 href={
                   passport?.youtube_search_url ||
                   `https://www.youtube.com/results?search_query=${encodeURIComponent((hotelItem?.hotel_name || passport?.display_name || "") + " обзор отеля")}`
@@ -655,7 +695,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
               </a>
             )}
             <button
-              className="drawer-close-btn"
+              className="drawer-close-btn min-w-[44px] min-h-[44px] lg:min-w-0 lg:min-h-0"
               id="drawerCloseBtn"
               onClick={onClose}
               title="Закрыть"
@@ -699,13 +739,13 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
         </nav>
 
         {/* Scrollable Content */}
-        <div className="drawer-content" id="drawerScrollContent" style={{ overflowY: "auto", padding: "18px 22px" }}>
+        <div className="drawer-content" id="drawerScrollContent" style={{ overflowY: "auto" }}>
           {/* TAB 1: AI-Обзор & Отзывы & YouTube */}
           {activeTab === "ai" && (
             <div className="drawer-tab-panel active" id="tabPanel-ai">
               {/* Photo Gallery Carousel */}
               <div className="drawer-gallery-box" id="drawerGalleryBox">
-                <div className="gallery-stage" style={{ height: "260px" }}>
+                <div className="gallery-stage">
                   <img
                     alt={passport?.display_name || "Фото отеля"}
                     className="gallery-main-img"
@@ -825,7 +865,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                   </div>
                 </div>
 
-                <div className="oracle-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "16px" }}>
+                <div className="oracle-grid">
                   {/* Left: Hotel Dossier */}
                   <div className="oracle-col hotel-col">
                     <div className="oracle-col-title" style={{ fontWeight: 700, fontSize: "12px", color: "#1e293b", marginBottom: "6px" }}>
@@ -990,42 +1030,20 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
               </div>
 
               {/* Other Filters Callout if hotel exists elsewhere */}
-              {passport?.other_filters && passport.other_filters.length > 0 && (
-                <div
-                  style={{
-                    marginTop: "16px",
-                    background: "#f0fdf4",
-                    border: "1px solid #bbf7d0",
-                    borderRadius: "12px",
-                    padding: "12px 16px",
-                    display: "flex",
-                    justifyContent: "space-between",
-                    alignItems: "center",
-                    flexWrap: "wrap",
-                    gap: "8px",
-                  }}
-                >
-                  <div>
-                    <div style={{ fontSize: "12px", fontWeight: 700, color: "#166534" }}>
+              {Array.isArray(passport?.other_filters) && passport.other_filters.length > 0 && (
+                <div className="mt-4 bg-emerald-50 border border-emerald-200 rounded-xl p-3 sm:px-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                  <div className="min-w-0 flex-1">
+                    <div className="text-xs font-bold text-emerald-900 break-words">
                       📂 Отель также отслеживается в {passport.other_filters.length} {passport.other_filters.length === 1 ? "другом фильтре" : "других фильтрах"}
                     </div>
-                    <div style={{ fontSize: "11px", color: "#15803d", marginTop: "2px" }}>
-                      Лучшая цена: от {Math.min(...passport.other_filters.map((f) => f.min_price_pln)).toLocaleString("ru-RU")} zł
+                    <div className="text-[11px] text-emerald-700 mt-0.5">
+                      Лучшая цена: от {Math.min(...passport.other_filters.map((f) => Number(f.min_price_pln ?? 0))).toLocaleString("ru-RU")} zł
                     </div>
                   </div>
                   <button
                     type="button"
                     onClick={() => setActiveTab("packages")}
-                    style={{
-                      background: "#16a34a",
-                      color: "#fff",
-                      border: "none",
-                      padding: "6px 12px",
-                      borderRadius: "6px",
-                      fontSize: "11px",
-                      fontWeight: 700,
-                      cursor: "pointer",
-                    }}
+                    className="min-h-[44px] sm:min-h-0 w-full sm:w-auto shrink-0 bg-emerald-600 hover:bg-emerald-700 text-white border-none px-3.5 py-2 sm:py-1.5 rounded-lg text-[11px] font-bold cursor-pointer transition-colors"
                   >
                     Посмотреть варианты ({passport.other_filters.length}) →
                   </button>
@@ -1208,7 +1226,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                           {/* 3-column Price Horizon Bar - only shown as fallback when no direct flights or departure timeline exist */}
                           {!hasDirectFlights && (
                             <>
-                              <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "10px", marginBottom: "12px" }}>
+                              <div className="horizon-3col-grid">
                                 {/* Early Booking */}
                                 <div style={{ background: "#ffffff", padding: "10px", borderRadius: "8px", border: "1px solid #e2e8f0", textAlign: "center" }}>
                                   <div style={{ fontSize: "11px", color: "#64748b", fontWeight: 600 }}>🏷️ Раннее (D 60+дн)</div>
@@ -1391,7 +1409,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                               </div>
 
                               {/* Side-by-side comparison grid */}
-                              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "8px", marginBottom: "8px" }}>
+                              <div className="direct-comparison-grid">
                                 <div style={{ background: "#ffffff", padding: "8px 10px", borderRadius: "8px", border: "1px solid #e2e8f0" }}>
                                   <div style={{ fontSize: "10px", color: "#64748b", fontWeight: 600 }}>⚡ Горящий тур (срочный вылет):</div>
                                   <div style={{ fontSize: "14px", fontWeight: 800, color: "#b45309" }}>
@@ -1532,8 +1550,8 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                               </div>
 
                               {/* Visual Chronology Steps Cards */}
-                              {passport.horizon_arbitrage.departure_price_story.timeline_steps && passport.horizon_arbitrage.departure_price_story.timeline_steps.length > 0 ? (
-                                <div style={{ display: "grid", gridTemplateColumns: `repeat(${passport.horizon_arbitrage.departure_price_story.timeline_steps.length}, minmax(0, 1fr))`, gap: "8px", marginBottom: "8px" }}>
+                              {Array.isArray(passport.horizon_arbitrage.departure_price_story.timeline_steps) && passport.horizon_arbitrage.departure_price_story.timeline_steps.length > 0 ? (
+                                <div className="timeline-steps-grid">
                                   {passport.horizon_arbitrage.departure_price_story.timeline_steps.map((step) => {
                                     const isRise = step.delta_prev_pln && step.delta_prev_pln > 0;
                                     const isDrop = step.delta_prev_pln && step.delta_prev_pln < 0;
@@ -1641,8 +1659,8 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
 
                     {/* Chart source switcher if 1:1 reference history is available */}
                     {passport?.reference_history && (
-                      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "8px", marginBottom: "10px" }}>
-                        <div style={{ display: "flex", gap: "6px" }}>
+                      <div className="flex items-center justify-between flex-wrap gap-2 mb-2.5">
+                        <div className="flex flex-wrap gap-1.5 w-full sm:w-auto">
                           <button
                             type="button"
                             onClick={() => {
@@ -1782,8 +1800,8 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                     </div>
 
                     {/* Chart container or friendly empty state */}
-                    {(!activeHistoryPoints || activeHistoryPoints.length <= 1) ? (
-                      <div style={{ background: "#f8fafc", border: "1.5px dashed #cbd5e1", borderRadius: "16px", padding: "32px 20px", textAlign: "center", marginBottom: "16px" }}>
+                    {(!Array.isArray(activeHistoryPoints) || activeHistoryPoints.length <= 1) ? (
+                      <div style={{ background: "#f8fafc", border: "1.5px dashed #cbd5e1", borderRadius: "16px", padding: "24px 16px", textAlign: "center", marginBottom: "16px" }}>
                         <div style={{ fontSize: "36px", marginBottom: "8px" }}>📊</div>
                         <h4 style={{ fontSize: "15px", fontWeight: 800, color: "#0f172a", marginBottom: "6px" }}>
                           Мониторинг запущен: первый замер зафиксирован
@@ -1791,19 +1809,19 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                         <p style={{ fontSize: "12px", color: "#64748b", maxWidth: "480px", margin: "0 auto 12px", lineHeight: "1.5" }}>
                           {passport?.maturity_explanation || "Отель обнаружен через расширенный live-поиск. Зафиксирована первая котировка тура, регулярный почасовой мониторинг цен запущен. График динамики будет построен после сбора повторных котировок."}
                         </p>
-                        <div style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "#f1f5f9", padding: "6px 14px", borderRadius: "20px", fontSize: "11.5px", color: "#334155", fontWeight: 700 }}>
+                        <div className="inline-flex flex-wrap items-center justify-center gap-2 bg-slate-100 px-3.5 py-1.5 rounded-2xl text-[11.5px] text-slate-700 font-bold max-w-full">
                           <span>⏱️ Следующий автоматический замер: в течение 60 мин.</span>
-                          <span>•</span>
+                          <span className="hidden sm:inline">•</span>
                           <span>Текущая цена тура: {Math.round(currentPrice).toLocaleString("ru-RU")} zł</span>
                         </div>
                       </div>
                     ) : (
-                      <div className="chart-container-box" style={{ background: "#ffffff", border: "1px solid #e2e8f0", borderRadius: "12px", padding: "10px", marginBottom: "16px" }}>
-                        <div ref={chartContainerRef} id="drawerPlotlyChart" style={{ width: "100%", height: "320px" }} />
+                      <div className="chart-container-box overflow-hidden" style={{ background: "#ffffff", border: "1px solid #e2e8f0", borderRadius: "12px", padding: isCompactMobile ? "6px" : "10px", marginBottom: "16px" }}>
+                        <div ref={chartContainerRef} id="drawerPlotlyChart" style={{ width: "100%", height: isCompactMobile ? "230px" : "320px" }} />
                       </div>
                     )}
 
-                    <div className="benchmarks-grid" style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "10px", marginBottom: "16px" }}>
+                    <div className="benchmarks-grid">
                       <div className="benchmark-card" style={{ background: "#f8fafc", border: "1px solid #e2e8f0", padding: "10px", borderRadius: "10px", textAlign: "center" }}>
                         <div className="lbl" style={{ fontSize: "10px", color: "#64748b", textTransform: "uppercase" }}>
                           Текущая цена тура
@@ -1845,7 +1863,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
               })()}
 
               {/* Cross-Filter callout in Tab 2 */}
-              {passport?.other_filters && passport.other_filters.length > 0 && (
+              {Array.isArray(passport?.other_filters) && passport.other_filters.length > 0 && (
                 <div style={{ background: "#f8fafc", border: "1px solid #e2e8f0", borderRadius: "12px", padding: "14px 16px", marginBottom: "16px" }}>
                   <div style={{ fontSize: "12.5px", fontWeight: 700, color: "#1e293b", marginBottom: "4px", display: "flex", alignItems: "center", gap: "6px" }}>
                     <span>💡</span>
@@ -1858,22 +1876,18 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                     {passport.other_filters.map((f, idx) => (
                       <div
                         key={idx}
+                        className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 p-2.5 sm:px-3 rounded-lg"
                         style={{
-                          display: "flex",
-                          justifyContent: "space-between",
-                          alignItems: "center",
                           background: f.is_exact_match ? "#f0fdf4" : "#ffffff",
-                          padding: "8px 12px",
-                          borderRadius: "8px",
                           border: f.is_exact_match ? "1.5px solid #86efac" : "1px solid #e2e8f0",
                         }}
                       >
-                        <div>
-                          <div style={{ display: "flex", alignItems: "center", gap: "6px", flexWrap: "wrap" }}>
-                            <span style={{ fontSize: "12px", fontWeight: 700, color: "#0f172a" }}>
+                        <div className="min-w-0 flex-1">
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <span className="text-xs font-bold text-slate-900 break-words">
                               {f.title || f.filter_id}
                             </span>
-                            <span style={{ fontSize: "10.5px", fontWeight: 600, color: "#64748b" }}>
+                            <span className="text-[10.5px] font-semibold text-slate-500">
                               ({f.party_str || "Стандарт"} • {f.duration_nights || 7}н)
                             </span>
                             {f.is_exact_match && (
@@ -1882,12 +1896,12 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                               </span>
                             )}
                           </div>
-                          <div style={{ fontSize: "11px", color: "#16a34a", fontWeight: 600, marginTop: "2px" }}>
-                            Цены: от {Math.round(f.min_price_pln).toLocaleString("ru-RU")} zł до {Math.round(f.max_price_pln).toLocaleString("ru-RU")} zł <span style={{ color: "#64748b", fontWeight: 400 }}>({f.snaps_count} замеров)</span>
+                          <div className="text-[11px] text-emerald-600 font-semibold mt-0.5 break-words">
+                            Цены: от {Math.round(Number(f.min_price_pln ?? 0)).toLocaleString("ru-RU")} zł до {Math.round(Number(f.max_price_pln ?? 0)).toLocaleString("ru-RU")} zł <span style={{ color: "#64748b", fontWeight: 400 }}>({f.snaps_count} замеров)</span>
                           </div>
                         </div>
-                        <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-                          {f.history_points && f.history_points.length > 0 && (
+                        <div className="flex items-center gap-2 shrink-0 flex-wrap">
+                          {Array.isArray(f.history_points) && f.history_points.length > 0 && (
                             <button
                               type="button"
                               onClick={() => {
@@ -1899,15 +1913,10 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                                   chartEl.scrollIntoView({ behavior: "smooth", block: "center" });
                                 }
                               }}
+                              className="min-h-[44px] sm:min-h-0 px-3 sm:px-2.5 py-1.5 sm:py-1 rounded-md text-[11px] font-bold cursor-pointer border border-slate-300"
                               style={{
                                 background: resolvedChartSource === "custom" && customHistoryTitle === (f.title || f.filter_id) ? "#0284c7" : "#f1f5f9",
                                 color: resolvedChartSource === "custom" && customHistoryTitle === (f.title || f.filter_id) ? "#ffffff" : "#334155",
-                                border: "1px solid #cbd5e1",
-                                padding: "5px 10px",
-                                borderRadius: "6px",
-                                fontSize: "11px",
-                                fontWeight: 700,
-                                cursor: "pointer",
                               }}
                             >
                               График 📈
@@ -1920,7 +1929,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                                 onSwitchFilter(f.filter_id);
                                 onClose();
                               }}
-                              style={{ background: "#0ea5e9", color: "#ffffff", border: "none", padding: "5px 10px", borderRadius: "6px", fontSize: "11px", fontWeight: 700, cursor: "pointer" }}
+                              className="min-h-[44px] sm:min-h-0 bg-sky-500 hover:bg-sky-600 text-white border-none px-3 sm:px-2.5 py-1.5 sm:py-1 rounded-md text-[11px] font-bold cursor-pointer"
                             >
                               В радар →
                             </button>
@@ -2173,22 +2182,12 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                 Вылеты в текущем фильтре:
               </div>
 
-              <div style={{ maxHeight: "420px", overflowY: "auto", overflowX: "auto", marginBottom: "20px", border: "1px solid #e2e8f0", borderRadius: "8px" }}>
-                <table className="packages-table" style={{ width: "100%", borderCollapse: "collapse", fontSize: "12px" }}>
-                  <thead style={{ position: "sticky", top: 0, zIndex: 10 }}>
-                    <tr style={{ background: "#f8fafc", borderBottom: "2px solid #e2e8f0", textAlign: "left" }}>
-                      <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Даты поездки</th>
-                      <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Длит.</th>
-                      <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Аэропорт</th>
-                      <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Цена</th>
-                      <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Бронь</th>
-                    </tr>
-                  </thead>
-                  <tbody id="drawerPackagesTbody">
-                    {(passport?.available_packages && passport.available_packages.length > 0
-                      ? passport.available_packages
-                      : hotelItem?.current_offer
-                        ? [
+              {(() => {
+                const packagesList: any[] =
+                  Array.isArray(passport?.available_packages) && passport.available_packages.length > 0
+                    ? passport.available_packages
+                    : hotelItem?.current_offer
+                      ? [
                           {
                             checkin_date: hotelItem.current_offer.departure_date,
                             checkout_date: "",
@@ -2198,75 +2197,134 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                             booking_url: hotelItem.current_offer.booking_url || "https://fly.pl",
                           },
                         ]
-                        : []
-                    ).length === 0 ? (
-                      <tr>
-                        <td colSpan={5} style={{ padding: "16px", textAlign: "center", color: "#64748b", fontSize: "12px" }}>
+                      : [];
+
+                return (
+                  <>
+                    {/* Mobile stacked cards (<640px) */}
+                    <div className="sm:hidden space-y-2.5 mb-5">
+                      {packagesList.length === 0 ? (
+                        <div className="p-4 text-center text-slate-500 text-xs bg-slate-50 border border-slate-200 rounded-lg">
                           Варианты пакетов в текущем срезе не найдены.
-                        </td>
-                      </tr>
-                    ) : (passport?.available_packages && passport.available_packages.length > 0
-                      ? passport.available_packages
-                      : hotelItem?.current_offer
-                        ? [
-                          {
-                            checkin_date: hotelItem.current_offer.departure_date,
-                            checkout_date: "",
-                            duration_nights: hotelItem.current_offer.duration_nights,
-                            airport_code: hotelItem.current_offer.airport,
-                            total_price_pln: hotelItem.current_offer.total_price_pln,
-                            booking_url: hotelItem.current_offer.booking_url || "https://fly.pl",
-                          },
-                        ]
-                        : []
-                    ).map((pkg: any, idx: number) => {
-                      const dep = pkg.checkin_date || pkg.departure_date;
-                      const ret = pkg.checkout_date;
-                      const dateText = dep ? (ret ? `${dep} – ${ret}` : dep) : "—";
-                      const airportText = pkg.airport_code || pkg.airport || "WAW";
-                      const durText = pkg.duration_nights ? `${pkg.duration_nights}н` : "—";
-                      const priceVal = pkg.total_price_pln || pkg.price || currentPrice;
-                      const bookUrl = pkg.booking_url || pkg.url || "https://fly.pl";
-                      return (
-                        <tr key={idx} style={{ borderBottom: "1px solid #f1f5f9" }}>
-                          <td style={{ padding: "8px 12px", fontWeight: 600, color: "#1e293b", whiteSpace: "nowrap" }}>{dateText}</td>
-                          <td style={{ padding: "8px 12px", color: "#475569" }}>{durText}</td>
-                          <td style={{ padding: "8px 12px", color: "#475569" }}>
-                            <span style={{ background: "#f1f5f9", padding: "2px 6px", borderRadius: "4px", fontSize: "11px", fontWeight: 600 }}>
-                              {airportText}
-                            </span>
-                          </td>
-                          <td style={{ padding: "8px 12px", fontWeight: 700, color: "#0f172a", whiteSpace: "nowrap" }}>
-                            {Math.round(priceVal).toLocaleString("ru-RU")} zł
-                          </td>
-                          <td style={{ padding: "8px 12px" }}>
-                            <a
-                              href={bookUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              style={{
-                                display: "inline-block",
-                                background: "#0284c7",
-                                color: "#fff",
-                                padding: "4px 10px",
-                                borderRadius: "6px",
-                                textDecoration: "none",
-                                fontWeight: 700,
-                                fontSize: "11px",
-                              }}
+                        </div>
+                      ) : (
+                        packagesList.map((pkg: any, idx: number) => {
+                          const dep = pkg.checkin_date || pkg.departure_date;
+                          const ret = pkg.checkout_date;
+                          const dateText = dep ? (ret ? `${dep} – ${ret}` : dep) : "—";
+                          const airportText = pkg.airport_code || pkg.airport || "WAW";
+                          const durText = pkg.duration_nights ? `${pkg.duration_nights}н` : "—";
+                          const priceVal = pkg.total_price_pln || pkg.price || currentPrice;
+                          const bookUrl = pkg.booking_url || pkg.url || "https://fly.pl";
+
+                          return (
+                            <div
+                              key={idx}
+                              className="p-3 bg-white border border-slate-200 rounded-xl flex flex-col gap-2 shadow-2xs"
                             >
-                              Бронь ↗
-                            </a>
-                          </td>
-                        </tr>
-                      );
-                    })}
-                  </tbody>
-                </table>
-              </div>
+                              <div className="flex items-center justify-between gap-2">
+                                <div className="min-w-0">
+                                  <div className="text-xs font-bold text-slate-900 break-words">
+                                    📅 {dateText} • {durText}
+                                  </div>
+                                  <div className="mt-1">
+                                    <span className="inline-block bg-slate-100 text-slate-700 px-2 py-0.5 rounded text-[11px] font-semibold">
+                                      🛫 {airportText}
+                                    </span>
+                                  </div>
+                                </div>
+                                <div className="text-right shrink-0">
+                                  <div className="text-base font-extrabold text-slate-900">
+                                    {Math.round(Number(priceVal ?? 0)).toLocaleString("ru-RU")} zł
+                                  </div>
+                                </div>
+                              </div>
+                              <a
+                                href={bookUrl}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="min-h-[44px] w-full inline-flex items-center justify-center bg-sky-600 hover:bg-sky-700 text-white rounded-lg text-xs font-bold no-underline transition-colors"
+                              >
+                                Бронь ↗
+                              </a>
+                            </div>
+                          );
+                        })
+                      )}
+                    </div>
+
+                    {/* Desktop table (>=640px) */}
+                    <div className="hidden sm:block" style={{ maxHeight: "420px", overflowY: "auto", overflowX: "auto", marginBottom: "20px", border: "1px solid #e2e8f0", borderRadius: "8px" }}>
+                      <table className="packages-table" style={{ width: "100%", borderCollapse: "collapse", fontSize: "12px" }}>
+                        <thead style={{ position: "sticky", top: 0, zIndex: 10 }}>
+                          <tr style={{ background: "#f8fafc", borderBottom: "2px solid #e2e8f0", textAlign: "left" }}>
+                            <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Даты поездки</th>
+                            <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Длит.</th>
+                            <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Аэропорт</th>
+                            <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Цена</th>
+                            <th style={{ padding: "10px 12px", color: "#475569", fontWeight: 700, background: "#f8fafc" }}>Бронь</th>
+                          </tr>
+                        </thead>
+                        <tbody id="drawerPackagesTbody">
+                          {packagesList.length === 0 ? (
+                            <tr>
+                              <td colSpan={5} style={{ padding: "16px", textAlign: "center", color: "#64748b", fontSize: "12px" }}>
+                                Варианты пакетов в текущем срезе не найдены.
+                              </td>
+                            </tr>
+                          ) : (
+                            packagesList.map((pkg: any, idx: number) => {
+                              const dep = pkg.checkin_date || pkg.departure_date;
+                              const ret = pkg.checkout_date;
+                              const dateText = dep ? (ret ? `${dep} – ${ret}` : dep) : "—";
+                              const airportText = pkg.airport_code || pkg.airport || "WAW";
+                              const durText = pkg.duration_nights ? `${pkg.duration_nights}н` : "—";
+                              const priceVal = pkg.total_price_pln || pkg.price || currentPrice;
+                              const bookUrl = pkg.booking_url || pkg.url || "https://fly.pl";
+                              return (
+                                <tr key={idx} style={{ borderBottom: "1px solid #f1f5f9" }}>
+                                  <td style={{ padding: "8px 12px", fontWeight: 600, color: "#1e293b", whiteSpace: "nowrap" }}>{dateText}</td>
+                                  <td style={{ padding: "8px 12px", color: "#475569" }}>{durText}</td>
+                                  <td style={{ padding: "8px 12px", color: "#475569" }}>
+                                    <span style={{ background: "#f1f5f9", padding: "2px 6px", borderRadius: "4px", fontSize: "11px", fontWeight: 600 }}>
+                                      {airportText}
+                                    </span>
+                                  </td>
+                                  <td style={{ padding: "8px 12px", fontWeight: 700, color: "#0f172a", whiteSpace: "nowrap" }}>
+                                    {Math.round(Number(priceVal ?? 0)).toLocaleString("ru-RU")} zł
+                                  </td>
+                                  <td style={{ padding: "8px 12px" }}>
+                                    <a
+                                      href={bookUrl}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      style={{
+                                        display: "inline-block",
+                                        background: "#0284c7",
+                                        color: "#fff",
+                                        padding: "4px 10px",
+                                        borderRadius: "6px",
+                                        textDecoration: "none",
+                                        fontWeight: 700,
+                                        fontSize: "11px",
+                                      }}
+                                    >
+                                      Бронь ↗
+                                    </a>
+                                  </td>
+                                </tr>
+                              );
+                            })
+                          )}
+                        </tbody>
+                      </table>
+                    </div>
+                  </>
+                );
+              })()}
 
               {/* Other Filters Section */}
-              {passport?.other_filters && passport.other_filters.length > 0 && (
+              {Array.isArray(passport?.other_filters) && passport.other_filters.length > 0 && (
                 <div style={{ marginTop: "24px" }}>
                   <div style={{ marginBottom: "12px", fontSize: "0.88rem", fontWeight: 700, color: "#0f172a" }}>
                     🎯 Отель также отслеживается в других фильтрах:
@@ -2275,32 +2333,23 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                     {passport.other_filters.map((f, idx) => (
                       <div
                         key={idx}
-                        style={{
-                          display: "flex",
-                          justifyContent: "space-between",
-                          alignItems: "center",
-                          padding: "12px 14px",
-                          background: "#f8fafc",
-                          border: "1px solid #e2e8f0",
-                          borderRadius: "10px",
-                          gap: "10px",
-                        }}
+                        className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 p-3 bg-slate-50 border border-slate-200 rounded-[10px]"
                       >
-                        <div>
-                          <div style={{ fontWeight: 700, color: "#1e293b", fontSize: "13px" }}>
+                        <div className="min-w-0 flex-1">
+                          <div className="font-bold text-slate-800 text-[13px] break-words">
                             {f.title || f.filter_id}
                           </div>
-                          <div style={{ fontSize: "11px", color: "#64748b", marginTop: "2px" }}>
+                          <div className="text-[11px] text-slate-500 mt-0.5 break-words">
                             👥 {f.adults} взр. {f.children ? `+ ${f.children} реб.` : ""}
                             {f.duration_nights ? ` • ~${f.duration_nights} ночей` : ""}
                             {f.snaps_count ? ` • ${f.snaps_count} замеров цен` : ""}
                           </div>
                         </div>
-                        <div style={{ display: "flex", alignItems: "center", gap: "12px" }}>
-                          <div style={{ textAlign: "right" }}>
-                            <div style={{ fontSize: "10px", color: "#64748b" }}>лучшая цена</div>
-                            <div style={{ fontSize: "14px", fontWeight: 800, color: "#16a34a" }}>
-                              от {Math.round(f.min_price_pln).toLocaleString("ru-RU")} zł
+                        <div className="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+                          <div className="sm:text-right">
+                            <div className="text-[10px] text-slate-500">лучшая цена</div>
+                            <div className="text-sm font-extrabold text-emerald-600">
+                              от {Math.round(Number(f.min_price_pln ?? 0)).toLocaleString("ru-RU")} zł
                             </div>
                           </div>
                           {onSwitchFilter && (
@@ -2310,16 +2359,7 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                                 onSwitchFilter(f.filter_id);
                                 onClose();
                               }}
-                              style={{
-                                background: "#0284c7",
-                                color: "#ffffff",
-                                border: "none",
-                                padding: "6px 12px",
-                                borderRadius: "8px",
-                                fontSize: "12px",
-                                fontWeight: 700,
-                                cursor: "pointer",
-                              }}
+                              className="min-h-[44px] sm:min-h-0 bg-sky-600 hover:bg-sky-700 text-white border-none px-3.5 py-2 sm:py-1.5 rounded-lg text-xs font-bold cursor-pointer transition-colors"
                             >
                               Перейти →
                             </button>

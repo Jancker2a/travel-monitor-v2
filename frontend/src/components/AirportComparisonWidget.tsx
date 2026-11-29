@@ -14,13 +14,13 @@ export const AirportComparisonWidget: React.FC<Props> = ({ stats }) => {
   const range = maxPrice - minPrice || 1;
 
   return (
-    <div className="bg-white border border-slate-200 rounded-3xl p-5 mb-6 shadow-sm">
+    <div className="bg-white border border-slate-200 rounded-3xl p-3.5 sm:p-5 mb-6 shadow-sm">
       <div className="flex items-center justify-between mb-4">
-        <div className="flex items-center gap-2">
-          <div className="p-1.5 rounded-xl bg-blue-600 text-white shadow-sm shadow-blue-500/20">
+        <div className="flex items-start sm:items-center gap-2 min-w-0">
+          <div className="p-1.5 rounded-xl bg-blue-600 text-white shadow-sm shadow-blue-500/20 shrink-0">
             <Plane className="w-4 h-4" />
           </div>
-          <div>
+          <div className="min-w-0">
             <h3 className="text-sm font-bold text-slate-900">
               Сравнение цен вылетов по городам (Аэропорты)
             </h3>
@@ -32,21 +32,21 @@ export const AirportComparisonWidget: React.FC<Props> = ({ stats }) => {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-        {stats.map((s, idx) => {
+        {stats.map((s) => {
           const isCheapest = s.avg_price_pln === minPrice;
           const barPct = Math.max(15, ((s.avg_price_pln - minPrice) / range) * 85 + 15);
 
           return (
             <div
               key={s.airport_code}
-              className={`p-3.5 rounded-2xl border transition-all ${
+              className={`p-3.5 rounded-2xl border transition-all min-w-0 ${
                 isCheapest
                   ? "bg-emerald-50/60 border-emerald-300 ring-1 ring-emerald-400"
                   : "bg-slate-50/70 border-slate-200 hover:bg-slate-100/60"
               }`}
             >
-              <div className="flex items-center justify-between mb-1.5">
-                <span className="font-extrabold text-xs text-slate-900 flex items-center gap-1.5">
+              <div className="flex items-center justify-between gap-2 mb-1.5 flex-wrap">
+                <span className="font-extrabold text-xs text-slate-900 flex items-center gap-1.5 flex-wrap">
                   <span>🛫</span>
                   <span>{s.airport_code}</span>
                   {isCheapest && (
@@ -56,7 +56,7 @@ export const AirportComparisonWidget: React.FC<Props> = ({ stats }) => {
                     </span>
                   )}
                 </span>
-                <span className="text-[10px] text-slate-500 font-medium">
+                <span className="text-[10px] text-slate-500 font-medium shrink-0">
                   {s.hotel_count} отелей
                 </span>
               </div>
@@ -64,7 +64,7 @@ export const AirportComparisonWidget: React.FC<Props> = ({ stats }) => {
               <div className="text-base font-black text-slate-900 leading-tight">
                 {s.avg_price_pln.toLocaleString("ru-RU")} <span className="text-xs font-semibold text-slate-500">zł ср.</span>
               </div>
-              <div className="text-[11px] text-slate-500 mt-0.5">
+              <div className="text-[11px] text-slate-500 mt-0.5 break-words">
                 от <span className="font-bold text-slate-700">{s.min_price_pln.toLocaleString("ru-RU")} zł</span> • {s.avg_night_pax.toFixed(0)} zł/ночь/чел.
               </div>
 

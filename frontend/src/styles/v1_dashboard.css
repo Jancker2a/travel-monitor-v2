@@ -307,7 +307,7 @@
         }
         .metrics {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
             gap: 1.5rem;
             margin-bottom: 3rem;
         }
@@ -359,7 +359,7 @@
         }
 
         .metrics.metrics-compact {
-            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
             gap: .6rem;
             margin-bottom: 1rem;
         }
@@ -673,7 +673,7 @@
         }
         .ai-oracle-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
             gap: 1rem;
             margin-bottom: 1rem;
         }
@@ -837,7 +837,7 @@
         }
         .ai-picks-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
             gap: 0.75rem;
         }
         .ai-pick-card {
@@ -1205,7 +1205,7 @@
         }
         .departure-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
             gap: .55rem;
         }
         .departure-card {
@@ -1464,12 +1464,7 @@
         }
         @media (max-width: 900px) {
             .kpi-cards-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-        @media (max-width: 500px) {
-            .kpi-cards-grid {
-                grid-template-columns: 1fr;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
             }
         }
 
@@ -2254,7 +2249,7 @@
         }
         .cards-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(260px,1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
             gap: 12px;
         }
         .cards-pagination {
@@ -3054,7 +3049,7 @@
         }
         .alerts-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
             gap: 8px;
             padding: 0 var(--section-inner-x) .85rem;
         }
@@ -3904,7 +3899,7 @@
         }
         .top-movers-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
             gap: .85rem;
         }
         .top-movers-card {
@@ -4635,7 +4630,7 @@
                 font-size: 2.25rem;
             }
             .metrics {
-                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
             }
             .changes-section {
                 grid-template-columns: 1fr;
@@ -4651,10 +4646,6 @@
                 --container-padding: 1rem;
                 --page-gutter: .75rem;
             }
-            .sidebar {
-                width: 100%;
-            }
-            
             .main-content.sidebar-open {
                 margin-left: 0;
             }
@@ -4755,79 +4746,6 @@
             .hotels-table th, .hotels-table td {
                 padding: .7rem .55rem;
                 font-size: .82rem;
-            }
-            .table-container--hotels {
-                overflow: visible;
-                background: transparent;
-                border: none;
-                box-shadow: none;
-            }
-            #hotelsTable {
-                width: 100%;
-                min-width: 0;
-                table-layout: auto;
-            }
-            #hotelsTable thead,
-            #hotelsTable colgroup {
-                display: none;
-            }
-            #hotelsTable tbody tr {
-                display: block;
-                background: rgba(255,255,255,.96);
-                border: 1px solid var(--border-soft);
-                border-radius: 12px;
-                margin-bottom: .65rem;
-                padding: .55rem .75rem;
-                box-shadow: var(--shadow-sm);
-            }
-            #hotelsTable tbody tr:hover {
-                transform: none;
-                box-shadow: var(--shadow-md);
-            }
-            #hotelsTable tbody td {
-                display: grid;
-                grid-template-columns: minmax(5.2rem, 32%) 1fr;
-                gap: .25rem .55rem;
-                align-items: start;
-                padding: .4rem 0;
-                border: none;
-                white-space: normal;
-                text-align: left;
-            }
-            #hotelsTable tbody td::before {
-                content: attr(data-label);
-                font-size: .7rem;
-                font-weight: 700;
-                text-transform: uppercase;
-                letter-spacing: .03em;
-                color: var(--text-muted);
-                line-height: 1.35;
-            }
-            #hotelsTable tbody td.col-hide-sm {
-                display: none;
-            }
-            #hotelsTable tbody td.col-hotel {
-                display: block;
-                padding: 0 0 .5rem;
-                margin-bottom: .4rem;
-                border-bottom: 1px solid rgba(226,232,240,.95);
-            }
-            #hotelsTable tbody td.col-hotel::before {
-                display: none;
-            }
-            #hotelsTable tbody td.col-hotel .hotel-hover-link {
-                font-size: 1rem;
-                font-weight: 700;
-                line-height: 1.25;
-            }
-            #hotelsTable tbody td.price .price-main {
-                font-size: 1.05rem;
-            }
-            #hotelsTable tbody td.offer-link-cell {
-                padding-top: .15rem;
-            }
-            #hotelsTable tbody td.offer-link-cell::before {
-                align-self: center;
             }
             .hover-thumb {
                 display: none !important;
