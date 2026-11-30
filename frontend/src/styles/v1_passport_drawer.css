@@ -800,11 +800,6 @@
     /* Tabs Bar */
     .drawer-tabs-bar {
       display: flex;
-      flex-wrap: nowrap;
-      flex-shrink: 0;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
       border-bottom: 1px solid #e2e8f0;
       background: #f8fafc;
       padding: 0 16px;
@@ -835,9 +830,9 @@
       cursor: pointer;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
+      text-align: center;
       gap: 6px;
-      white-space: nowrap;
-      flex-shrink: 0;
       transition: all 0.16s ease;
     }
 
@@ -1746,8 +1741,17 @@
         flex-shrink: 0;
       }
       .drawer-tabs-bar {
+        flex-wrap: nowrap;
+        flex-shrink: 0;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
         padding: 0 10px;
         gap: 4px;
+      }
+      .drawer-tab-btn {
+        white-space: nowrap;
+        flex-shrink: 0;
       }
       .drawer-content {
         padding: 14px 14px 28px;

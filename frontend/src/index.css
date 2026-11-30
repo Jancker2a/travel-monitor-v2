@@ -1,7 +1,5 @@
-@layer v1_legacy, base, components, utilities;
-
-@import "./styles/v1_dashboard.css" layer(v1_legacy);
-@import "./styles/v1_passport_drawer.css" layer(v1_legacy);
+@import "./styles/v1_dashboard.css";
+@import "./styles/v1_passport_drawer.css";
 
 @tailwind base;
 @tailwind components;
