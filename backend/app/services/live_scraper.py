@@ -300,7 +300,12 @@ class LiveScraperService:
                             norm_ap = normalize_airport_code(raw_ap, pub_url)
                             norm_board = normalize_board_basis(o.get("serviceDesc") or "All Inclusive")
                             stars_val = int(o.get("categoryRating", 40)) // 10 if o.get("categoryRating") else 4
-                            thumb = o.get("thumbnailUrl") or (o.get("imagesUrl")[0] if o.get("imagesUrl") else "")
+                            raw_images = o.get("imagesUrl") or []
+                            raw_thumb = o.get("thumbnailUrl") or (raw_images[0] if raw_images else "")
+                            from app.services.hotel_gallery_service import normalize_gallery_urls
+
+                            gallery_photos = normalize_gallery_urls(raw_images, primary_url=raw_thumb)
+                            thumb = raw_thumb or (gallery_photos[0] if gallery_photos else "")
                             cms_data = o.get("cmsData") or {}
                             ta_val = cms_data.get("tripadvisorRating") or o.get("rating")
                             try:
@@ -325,6 +330,7 @@ class LiveScraperService:
                                 "stars": stars_val,
                                 "main_image_url": thumb,
                                 "image_url": thumb,
+                                "gallery_photos": gallery_photos,
                                 "offer_url": pub_url,
                                 "ta_rating": ta_r,
                                 "ta_reviews": ta_revs,
@@ -791,6 +797,11 @@ class LiveScraperService:
                         hotel_entity.specs = specs_cur
 
             resolved_hid = hotel_entity.hotel_id
+            # Automatically persist gallery_photos harvested from Fly.pl Search API onto hotel.specs
+            if off.get("gallery_photos"):
+                from app.services.hotel_gallery_service import merge_hotel_gallery_into_specs
+
+                merge_hotel_gallery_into_specs(hotel_entity, off["gallery_photos"])
             seen_hotels[raw_slug] = hotel_entity
             off["_resolved_hid"] = resolved_hid
             norm_air = normalize_airport_code(off.get("departure_airport"), off.get("offer_url"))

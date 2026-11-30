@@ -1665,10 +1665,24 @@ class WatchlistService:
 
         packages_list = sorted(list(packages_map.values()), key=lambda x: x["total_price_pln"])
 
+        from app.services.hotel_gallery_service import HotelGalleryService, normalize_gallery_urls
+
         final_main_image = hotel.main_image_url or dossier.get("main_image_url") or (dossier["gallery_photos"][0] if dossier.get("gallery_photos") else None)
-        final_gallery = list(dossier.get("gallery_photos", []))
-        if final_main_image and final_main_image not in final_gallery:
-            final_gallery = [final_main_image] + final_gallery
+        final_gallery = normalize_gallery_urls(
+            dossier.get("gallery_photos", []),
+            primary_url=final_main_image,
+        )
+        if len(final_gallery) <= 1:
+            sample_offer_url = next(
+                (c.offer_url for c in all_cohorts if c.offer_url and "fly.pl" in c.offer_url.lower()),
+                None,
+            )
+            if sample_offer_url:
+                final_gallery = await HotelGalleryService.ensure_hotel_gallery_on_demand(
+                    db, hotel, sample_offer_url, final_gallery
+                )
+                if final_gallery and not final_main_image:
+                    final_main_image = final_gallery[0]
 
         from app.services.geo_resolver import GeoResolver
         canon_c, canon_r = GeoResolver.resolve(

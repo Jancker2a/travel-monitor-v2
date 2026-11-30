@@ -99,6 +99,20 @@ async def main():
     except Exception as e:
         logger.error(f"❌ Error in Filter Monitors: {e}", exc_info=True)
 
+    # 1.5 Top up missing photo galleries for newly entered / single-photo active hotels
+    logger.info(">>> STEP 1.5: Enriching Missing Hotel Photo Galleries...")
+    try:
+        from app.services.hotel_gallery_service import HotelGalleryService
+
+        async with AsyncSessionLocal() as db:
+            gal_stats = await HotelGalleryService.backfill_active_hotels(db, limit=80, concurrency=8)
+            logger.info(
+                f"✅ Gallery enrichment completed: checked={gal_stats['checked']}, "
+                f"enriched={gal_stats['enriched']}, +{gal_stats['photos_added']} photos."
+            )
+    except Exception as e:
+        logger.warning(f"⚠️ Non-fatal gallery enrichment error: {e}")
+
     # 2. Rebuild Dashboards and Hotel Series for Server & UI
     logger.info(">>> STEP 2: Rebuilding Static HTML Dashboards & Hotel Series...")
     try:

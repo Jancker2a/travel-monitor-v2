@@ -157,6 +157,26 @@ class FilterMonitorService:
             saved_items = await LiveScraperService.process_and_persist_offers(db, dummy_req, raw_offers)
             prices = [item.current_offer.total_price_pln for item in saved_items if item.current_offer.total_price_pln > 0]
 
+            # Automatically enrich galleries for any newly discovered or single-photo hotels in this filter
+            try:
+                from app.services.hotel_gallery_service import HotelGalleryService
+
+                hotel_urls = {
+                    off["_resolved_hid"]: off["offer_url"]
+                    for off in raw_offers
+                    if off.get("_resolved_hid") and off.get("offer_url")
+                }
+                if hotel_urls:
+                    await HotelGalleryService.enrich_hotels_from_urls(
+                        db,
+                        hotel_urls,
+                        max_hotels=25,
+                        min_photos=2,
+                        concurrency=4,
+                    )
+            except Exception as gal_err:
+                logger.warning(f"Non-fatal gallery enrichment error for monitor '{monitor.id}': {gal_err}")
+
             monitor.last_status = "SUCCESS"
             monitor.last_scraped_at = datetime.now(timezone.utc)
             monitor.last_offers_count = len(saved_items)

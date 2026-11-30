@@ -163,28 +163,26 @@ class HotelKnowledgeService:
         rep = db_reputation or cls._match_entry(hotel_name, cls._rep_cache or {}) or {}
         gallery = cls._match_entry(hotel_name, cls._galleries_cache or {}) or []
 
-        # Resolve primary image (passed from DB or matched from hotel_images_kb.json)
-        resolved_main_img = main_image_url
+        # Photos: merge passport, specs, and KB galleries + primary cover without thumbnail/full-res duplicates
+        from app.services.hotel_gallery_service import clean_photo_url, normalize_gallery_urls
+
+        resolved_main_img = clean_photo_url(main_image_url, upgrade_resolution=False) if main_image_url else None
         if not resolved_main_img:
             matched_img = cls._match_entry(hotel_name, cls._images_cache or {})
             if isinstance(matched_img, str) and matched_img:
-                resolved_main_img = matched_img
+                resolved_main_img = clean_photo_url(matched_img, upgrade_resolution=False)
 
-        # Photos: prefer passport or specs gallery_photos if available
-        raw_photos = passport.get("gallery_photos") or specs.get("gallery_photos") or gallery
-        gallery_photos = [g.get("url") if isinstance(g, dict) else g for g in raw_photos if g]
-        # Never inject or keep generic Unsplash fallback photos
-        gallery_photos = [
-            g for g in gallery_photos
-            if isinstance(g, str)
-            and not g.startswith("https://images.unsplash.com/photo-1566073771259")
-            and not g.startswith("https://images.unsplash.com/photo-1582719478250")
-            and not g.startswith("https://images.unsplash.com/photo-1571896349842")
-            and not g.startswith("https://images.unsplash.com/photo-1540555700478")
-        ]
+        raw_photos: List[Any] = []
+        for src in (passport.get("gallery_photos"), specs.get("gallery_photos"), gallery):
+            if isinstance(src, list) and src:
+                raw_photos.extend(src)
 
-        if resolved_main_img and resolved_main_img not in gallery_photos:
-            gallery_photos = [resolved_main_img] + gallery_photos
+        gallery_photos = normalize_gallery_urls(
+            raw_photos,
+            primary_url=resolved_main_img,
+        )
+        if not resolved_main_img and gallery_photos:
+            resolved_main_img = gallery_photos[0]
 
         # External Search URLs
         enc_name = urllib.parse.quote(f"{hotel_name} hotel review")
