@@ -1,38 +1,5 @@
 [
   {
-    "hotel_name": "Rewaya Inn Resort (ex.Hawaii Paradise Aq",
-    "price": 8080.0,
-    "dates": "2027-08-15 - 2027-08-22",
-    "checkin_date": "2027-08-15",
-    "checkout_date": "2027-08-22",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/59724/02199c165a9e1ec2144c455a218ed305e86e5b6e0ffa7919911c4c17d9549fc8.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/59724/02199c165a9e1ec2144c455a218ed305e86e5b6e0ffa7919911c4c17d9549fc8.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/02199c165a9e1ec2144c455a218ed305e86e5b6e0ffa7919911c4c17d9549fc8.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/a11491cc0fb5d5c6a96b5b72d1e6ee04c8d5f71e4c4a7b968fdd6892a5c39dd9.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/b95abb62558bd7e8b6713cb154998903bf8efc7aaceb76823b797d2b6403d04d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/02d2ec8db8ded30d2408c6940002251bee5973237c4b00c59df3954b72f7bfcb.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/47b72ae4dafbc23d6f31ca45e534601f53ccd88cba04db81c459ea4556bbd055.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/047f830bebf31238082c5536e2dc37eb420757fc3ed22820c82683745848a83a.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/72cf5e43cb09fda670de45985077a19b057b0accffea78b3e95b7443891e963d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/4c8cdc2a1fb54b68960b03ac96a9a06e448d8f7943201fafb78bd496ad8c2832.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/63dc454e6f53ad9a4fe0ff6671462e7c6f5a2e109de846ee1a89317c47e86998.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/b1eedf06241a6539b5f778ab83b089e739ec5ba06bdc12e806d382ed488d0536.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/8cc42def1829614aeb75dbfa9f1a05de3af8ad6aa00f74e6a239db18dc00fff9.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/e2a95a13bfec29a5e85c4e4235f7b6a8756968e0e89aa3a22381d25738695376.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/hawaii-paradise-aqua-park-resort-14/pFft7N4qzbIlJrzKtyelLlAAogUUH-4BoGB7c6_W7xMZOlesjV4BqW49eDaJdCjVn-UWIqBEpPSVAwwLm82AZIkD9QQViEMGACagNDR21yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHEiwFMoYE5DfLJmAkgAAHkjrSA0-nMoDACDmMBAA259hxM/?operator=JOIP&adults=2&children=2020-08-12",
-    "ta_rating": 3.3,
-    "ta_reviews": 410,
-    "operator": "Join UP!",
-    "_resolved_hid": "rewaya-inn-resort-ex-hawaii-paradise-aqua-park-resort"
-  },
-  {
     "hotel_name": "Sea Star Beau Rivage",
     "price": 8266.0,
     "dates": "2027-08-29 - 2027-09-05",
@@ -59,11 +26,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26419/dfc74007eb5fec95b8e1c305123b2b97c6d0e498b7a32ac35c99aa94201df194.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26419/f83a4248ac06860c43a1e20b8fdf4fec687dd989f2aa029afe8b4b98d0f9d9fe.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sea-star-beau-rivage/pQ9gyG0_ixfR2fd1Ik26-FAAogWzllsSxKLApvPTl2cC_E_bNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIykBQQVjUMmACagMwZmRyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARxxpe6DRL7UNhAEzljDoNgMqYCSAAAdf-x5jz6M2gMAINYwEADCjTF58/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sea-star-beau-rivage/pQ9gyG0_ixfR2fd1Ik26-FAAogWzllsSxKLApvPTl2cC_E_bNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIykBQQVjTMmACagMwZmRyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARxxpe6DRL7UNhAEzljDoNgMqYCSAAAdf-x5jz6M2gMAINYwEADPHbL18/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3699,
     "operator": "Join UP!",
     "_resolved_hid": "sea-star-beau-rivage"
+  },
+  {
+    "hotel_name": "Rewaya Inn Resort (ex.Hawaii Paradise Aq",
+    "price": 8422.0,
+    "dates": "2027-08-15 - 2027-08-22",
+    "checkin_date": "2027-08-15",
+    "checkout_date": "2027-08-22",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/59724/02199c165a9e1ec2144c455a218ed305e86e5b6e0ffa7919911c4c17d9549fc8.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/59724/02199c165a9e1ec2144c455a218ed305e86e5b6e0ffa7919911c4c17d9549fc8.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/02199c165a9e1ec2144c455a218ed305e86e5b6e0ffa7919911c4c17d9549fc8.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/a11491cc0fb5d5c6a96b5b72d1e6ee04c8d5f71e4c4a7b968fdd6892a5c39dd9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/b95abb62558bd7e8b6713cb154998903bf8efc7aaceb76823b797d2b6403d04d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/02d2ec8db8ded30d2408c6940002251bee5973237c4b00c59df3954b72f7bfcb.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/47b72ae4dafbc23d6f31ca45e534601f53ccd88cba04db81c459ea4556bbd055.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/047f830bebf31238082c5536e2dc37eb420757fc3ed22820c82683745848a83a.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/72cf5e43cb09fda670de45985077a19b057b0accffea78b3e95b7443891e963d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/4c8cdc2a1fb54b68960b03ac96a9a06e448d8f7943201fafb78bd496ad8c2832.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/63dc454e6f53ad9a4fe0ff6671462e7c6f5a2e109de846ee1a89317c47e86998.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/b1eedf06241a6539b5f778ab83b089e739ec5ba06bdc12e806d382ed488d0536.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/8cc42def1829614aeb75dbfa9f1a05de3af8ad6aa00f74e6a239db18dc00fff9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59724/e2a95a13bfec29a5e85c4e4235f7b6a8756968e0e89aa3a22381d25738695376.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/hawaii-paradise-aqua-park-resort-14/pnn1gnev4oiSoVbCBwSVe1AAoger8ooXP9wtfZTXHvP_TDWMjV4BqW49eDaJdCjVn-UWIqBEpPSVAw4tu82AZI5kFQQViDMGACagMxMmJyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHEiwFMoYE5DfLJmAkgAAHmjrSA0-nMoDACDmMBAA2UqID0/?operator=JOIP&adults=2&children=2020-08-12",
+    "ta_rating": 3.3,
+    "ta_reviews": 410,
+    "operator": "Join UP!",
+    "_resolved_hid": "rewaya-inn-resort-ex-hawaii-paradise-aqua-park-resort"
   },
   {
     "hotel_name": "AMC Royal Resort",
@@ -92,7 +92,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1290/dc430e1ef65514c6e724a36e3fda0936849cab3a5cf56077e00faeb9bae8d6b6.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1290/524680c1f0082114fab3794cef64a061362edda0f2c1fbced6b3422ab979cfbf.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/amc-royal-ex-amc-azur-resort/ptCVEIBPOv0hH5Q58XOQd6AAogdfI5AHhYYBbMNlOBnfCCOVeLL55-C-yyDmMtv3fEPuIqBFJOQlcwwLm82AZI_kFQQVjsMmACagRCd2NjcjmfARUHFwBWA1gFCk5A-gYRswIQ-1gZgAZM3SlTiiFSAEuckwFhAA-4oUcdMyD7tIsJDQACDGMBBguMo5XF/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/amc-royal-ex-amc-azur-resort/ptCVEIBPOv0hH5Q58XOQd6AAogdfI5AHhYYBbMNlOBnfCCOVeLL55-C-yyDmMtv3fEPuIqBFJOQlcw4tu82AZI_kFQQVjrMmACagRCd2NjcjmfARUHFwBWA1gFCk5A-gYRswIQ-1gZgAZM3SlTiiFSAEuckwFhAA-4oUcdMyD7tIsJDQACDGMBBgttxrZF/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2883,
     "operator": "Rainbow Tours",
@@ -125,7 +125,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4086/08013b17220342406aefe4c4ba6d088756fca0d2b3a4345b6f28d538d365d333.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4086/19da944a9c57e1c90f3df9afb131804430edcb657419064e1876be511050115d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/iberotel-il-mercato/plyYTjMR8CueuSW4enAi3IAAogodlmymwqAIFg5uXGFqZaLwAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZIg0NQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYIcQKthTKCiAU8AS8cjUAAbnDEd4LsQIBwNzOnBCQESYwEMYwEGC9FKpmg/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/iberotel-il-mercato/plyYTjMR8CueuSW4enAi3IAAogodlmymwqAIFg5uXGFqZaLwAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZIg0NQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYIcQKthTKCiAU8AS8cjUAAbnDEd4LsQIBwNzOnBCQESYwEMYwEGCzzfPZ8/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 2131,
     "operator": "Coral Travel",
@@ -158,7 +158,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/26751/edfbb6d1459be0386b97a53a05a5ddc055bb27d0ef816727569364904d6a40af.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/26751/59cbb2cf03351ef0d68774550f9710a55b33a3b592e9dedd72235f0030e4286a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/floriana-dream-lagoon/pDeu3nOUgw_t3eRz9TP0g-AAogMdIfqN9MpofWJ_bd_CPQQQAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZIokNQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19Ed5PTNhGTwBLsS9QAB3W4hAgHBvWpjgNn82JCQESYwEOYwEGDSWePKw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/floriana-dream-lagoon/pDeu3nOUgw_t3eRz9TP0g-AAogMdIfqN9MpofWJ_bd_CPQQQAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZIokNQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19Ed5PTNhGTwBLsS9QAB3W4hAgHBvWpjgNn82JCQESYwEOYwEGDfjctqk/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 5275,
     "operator": "Coral Travel",
@@ -191,7 +191,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7453/0534f9945f77cb75bed2ca1e54962133e9d417634240320ba3fb8d229b7dd793.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7453/87a468018ea346aee92f8711fb6731758e973195eb9d5c952327b1a4bcf7ab3c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/amarina-queen-resort-12/pwYgS4Tbg9id-tQrqlCFNBAAogt1smq_NjYbx78aFylueFTG-W9qYPWoh7JEQEA9pwo8IqBFJOQlcwwLm82AZIrENQQVi8MmACagREUTB0cjqfARUHFwBWA1gFCpQBQLQGEcYyGbsuTKorENIOU4N1UgBLsS9hAA-G8kYdlQIgyeKLCQ0AAg5jAQYNkTieyg/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/amarina-queen-resort-12/pwYgS4Tbg9id-tQrqlCFNBAAogt1smq_NjYbx78aFylueFTG-W9qYPWoh7JEQEA9pwo8IqBFJOQlcw4tu82AZIrENQQVi7MmACagREUTB0cjqfARUHFwBWA1gFCpQBQLQGEcYyGbsuTKorENIOU4N1UgBLsS9hAA-G8kYdlQIgyeKLCQ0AAg5jAQYNR1isfQ/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Rainbow Tours",
@@ -224,7 +224,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/53093/cf941c6234148fc8c222d65648a169fb392e9a3b89b83d22f5ebcf58f87dad4c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/53093/805b5c2fb973b047b81c0b2783b3a09a9d48110653f05d33a0316de786780b98.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/parrotel-lagoon-resort-14/pRaJOPGP3Qvrp3ZxibHhuBAAoglN3tht0aQgGSeoUxFLU93aFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZI20NQQVjUMmACagMwMHdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABHdV0yItTkNgMqYCSAAAcPkw5jV5s2gMAIOYwEADQOt1t0/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/parrotel-lagoon-resort-14/pRaJOPGP3Qvrp3ZxibHhuBAAoglN3tht0aQgGSeoUxFLU93aFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZI20NQQVjTMmACagMwMHdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABHdV0yItTkNgMqYCSAAAcPkw5jV5s2gMAIOYwEADRmecG4/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -257,7 +257,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGJASM/c37f0a099a141d4dfcc3319c3c81b91d8111a51c09b7b7dfda9f4499e2dd170f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGJASM/75ceaff99c87c8b25cc83a184bf0e8b9866e5de869fc929969976f970dcc1338.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/jasmine-palace/p7ujCQdjYcvmGyhuNrwkeqAAogFz9acqqUpgFEl1C_lEsW7FMq3Im_kSFEo273jGeMMaoqBFZJVFgwwLm82AZIwUVQQVjUMmACckAaABUHFwBcA1gFQI8DW7-DAVOPLVIAXq9PS-1DYQBM-PlEDe3cjQkgAFH5tMf7jwFPvIMlXZCE8_N1Ag1jAQIMulZFSw/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/jasmine-palace/p7ujCQdjYcvmGyhuNrwkeqAAogFz9acqqUpgFEl1C_lEsW7FMq3Im_kSFEo273jGeMMaoqBFZJVFgw4tu82AZIwUVQQVjTMmACckAaABUHFwBcA1gFQI8DW7-DAVOPLVIAXq9PS-1DYQBM-PlEDe3cjQkgAFH5tMf7jwFPvIMlXZCE8_N1Ag1jAQIMbk5t0g/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 7033,
     "operator": "Itaka",
@@ -290,7 +290,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3911/1a56e691c0313bebc5c55ba69b363d372f1269e65e3e569d83379fd1a195e033.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3911/2f4850bbcc5cc6a8fd255fe841e496400abf3a290c3966ff14f4cebd60e6424d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/sol-y-mar-naama-bay/pBSPPsJaFFKjz_1Ts635rmAAoggym6YnPjYGJ5zhspmCUMOgAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZIn0ZQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdMaQNpiTKCiAU8AS8cjUAAb3_QJHZ34BiAcDczpwQkBEmMBDWMBBgyNfsLw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/sol-y-mar-naama-bay/pBSPPsJaFFKjz_1Ts635rmAAoggym6YnPjYGJ5zhspmCUMOgAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZIn0ZQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdMaQNpiTKCiAU8AS8cjUAAb3_QJHZ34BiAcDczpwQkBEmMBDWMBBgw04z4B/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 4486,
     "operator": "Coral Travel",
@@ -323,7 +323,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/60072/9507cb38287479b2a472cb923e92473254230c5507518b8db017daf1fd286e96.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/60072/a4c7dc3ab1127299098536988f0f17d6c024f5e75480ee1ccb8c5a29cacf385b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/panorama-bungalow-resort/penntu3VaEoMyTqLa_oHNgAAogwO8zDWpUkApPuxcS6YlT_LNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZI2UZQQVjUMmACagMwMHdyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGgjgFMxf44DYDKmAkgAAHc7su41OjNoDACDmMBAA145g30/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/panorama-bungalow-resort/penntu3VaEoMyTqLa_oHNgAAogwO8zDWpUkApPuxcS6YlT_LNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZI2UZQQVjTMmACagMwMHdyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGgjgFMxf44DYDKmAkgAAHc7su41OjNoDACDmMBAA1rbazl/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 4232,
     "operator": "Join UP!",
@@ -356,7 +356,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/5707/ca9a7033800eb453aa66134342d49dd6c7418fc6bc17eba7b8bf99441eed6162.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/5707/cd35d537960261957fbae95aa7a558657ddc873553eb420d00a8e27da15b0df2.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,dahab,c/mercure-dahab-bay-view/p2MZYhqvStemvfOFdK0bWwAAogDte7oCU9PhRJZzBhNtOfRwAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZIgUdQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdcoQNZUTKCiAU8AS8cjUAAbu8gMHcGkBCAcDczpwQkBEmMBDGMBBgv0RxlH/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,dahab,c/mercure-dahab-bay-view/p2MZYhqvStemvfOFdK0bWwAAogDte7oCU9PhRJZzBhNtOfRwAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZIgUdQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdcoQNZUTKCiAU8AS8cjUAAbu8gMHcGkBCAcDczpwQkBEmMBDGMBBgvbBvkm/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 1163,
     "operator": "Coral Travel",
@@ -389,7 +389,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/75613/e59b2b47cdb8058560d3a1aa2d3985a83e7573682664b2e38ef09632ee287249.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/75613/c5a26e16a79cd03d7e222ff76959864cd0256b517e32b4dbb3758c1e33138f95.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/rewaya-luxury-resort-9/pohruEY-uWAzKGNTGbVsxwAAogvauBBqkQuQfYGI2-UYvDqLNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZI9kdQQVjUMmACagNDR21yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHVhwJMkIU4DYDKmAkgAAHm9sOw9OjNoDACDmMBAA3qV-HR/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/rewaya-luxury-resort-9/pohruEY-uWAzKGNTGbVsxwAAogvauBBqkQuQfYGI2-UYvDqLNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZI9kdQQVjTMmACagNDR21yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHVhwJMkIU4DYDKmAkgAAHm9sOw9OjNoDACDmMBAA3Wfo0-/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -422,7 +422,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3916/68bfe235aa7e9013f878f2783b9479ad0a0df8ad80390291183cfba272eacf77.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3916/dba4f47baaed001e4c620fda2b5a43efea21514db125339a7cda9b06986c9059.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/regency-plaza/phtUls2YU4e_ZQdlCpyWQIAAogFKhdLYTkkNoEwEco-mIZgQAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZIjUhQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdgaQNViTKCiAU8AS8cjUAAd_OwQIBwbtpZ4DZbTyQgBEmMBDmMBBw1ULjm7/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/regency-plaza/phtUls2YU4e_ZQdlCpyWQIAAogFKhdLYTkkNoEwEco-mIZgQAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZIjUhQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdgaQNViTKCiAU8AS8cjUAAd_OwQIBwbtpZ4DZbTyQgBEmMBDmMBBw0btrQ3/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 5581,
     "operator": "Coral Travel",
@@ -455,7 +455,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26484/5d5bf50fedbfac34e4e700fe7fcc22598cf9923e75ec584638c5c609c0cd9f57.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26484/b0103fa8910a57a9c55d33244dd2268099ecefcde4b7c130cf6f51f1f640a6b6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/xperience-kiroseiz-parkland/pXWZHETKhiOrAtG3WZLWDDAAogmLvQXqlZxEcPg01L56Crm6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZImkhQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARt8YBXqc0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdvk64_z5s2gMAINYwEACwo-eVw/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/xperience-kiroseiz-parkland/pXWZHETKhiOrAtG3WZLWDDAAogmLvQXqlZxEcPg01L56Crm6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZImkhQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARt8YBXqc0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdvk64_z5s2gMAINYwEAC9Id_q8/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 2690,
     "operator": "Join UP!",
@@ -488,7 +488,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4648/38c6a4d66765e6836a76311d59b86e5416cb1e0ffba0f63af5d0a2cba2e537a4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4648/5c96dee0e414cfd9417afc154e5bf419d612894d31b12f66a92bfbf65b7248dd.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/ocean-breeze/pZUd7OIwokGH16t3sOrfG9AAog8AQBoHLfX54XRNebA1RjJ1eLL55-C-yyDmMtv3fEPuIqBFJOQlcwwLm82AZIuEhQQVjsMmACagRDQWdLcjmfARUHFwBWA1gFChlArwcR0RwQ8x4Z6iVM3SlTiiFSAEuckwFhAA-4oUcdMyD7tIsJDQACDWMBBwxevo6Q/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/ocean-breeze/pZUd7OIwokGH16t3sOrfG9AAog8AQBoHLfX54XRNebA1RjJ1eLL55-C-yyDmMtv3fEPuIqBFJOQlcw4tu82AZIuEhQQVjrMmACagRDQWdLcjmfARUHFwBWA1gFChlArwcR0RwQ8x4Z6iVM3SlTiiFSAEuckwFhAA-4oUcdMyD7tIsJDQACDWMBBwzNQHOW/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 2903,
     "operator": "Rainbow Tours",
@@ -521,7 +521,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFTULR/da2a06fba345d04be0ad64dcd56dbba9e880ae2c9b176adb73d6ea8b45f7884e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFTULR/be5a7fff0e06ed2cf6eb14d79a308f40f92ea25055b979af5276183749972e35.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/royal-tulip-beach-resort/pkBP9DBDWOwcZr0WnH8jBBAAogM_-fzUvXKLOoEHIeZILIxOMtleiV4kHhl3tHiKrMTFsqBFZJVFgwwLm82AZIvUhQQVi8MmACckAaABUHFwBcA1gFQI8DW5eFAV7melK8FFMAS7EvYQBM-PlEDezcjQkgAFHD0MT23wFP8v0GXZz4r_klAg5jAQINwXCGMA/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/royal-tulip-beach-resort/pkBP9DBDWOwcZr0WnH8jBBAAogM_-fzUvXKLOoEHIeZILIxOMtleiV4kHhl3tHiKrMTFsqBFZJVFgw4tu82AZIvUhQQVi7MmACckAaABUHFwBcA1gFQI8DW5eFAV7melK8FFMAS7EvYQBM-PlEDezcjQkgAFHD0MT23wFP8v0GXZz4r_klAg5jAQIN7SqQYQ/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 4350,
     "operator": "Itaka",
@@ -554,7 +554,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/6695/ddd55de49be0a3023548b83f0341e4961ed10fc2cf873d9adf11676fb83deed6.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/6695/0b91dd3a903d80a67c63e9304c82d5a67667d4bf0551e8ed0f0bccd9a20eea8c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/rehana-port-ghalib-resort/p4IV8Ph5UOLJ9GpMTGCCyqAAoglf513ygxBC_HUqMxxr2Lhm-W9qYPWoh7JEQEA9pwo8IqBFJOQlcwwLm82AZI-UhQQVi8MmACagREUTB0cjufARUHFwBWA1gFCpQBQLQGEdAsGbE0EMYRTOQZU9WDAVIAS7EvYQAPhvJGHZUCIMniiwkNAAIOYwEGDfGcQb0/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/rehana-port-ghalib-resort/p4IV8Ph5UOLJ9GpMTGCCyqAAoglf513ygxBC_HUqMxxr2Lhm-W9qYPWoh7JEQEA9pwo8IqBFJOQlcw4tu82AZI-UhQQVi7MmACagREUTB0cjufARUHFwBWA1gFCpQBQLQGEdAsGbE0EMYRTOQZU9WDAVIAS7EvYQAPhvJGHZUCIMniiwkNAAIOYwEGDb329Qk/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3120,
     "operator": "Rainbow Tours",
@@ -587,7 +587,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/62054/8fd2f4a40329484054f4d945c123373237d29ea2a3290868c9e27294776da565.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/62054/194051a9782df092202be63e35f85f05742acaf821e3cf7faaa06b66c444ea8f.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,al-dzuna/creek-hotel-residences-9/p_bGBFyxzH1bBizsvzMPMZAAogl4kRxgKhU18aG27MZSp2E7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIj0lQQVjUMmACckQUARUGFwBcA1gFVgJAygZd4gFPAFOvqwFSAFuDQF6sD0vtQ2EAEd6dAUyH7zgggMqYCQ0AAd_su6DTptWgMAINYwEAC4gAemo/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,al-dzuna/creek-hotel-residences-9/p_bGBFyxzH1bBizsvzMPMZAAogl4kRxgKhU18aG27MZSp2E7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIj0lQQVjTMmACckQUARUGFwBcA1gFVgJAygZd4gFPAFOvqwFSAFuDQF6sD0vtQ2EAEd6dAUyH7zgggMqYCQ0AAd_su6DTptWgMAINYwEAC-wb4ug/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 189,
     "operator": "Join UP!",
@@ -620,7 +620,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/35585/19ef7eedeac7569633190262ac3852ff429ce8d2b13f0bda434ac3b3a0ae504d.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/35585/91f4d1f4dccd42ad4abdd2743aa8230aa6fb0d611deb70ec90d2fc604eb7ac79.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/xperience-kiroseiz-premier/pB7vnsbPNL2IJvrVaP4crhAAogc5qsI0a47M53bgGd0dOQ4qFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIkklQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBEeYSUsANUwBLxyNhAEzljDoNgMqYCSAAAdjS24jz5s2gMAINYwEAC490LCc/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/xperience-kiroseiz-premier/pB7vnsbPNL2IJvrVaP4crhAAogc5qsI0a47M53bgGd0dOQ4qFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIkklQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBEeYSUsANUwBLxyNhAEzljDoNgMqYCSAAAdjS24jz5s2gMAINYwEACythLmA/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 675,
     "operator": "Join UP!",
@@ -653,7 +653,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/196/928d6a7c8ece04673d93dfde49abeb878bbf44fddad3e2678918aba66e4ad9a6.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/196/153f7bea6961c39586e1537365e9d83e176882f65e4bea8745db79386362b5af.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-palace-2/p8nSrJ08hQ93KtUGwy5wPCAAogtNywONVYuuywHshoql1Q0wAAAABx2gQAjdoEAAcAAAAqBFdFWlkwwLm82AZIsElQQVjUMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWABcGEb0BErACQK19TMsyTwBLnJMBUAAb9Gcd9YUQIBwN4OjBCQESYwEMYwEGCxNpp7k/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-palace-2/p8nSrJ08hQ93KtUGwy5wPCAAogtNywONVYuuywHshoql1Q0wAAAABx2gQAjdoEAAcAAAAqBFdFWlkw4tu82AZIsElQQVjTMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWABcGEb0BErACQK19TMsyTwBLnJMBUAAb9Gcd9YUQIBwN4OjBCQESYwEMYwEGC_he_tg/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 6892,
     "operator": "Coral Travel",
@@ -686,7 +686,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFROYA/0165ae7b266b3747caac7e0da38b7a7e8d75e6a055bbd2f279817c8f981319bb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFROYA/a60affd0bbcbce569ff305343033b550a957b8a5cbff071d5efddc9d9c2c836a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/royal-brayka-resort/pdu9mmXrXS9nC18w7UP-fLAAog_u106fnOWqWysNGpUmCTW7s0x2CmPyHq95g3FnvqShgqBFZJVFgwwLm82AZItUlQQViEM2ACckAaABUHFwBcA1gFQI8DW7-DAV6-fFK8FFMAS7EvYQBM-PlEDe_cjQkgAFGjvr723wFPkJANXZz4r_klAg5jAQINN7KrbA/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/royal-brayka-resort/pdu9mmXrXS9nC18w7UP-fLAAog_u106fnOWqWysNGpUmCTW7s0x2CmPyHq95g3FnvqShgqBFZJVFgw4tu82AZItUlQQViDM2ACckAaABUHFwBcA1gFQI8DW7-DAV6-fFK8FFMAS7EvYQBM-PlEDe_cjQkgAFGjvr723wFPkJANXZz4r_klAg5jAQINrgCgFA/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2081,
     "operator": "Itaka",
@@ -719,7 +719,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/HRGSIR/98861823bdd8ab1ec086eeca64a397687df4b698a9c7575b91d7dcd020962afc.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/HRGSIR/05ad1024c1be6706a5c840f4263401a000efc5b8420f461b0a534382befe3d09.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/hilton-resort/pH9KJnYOjBR1ppMK0LVTlNAAog8BvIWPbntUmh3mq5iLWkNbHo50dEL0kpANNdjfvYZfUqBFNGUEwwwLm82AZIuUlQQVjUMmACciELAhUFIgQSI1zMAkAuW7d9DY6d1AlR9oi-9gMCEmMBBgsQM2zE/?operator=SFPL&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/hilton-resort/pH9KJnYOjBR1ppMK0LVTlNAAog8BvIWPbntUmh3mq5iLWkNbHo50dEL0kpANNdjfvYZfUqBFNGUEww4tu82AZIuUlQQVjTMmACciELAhUFIgQSI1zMAkAuW7d9DY6d1AlR9oi-9gMCEmMBBguRP78W/?operator=SFPL&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 1782,
     "operator": "Sun&Fun",
@@ -752,44 +752,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/37723/636bc888979945b5493d045ab73b1cf7b5fe4bf38c15fff92a89aeab16aeec0f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/37723/60d127100a0d28a63f105819f88b2051290179d10d6caf20c2ca087a9338e1c0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/concorde-el-salam-sport-15/pM6Bj0M97K6LgZcXvjz0MCAAogYNf8YLxAxJwCsAh9IFUxBqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIj0pQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwARmgNLrSBhAEzljDoNgMqYCSAAAeOCgLjj5s2gMAINYwEACyjAlHE/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/concorde-el-salam-sport-15/pM6Bj0M97K6LgZcXvjz0MCAAogYNf8YLxAxJwCsAh9IFUxBqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIj0pQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwARmgNLrSBhAEzljDoNgMqYCSAAAeOCgLjj5s2gMAINYwEAC1r4q20/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
     "_resolved_hid": "concorde-el-salam-sport-area"
-  },
-  {
-    "hotel_name": "NOVOTEL MARSA ALAM",
-    "price": 9507.0,
-    "dates": "2027-08-26 - 2027-09-02",
-    "checkin_date": "2027-08-26",
-    "checkout_date": "2027-09-02",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14553/e1ab5987a7cd298b469c69d5d995fbb323704b8bffb388b67ef25beac855cfa8.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14553/e1ab5987a7cd298b469c69d5d995fbb323704b8bffb388b67ef25beac855cfa8.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/e1ab5987a7cd298b469c69d5d995fbb323704b8bffb388b67ef25beac855cfa8.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/40bb05e38cf102142fa08e1f7da3f797c7e6123d4b5183ebfcba3d61540d8885.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/e63d038b1a997d99ce4c817ca339f6f395e2879b03e7d4abb7fc267eb8d1a293.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/83ff6d47eb6a0d6b273923232ecf4431657b159cb6d2372195ba3ee347f19bee.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/12914106e1c8250b7c71e8c93710bedbe4192b5ec1984db0dae47f732e720ccc.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/86c9c9c77379a749269079147be57306bb5bba1ed4fe0dffd33e59958b738f01.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/4727fe5c9288b52423dc2b66a8b07abf88f9e474b2e8e3bdc3c373f7be29f87d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/7e2112dcf32143e84414f12a409106b8ba2e4211169bff9eaa8403d3455e4074.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/2ee2daba70121defa37cadd3843f90753b49d766e9ce61848762584872ca4450.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/2b60aea212513cc616ff863e84850c6704c4d65d6c42ffb71407c19484aa8af9.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/24e2b011ef8a99e0f1826698fa677aee2e77f29d9ab42f3cc4c6fd870f302a71.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/ebd341a4eaf2981e1731dedd2ba6bf2e82a4d65981bb6ba721d2d1c150d840f2.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/novotel-marsa-alam/p96xh9we-XpLZ3uo3Vi5srAAogVXSPP5UKmtaPAIWi47m6rwAAAADU1gQA8NYEAAcAAQAqBFdFWlkwwLm82AZIo0pQQViMMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEeVtQMgPTLaWAU8AS7EvUAAdzOYQIBwbgMtODfqk8wgBEmMBDGMBBgta1twu/?operator=WEZY&adults=2&children=2020-08-12",
-    "ta_rating": 4.5,
-    "ta_reviews": 3399,
-    "operator": "Coral Travel",
-    "_resolved_hid": "novotel-sharm-beach"
   },
   {
     "hotel_name": "GEMMA RESORT",
@@ -818,11 +785,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/11182/40677a70950e5193c5f03fbab2f544812abd1e5664eeddc0a617995237e7bff2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/11182/f478c3813f14805db7753754eb7d06f8c35c93fefa6f249ccc0abaece41d7984.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pTdAg9NOc_bPmVGLNNUpJzAAogaVPXdyVtXuaEQ6I-siYA8wAAAADU1gQA8NYEAAcAAQAqBFdFWlkwwLm82AZIo0pQQViMMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEbpTQPMpTLaWAU8AS7EvUAAb5DEd6LQQIBwN-u_BCQESYwEOYwEHDc3HcEM/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gemma-resort/pTdAg9NOc_bPmVGLNNUpJzAAogaVPXdyVtXuaEQ6I-siYA8wAAAADU1gQA8NYEAAcAAQAqBFdFWlkw4tu82AZIo0pQQViLMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEbpTQPMpTLaWAU8AS7EvUAAb5DEd6LQQIBwN-u_BCQESYwEOYwEHDW6nUfU/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 5130,
     "operator": "Coral Travel",
     "_resolved_hid": "gemma-resort-ex-labranda-gemma-premium-resort"
+  },
+  {
+    "hotel_name": "NOVOTEL MARSA ALAM",
+    "price": 9507.0,
+    "dates": "2027-08-26 - 2027-09-02",
+    "checkin_date": "2027-08-26",
+    "checkout_date": "2027-09-02",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14553/e1ab5987a7cd298b469c69d5d995fbb323704b8bffb388b67ef25beac855cfa8.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14553/e1ab5987a7cd298b469c69d5d995fbb323704b8bffb388b67ef25beac855cfa8.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/e1ab5987a7cd298b469c69d5d995fbb323704b8bffb388b67ef25beac855cfa8.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/40bb05e38cf102142fa08e1f7da3f797c7e6123d4b5183ebfcba3d61540d8885.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/e63d038b1a997d99ce4c817ca339f6f395e2879b03e7d4abb7fc267eb8d1a293.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/83ff6d47eb6a0d6b273923232ecf4431657b159cb6d2372195ba3ee347f19bee.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/12914106e1c8250b7c71e8c93710bedbe4192b5ec1984db0dae47f732e720ccc.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/86c9c9c77379a749269079147be57306bb5bba1ed4fe0dffd33e59958b738f01.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/4727fe5c9288b52423dc2b66a8b07abf88f9e474b2e8e3bdc3c373f7be29f87d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/7e2112dcf32143e84414f12a409106b8ba2e4211169bff9eaa8403d3455e4074.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/2ee2daba70121defa37cadd3843f90753b49d766e9ce61848762584872ca4450.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/2b60aea212513cc616ff863e84850c6704c4d65d6c42ffb71407c19484aa8af9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/24e2b011ef8a99e0f1826698fa677aee2e77f29d9ab42f3cc4c6fd870f302a71.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14553/ebd341a4eaf2981e1731dedd2ba6bf2e82a4d65981bb6ba721d2d1c150d840f2.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/novotel-marsa-alam/p96xh9we-XpLZ3uo3Vi5srAAogVXSPP5UKmtaPAIWi47m6rwAAAADU1gQA8NYEAAcAAQAqBFdFWlkw4tu82AZIo0pQQViLMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEeVtQMgPTLaWAU8AS7EvUAAdzOYQIBwbgMtODfqk8wgBEmMBDGMBBgtjY15i/?operator=WEZY&adults=2&children=2020-08-12",
+    "ta_rating": 4.5,
+    "ta_reviews": 3399,
+    "operator": "Coral Travel",
+    "_resolved_hid": "novotel-sharm-beach"
   },
   {
     "hotel_name": "PHARAOH AZUR RESORT",
@@ -851,7 +851,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/184/0c65e375c7f7918f6a6926058ba7ad5bfa8862ccb1212a9c719df023b9055575.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/184/3c7e796deb7c5a264946725006e8d5c12eadbaadd6f73a2eb67aea188e189755.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sonesta-pharaoh/pxkrg0-BpR3ifflwSi71LvAAogiX2Ocd6Ky6T1sPY3wE0MlgAAAAAy1gQATtYEAAcAAAAqBFdFWlkwwLm82AZIwEpQQViMMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckKeAR8AHAECABYEFwIRsQESvAITrwYUjQQVXxj8AkCWb0_LMkwAUJyTAUsAG5wxHY60ECAcDZzxwQkBEmMBDmMBBg2zNx8k/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sonesta-pharaoh/pxkrg0-BpR3ifflwSi71LvAAogiX2Ocd6Ky6T1sPY3wE0MlgAAAAAy1gQATtYEAAcAAAAqBFdFWlkw4tu82AZIwEpQQViLMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckKeAR8AHAECABYEFwIRsQESvAITrwYUjQQVXxj8AkCWb0_LMkwAUJyTAUsAG5wxHY60ECAcDZzxwQkBEmMBDmMBBg1PyK39/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2323,
     "operator": "Coral Travel",
@@ -884,7 +884,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFLAZU/e330aa29116d43c84a4e2306ffe4ff4a3cc3b34d040b6f61e61876de4226154e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFLAZU/ef124137059e10d242239d5b29a4791ba553035acaf3826988cf66bba3528783.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/lazuli-13/pPjqzfkoKYeXn-K5HxMDYmAAogb8WY9fH0F1tAKvFec8bpars0x2CmPyHq95g3FnvqShgqBFZJVFgwwLm82AZI1UpQQViEM2ACckAaABUHFwBcA1gFQI8DW7-DAV6-fFK8FFMAS7EvYQBM-PlEDe_cjQkgAFH7paz23wFPuKgfXZz4r_klAg1jAQIMGSS0YQ/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/lazuli-13/pPjqzfkoKYeXn-K5HxMDYmAAogb8WY9fH0F1tAKvFec8bpars0x2CmPyHq95g3FnvqShgqBFZJVFgw4tu82AZI1UpQQViDM2ACckAaABUHFwBcA1gFQI8DW7-DAV6-fFK8FFMAS7EvYQBM-PlEDe_cjQkgAFH7paz23wFPuKgfXZz4r_klAg1jAQIMGmQ9ww/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 993,
     "operator": "Itaka",
@@ -917,7 +917,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123950/0f67e7bb87a551bb0931be979692aecd5c3147077415c424a54c7d85123fc639.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123950/a82479f45cc9379b6427e04d51f8dfe078eefffbb0e53276fe37153336817534.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/siva-golden-bay-makadi-10/p7yGkEbSvSc5gtdeRIYCIfAAog2D9m1yYTgTwHrBMyFUYCQzUWI65x4nflLA0rJBifVMYqBEVYSU0wwLm82AZI_UpQAViMMmACagJBSXIhHBGuyAe5BM_wTKsEHBuBh0cYvcNKAfbXz6AOAgBjAQIH4gWSsQ/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/siva-golden-bay-makadi-10/p7yGkEbSvSc5gtdeRIYCIfAAog2D9m1yYTgTwHrBMyFUYCQzUWI65x4nflLA0rJBifVMYqBEVYSU0w4tu82AZI_UpQAViLMmACagJBSXIhHBGuyAe5BM_wTKsEHBuBh0cYvcNKAfbXz6AOAgBjAQIHrNei8Q/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -950,7 +950,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59592/810928752acfc56607421572faa033697c765b85145d9a1f44d881f67da50e1f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59592/b5c74c88cce2f7ac18acd15fe9def86b616c2509af9692aa3e8a04b4fe1512f3.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/shams-lodge-12/pPhba9aVBel168mVPQCg2QAAogvB7hq1MiaoHmbCpIPuJpvrNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIgEtQQVjUMmACagMwMGZyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHAigFMpYI5DYDKmAkgAAHn_MeQ8-jNoDACDWMBAAzgN_Ua/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/shams-lodge-12/pPhba9aVBel168mVPQCg2QAAogvB7hq1MiaoHmbCpIPuJpvrNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIgEtQQVjTMmACagMwMGZyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHAigFMpYI5DYDKmAkgAAHn_MeQ8-jNoDACDWMBAAzYmRRV/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 39,
     "operator": "Join UP!",
@@ -983,7 +983,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26559/29f169dc643fd45f62a9b037ab3c351c1beb24403cc2774dab33bf9e13a35b00.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26559/098e7d687b2427532d444e82f383f0a7229e044bc4bba50c999a22d558cad327.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/grand-plaza-resort/ppEWGKdxhn1KDTPtpcA-QNAAogcz4rrP3fRwXDOrazAamFiKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIjUtQQVjUMmACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARgscBXtwzUqYgUwBLxyNhAEzljDoNgMqYCSAAAdjMr6jFptOgMAINYwEAC3NNBuU/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/grand-plaza-resort/ppEWGKdxhn1KDTPtpcA-QNAAogcz4rrP3fRwXDOrazAamFiKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIjUtQQVjTMmACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARgscBXtwzUqYgUwBLxyNhAEzljDoNgMqYCSAAAdjMr6jFptOgMAINYwEACyuAL7E/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 9137,
     "operator": "Join UP!",
@@ -1016,7 +1016,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26529/b5ba58dcaea3c45fec0b4069a4616da47667bdcbf20ac32e4f4eb80b733918dd.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26529/737545ec363939260caafaa4c3530dad9bfd182f0bb2ae3b3ec638fbcb26f81b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/dreams-beach-sharm-el-sheikh/p085pnsfuUgaUXY5qMm6TBAAogmWsNTubVUHJiFrHADfnAJ6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIm0tQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR5MYBXvozUqYgUwBLxyNhAEzljDoNgMqYCSAAAdvMg4jj5s2gMAINYwEAC_3SJT4/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/dreams-beach-sharm-el-sheikh/p085pnsfuUgaUXY5qMm6TBAAogmWsNTubVUHJiFrHADfnAJ6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIm0tQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR5MYBXvozUqYgUwBLxyNhAEzljDoNgMqYCSAAAdvMg4jj5s2gMAINYwEACweuz4E/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 3.9,
     "ta_reviews": 2515,
     "operator": "Join UP!",
@@ -1036,7 +1036,7 @@
     "main_image_url": "",
     "image_url": "",
     "gallery_photos": [],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-makadi-heights/pVNjTGZKG4cbjyi2X61BsSAAogROrLB93Lq04V84-tprHa97NC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZInUtQQVjUMmACagMxejhyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR4xpezDRL7UNhAEzljDoNgMqYCSAAAe2CjKCli9WgMAINYwEAC6JCfRY/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-makadi-heights/pVNjTGZKG4cbjyi2X61BsSAAogROrLB93Lq04V84-tprHa97NC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZInUtQQVjTMmACagMxejhyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR4xpezDRL7UNhAEzljDoNgMqYCSAAAe2CjKCli9WgMAINYwEACzQxyiM/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5886,
     "operator": "Join UP!",
@@ -1069,7 +1069,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26340/60ec5d7e450e963dea405abdd595e42c94c86cfa5c6f7cd9e90c75f677bccbba.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26340/3d2137e23d3a560eb2dd5875e3d286be2a5f544c985344084214608bafdc300e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/old-palace-resort/prVGiZH6lcjZtNFzLlGrLEAAog6yuSUm5Mgjjc8-KWrXjk47NC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIp0tQQVjUMmACagMxMm9yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR-BletzVL7UNhAEzljDoNgMqYCSAAAebM54j06M2gMAINYwEACw_1kPM/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/old-palace-resort/prVGiZH6lcjZtNFzLlGrLEAAog6yuSUm5Mgjjc8-KWrXjk47NC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIp0tQQVjTMmACagMxMm9yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR-BletzVL7UNhAEzljDoNgMqYCSAAAebM54j06M2gMAINYwEAC-Xq7bQ/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3449,
     "operator": "Join UP!",
@@ -1102,7 +1102,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6262/e7411b7c6dc2ddaccd0171710b08dbd61de3b6ae7656789ca9041c38fda1a37a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6262/22773bfe14dc913eab0f9151dd05e82b901b09aa79f585f5cb41d0306b2b517f.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,madinat-coraya/resta-grand-resort/pPRTJgkITRe1g0RYMHAC7mAAogwvdRbq4ZM2-HAv4UZYA5EAAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZIqktQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYItQKtQTLaWAU8AS7EvUAAbmbQDHb2uDSAcDfXzwQkBEmMBDWMBBgwUDzkw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,madinat-coraya/resta-grand-resort/pPRTJgkITRe1g0RYMHAC7mAAogwvdRbq4ZM2-HAv4UZYA5EAAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZIqktQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYItQKtQTLaWAU8AS7EvUAAbmbQDHb2uDSAcDfXzwQkBEmMBDWMBBgwFxSud/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 6037,
     "operator": "Coral Travel",
@@ -1135,7 +1135,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1179/0b0070e0974740ed806b3e49023e9341ebb3b27e0b2046df2c7c3181af0fc764.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1179/8b52a9f56c1029b82ab26700f41a7cc779651cd4948868b1126303dc995aac75.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/tropitel-sahl-hasheesh/pxDFZhKnx_6A9RfQfyH2pFAAog0xGU2Da-qNLt-J_W5Vtr0nvXnGBTX4kRdjxETNAD8HkqBFJOQlcwwLm82AZIt0tQQVjkMGACagRCd2NjcjmfARUHFwBWA1gFCk5A-gYRxAEQ7F4ZfkzdKVOKIVIAS5yTAWEAD-ioSB2LAiDoq4oJDQACDGMBBgsDI9JL/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/tropitel-sahl-hasheesh/pxDFZhKnx_6A9RfQfyH2pFAAog0xGU2Da-qNLt-J_W5Vtr0nvXnGBTX4kRdjxETNAD8HkqBFJOQlcw4tu82AZIt0tQQVjjMGACagRCd2NjcjmfARUHFwBWA1gFCk5A-gYRxAEQ7F4ZfkzdKVOKIVIAS5yTAWEAD-ioSB2LAiDoq4oJDQACDGMBBgs8HMAF/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 9686,
     "operator": "Rainbow Tours",
@@ -1168,7 +1168,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/RMFGBR/a1be578f704ac0356dd82b5dd10b212e258c0b48f09b659e6f83c100c6cff3eb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/RMFGBR/34b66953f5adefabde2eaed20bbd7d6917993bc13a67893eb068be4db8fcc213.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gorgonia-beach/pObU5e6-wreDskqAobsfUrAAog9neub51qzm8qFv04mqPBk4nkBlANGRIQyrZ7ix8IMysqBFNGUEwwwLm82AZI50tQQViEM2ACciMLAhUFIgYSJ1zGAkAuDcea1QlR-KbjkgZbifjAHwISYwEHDTGocKU/?operator=SFPL&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/gorgonia-beach/pObU5e6-wreDskqAobsfUrAAog9neub51qzm8qFv04mqPBk4nkBlANGRIQyrZ7ix8IMysqBFNGUEww4tu82AZI50tQQViDM2ACciMLAhUFIgYSJ1zGAkAuDcea1QlR-KbjkgZbifjAHwISYwEHDeJNLIw/?operator=SFPL&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3501,
     "operator": "Sun&Fun",
@@ -1201,7 +1201,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/55/5e3441e88aa67b0f5b534823ff7155646ecf588b3e72742fe498939b48b7413a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/55/db451791dd61010a4693022618087d1755f04d33baabf61c37e58ce95cee6176.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/lti-akassia-beach-2/pM8iTc2DiAtWL7x5xifzT6AAogWsj03FuK88D0OuhDCSx3N0J5F7587lDJvnkBUGJ-lBkqBE9SRVgwwLm82AZI6ktQQVi8MmACagYxUy4yLjFyNZsBFQcXAFwDWAVWAhEmQKQGXYMkTyRemdgBU7wUUgBLsS9hAEzljDog_8mYCQ0AAhJjAQIN71xpEQ/?operator=OREX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/lti-akassia-beach-2/pM8iTc2DiAtWL7x5xifzT6AAogWsj03FuK88D0OuhDCSx3N0J5F7587lDJvnkBUGJ-lBkqBE9SRVgw4tu82AZI6ktQQVi7MmACagYxUy4yLjFyNZsBFQcXAFwDWAVWAhEmQKQGXYMkTyRemdgBU7wUUgBLsS9hAEzljDog_8mYCQ0AAhJjAQINPE7Pfw/?operator=OREX&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2043,
     "operator": "Anex Tour Poland",
@@ -1234,7 +1234,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6260/2cf2e289ed1b1303c7ee50f2dbfaada5d8e4c99c390cfce18a1fe3405ec6315f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6260/fbac3557f357f2b958369c795e25ef6c3ffae817c836773d42457b401c7a75fb.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/calimera-club-akassia-swiss-resort/p6tXCGvCnMzjrDc7bjqMmhAAog827AE1r_r8c5DiXCxEktkwAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZI_UtQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYAtQK1QTLaWAU8AS7EvUAAb5asCHfG2DiAcDfXzwQkBEmMBDGMBBQvF035g/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/calimera-club-akassia-swiss-resort/p6tXCGvCnMzjrDc7bjqMmhAAog827AE1r_r8c5DiXCxEktkwAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZI_UtQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYAtQK1QTLaWAU8AS7EvUAAb5asCHfG2DiAcDfXzwQkBEmMBDGMBBQtnFRey/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 2285,
     "operator": "Coral Travel",
@@ -1267,7 +1267,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26341/901c31168b7f80cdcf8fbfa07fd0c0ebf2eea1c5de2b61c7edb0d820d912bd06.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26341/a053c77ab152df0382ff6b5cbc60e679b2369f34ba6995fa52e48907e35339a3.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/movenpick-resort-hurghada-ex-continental-resort/piQuMAACJcILgKb82Pmh-PAAogeGnDjaI4t6hgdb_2vX8Dw7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZI0kxQQVjUMmACagMwQTdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR-RletjVL7UNhAEzljDoNgMqYCSAAAcyM_P-ChtOgMAINYwEAC4HgQi4/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/movenpick-resort-hurghada-ex-continental-resort/piQuMAACJcILgKb82Pmh-PAAogeGnDjaI4t6hgdb_2vX8Dw7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZI0kxQQVjTMmACagMwQTdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR-RletjVL7UNhAEzljDoNgMqYCSAAAcyM_P-ChtOgMAINYwEAC2eIqpk/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 4016,
     "operator": "Join UP!",
@@ -1300,7 +1300,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGCALI/3b6e146b6457df0e5832264951524504b9786ea59c38ef087c8faac4a552cdd2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGCALI/54f61a7e88935fc336384bf4183148647175d8a054e520878fcac926496f7c52.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/calimera-blend-paradise-12/pYqPRn2gbJPuHsyReBx3hFAAog3WTAEKXZrHku4Wtx3j3MInSdRf4caLuAgfs8K4gn7m0qBFZJVFgwwLm82AZI7UxQQViMMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBMnPpEDcbcjQkgAFG8u7P7jwFP-_w4XZCE8_N1AgxjAQILpwPHDQ/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/calimera-blend-paradise-12/pYqPRn2gbJPuHsyReBx3hFAAog3WTAEKXZrHku4Wtx3j3MInSdRf4caLuAgfs8K4gn7m0qBFZJVFgw4tu82AZI7UxQQViLMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBMnPpEDcbcjQkgAFG8u7P7jwFP-_w4XZCE8_N1AgxjAQILR71HSw/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Itaka",
@@ -1333,7 +1333,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26590/1270ae1d0c02e0f9bc89cd341c60260425e1dee1110de6e3ccb202396e1ae73a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26590/1353d1b61b1a23cdf97e00c2d456af1761b7a99661eb6423b0fdceda2977602e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/radisson-blu-resort-sharm-el-sheikh/pnsDQKbX4o1H37qFLfY864AAog8WBS1Hc01sVVONSTm7qwUKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZI-kxQQVjUMmACagMyY1FyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARoccBXr0zUqYgUwBLxyNhAEzljDoNgMqYCSAAAdT6u8DV5s2gMAIOYwEADTrsncg/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/radisson-blu-resort-sharm-el-sheikh/pnsDQKbX4o1H37qFLfY864AAog8WBS1Hc01sVVONSTm7qwUKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZI-kxQQVjTMmACagMyY1FyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARoccBXr0zUqYgUwBLxyNhAEzljDoNgMqYCSAAAdT6u8DV5s2gMAIOYwEADT_ggxk/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 6589,
     "operator": "Join UP!",
@@ -1366,7 +1366,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26963/7cc43ac2937d45ccef6122f8ce2d1f2af028150eb760f1d937c6586ec052d6a4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26963/15fa4512a58a938735be7d6393469604a7327d88be17a3a18c41b76aa74e5ed8.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/xperience-sea-breeze/pCMsZzwtnLFJwIq636xZbaAAogW4wnZNbjVKdDFGPxGhSA36FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIkE1QQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARlsoBXsgwUqYgUwBLxyNhAEzljDoNgMqYCSAAAeT0j4Hz5s2gMAINYwEAC3GXlTY/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/xperience-sea-breeze/pCMsZzwtnLFJwIq636xZbaAAogW4wnZNbjVKdDFGPxGhSA36FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIkE1QQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARlsoBXsgwUqYgUwBLxyNhAEzljDoNgMqYCSAAAeT0j4Hz5s2gMAINYwEAC1lyPsk/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 11595,
     "operator": "Join UP!",
@@ -1399,7 +1399,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGSOMG/4b668ab534cc81f95680a6c9dff01c3f1b797c050e136dc30b3616290ea60c1f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGSOMG/028d409260543d6650b65f49c45151ee6bd7b11347e95df52340cdd90cc9af27.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/movenpick-soma-bay/pCKKv2quEHJIYyWyU2e_6UAAogfWY1JgENG0xOaEIYYhlBi3SdRf4caLuAgfs8K4gn7m0qBFZJVFgwwLm82AZIlU1QQViMMmACckAaABUHFwBcA1gFQI8DW6eGAVOnKlIAXq9PS-1DYQBM-PlEDercjQkgAFG-keL7jwFP-aYKXZCE8_N1AgxjAQIL5dBsbA/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/movenpick-soma-bay/pCKKv2quEHJIYyWyU2e_6UAAogfWY1JgENG0xOaEIYYhlBi3SdRf4caLuAgfs8K4gn7m0qBFZJVFgw4tu82AZIlU1QQViLMmACckAaABUHFwBcA1gFQI8DW6eGAVOnKlIAXq9PS-1DYQBM-PlEDercjQkgAFG-keL7jwFP-aYKXZCE8_N1AgxjAQIL7c5pLA/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 3632,
     "operator": "Itaka",
@@ -1432,44 +1432,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/7568/e1dc1d022e748dd80710fd0804b7f9bacf9e73b8643d371c31895d60f713fe8a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/7568/074a959d549d6ff9a8895b8230f45c726fde03e6437ebcb5b83c9c579131dd2a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/sea-club-aqua-park/pSPhOFmY0crbkN8eICvKTMAAogMerglbwNGvthjOyjfvpabAAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZI6U1QQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEZw3QJFGTKCiAU8AS8cjUAAb8jAdirwQIBwNzOnBCQESYwENYwEGDG_tKYQ/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/sea-club-aqua-park/pSPhOFmY0crbkN8eICvKTMAAogMerglbwNGvthjOyjfvpabAAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZI6U1QQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEZw3QJFGTKCiAU8AS8cjUAAb8jAdirwQIBwNzOnBCQESYwENYwEGDMrtU2k/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3889,
     "operator": "Coral Travel",
     "_resolved_hid": "charmillion-club-aqua-park"
-  },
-  {
-    "hotel_name": "Srnty Sun Ray (Ex. Serenity Alma Resort)",
-    "price": 9997.0,
-    "dates": "2027-08-29 - 2027-09-05",
-    "checkin_date": "2027-08-29",
-    "checkout_date": "2027-09-05",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "Ultra All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/26537/0d0343fd028900cad956d580f2b6cf02639a950ebe3d8a16a0303b2452d96693.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/26537/0d0343fd028900cad956d580f2b6cf02639a950ebe3d8a16a0303b2452d96693.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/0d0343fd028900cad956d580f2b6cf02639a950ebe3d8a16a0303b2452d96693.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/2d31a2ee4926c8565aa74e0b75370b4ed85c4a63b57471fb804ea4cc2d711595.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/3d981daf0bd348afef09c9978711813a42962dd69a200d7021764e18304680cb.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/426dd5c3ff70d14db2369e45c2ca077d2b7e82c1a828844e9aa253f7af024f53.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/163a25ec7cdc562b2176ac26477c684e7f083132c971019f8ab9a923514e3f4e.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/4d9a64015c30d435a7fe68e3b70ee2d08ba6672e7ff169719ec558325c13e1bf.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/2028a7c5b20c9d4350e5943d815e4f27f5a818b56ed63f061ca740d502ff3d2b.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/ee8cea288916bb1fbef28c69975ef3d935269ac324863c4c6d3f20ca1f0818e0.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/b9062e2366f73a62038435a2c96803ede5f77ee15cbdd45f2dbb3287ba0ec032.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/22df0e8dd8504a80b348bd5b31237d177995d3b5eb17c9cc769feac06c69a708.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/be4273dab79f6f912a3345c6956dea3d5f520cfb9f037cd0f48527f94a235b34.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/dc48f5b7d89fa68d1a6b510514da9151537625f8c30a1ed894313d9e8771df1b.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-fun-city/patQeobFmZOOWlbwXqOC_rAAogiJ6Q9tfibiobtyO9IjTlLbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIjU5QQVjUMmACagMxejhyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARvRte8jNL7UNhAEzljDoNgMqYCSAAAe2ItLCli9WgMAINYwEACz8mcH0/?operator=JOIP&adults=2&children=2020-08-12",
-    "ta_rating": 4.7,
-    "ta_reviews": 4992,
-    "operator": "Join UP!",
-    "_resolved_hid": "serenity-alma-heights-ex-serenity-fun-city"
   },
   {
     "hotel_name": "Titanic Beach Spa & Aqua Park",
@@ -1498,11 +1465,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGTITA/9cfd632b35a5271decdcd94809dddf5461684603f63ee717c7334d347ec97fcf.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGTITA/2afe1bfeb9ffe7701d5469f6200cdb2d99d483ac189fe038afd00d0e66c42f8a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-beach-spa/py_q6_2h70lgIZ26d9L2wLAAogIzgC5QvU5-pMvFQ2yyNtglMq3Im_kSFEo273jGeMMaoqBFZJVFgwwLm82AZIjU5QQVjUMmACckAaABUHFwBcA1gFQI8DW7-DAVOPLVIAXq9PS-1DYQBMnPpEDcncjQkgAFGRw-T7jwFPpPUHXZCE8_N1AgxjAQILfy5g4A/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-beach-spa/py_q6_2h70lgIZ26d9L2wLAAogIzgC5QvU5-pMvFQ2yyNtglMq3Im_kSFEo273jGeMMaoqBFZJVFgw4tu82AZIjU5QQVjTMmACckAaABUHFwBcA1gFQI8DW7-DAVOPLVIAXq9PS-1DYQBMnPpEDcncjQkgAFGRw-T7jwFPpPUHXZCE8_N1AgxjAQILdGbS0Q/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 6885,
     "operator": "Itaka",
     "_resolved_hid": "titanic-palace-aqua-park-beach-resort"
+  },
+  {
+    "hotel_name": "Srnty Sun Ray (Ex. Serenity Alma Resort)",
+    "price": 9997.0,
+    "dates": "2027-08-29 - 2027-09-05",
+    "checkin_date": "2027-08-29",
+    "checkout_date": "2027-09-05",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "Ultra All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/26537/0d0343fd028900cad956d580f2b6cf02639a950ebe3d8a16a0303b2452d96693.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/26537/0d0343fd028900cad956d580f2b6cf02639a950ebe3d8a16a0303b2452d96693.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/0d0343fd028900cad956d580f2b6cf02639a950ebe3d8a16a0303b2452d96693.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/2d31a2ee4926c8565aa74e0b75370b4ed85c4a63b57471fb804ea4cc2d711595.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/3d981daf0bd348afef09c9978711813a42962dd69a200d7021764e18304680cb.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/426dd5c3ff70d14db2369e45c2ca077d2b7e82c1a828844e9aa253f7af024f53.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/163a25ec7cdc562b2176ac26477c684e7f083132c971019f8ab9a923514e3f4e.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/4d9a64015c30d435a7fe68e3b70ee2d08ba6672e7ff169719ec558325c13e1bf.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/2028a7c5b20c9d4350e5943d815e4f27f5a818b56ed63f061ca740d502ff3d2b.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/ee8cea288916bb1fbef28c69975ef3d935269ac324863c4c6d3f20ca1f0818e0.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/b9062e2366f73a62038435a2c96803ede5f77ee15cbdd45f2dbb3287ba0ec032.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/22df0e8dd8504a80b348bd5b31237d177995d3b5eb17c9cc769feac06c69a708.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/be4273dab79f6f912a3345c6956dea3d5f520cfb9f037cd0f48527f94a235b34.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26537/dc48f5b7d89fa68d1a6b510514da9151537625f8c30a1ed894313d9e8771df1b.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-fun-city/patQeobFmZOOWlbwXqOC_rAAogiJ6Q9tfibiobtyO9IjTlLbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIjU5QQVjTMmACagMxejhyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARvRte8jNL7UNhAEzljDoNgMqYCSAAAe2ItLCli9WgMAINYwEAC6gvaos/?operator=JOIP&adults=2&children=2020-08-12",
+    "ta_rating": 4.7,
+    "ta_reviews": 4992,
+    "operator": "Join UP!",
+    "_resolved_hid": "serenity-alma-heights-ex-serenity-fun-city"
   },
   {
     "hotel_name": "Jaz Sharm Dreams",
@@ -1531,7 +1531,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26497/fdd3efe2ea84e20f4265ec54e966cb18f7ad7972b726fdcfc1d637c194fec332.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26497/f2635c60d7951eb4a8eea4fc2fe4767d81d95a2ef658b8c810d76a0e0cc120e9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/hilton-sharm-dreams-resort/pfZnhlltBfvhuAV6Kd-R4rAAogLjhZqwIBdqIp9uvfgHD7E6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIj05QQVjUMmACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARxMYBXpo0UqYgUwBLxyNhAEzljDoNgMqYCSAAAcfqx7DF5s2gMAINYwEADOw12iY/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/hilton-sharm-dreams-resort/pfZnhlltBfvhuAV6Kd-R4rAAogLjhZqwIBdqIp9uvfgHD7E6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIj05QQVjTMmACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARxMYBXpo0UqYgUwBLxyNhAEzljDoNgMqYCSAAAcfqx7DF5s2gMAINYwEADBi3Bp4/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 6069,
     "operator": "Join UP!",
@@ -1551,7 +1551,7 @@
     "main_image_url": "",
     "image_url": "",
     "gallery_photos": [],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sentido-mamlouk-palace-resort-ex-sunrise/pv0n2YOaxzi9U_ZovS_4KyAAogiZNeZhvhz3Z4GFrIbufsWbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIj05QQVjUMmACagMxMm9yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGxwQFMtMs4DYDKmAkgAAHJ7OvgpIjWoDACDWMBBAtithTg/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sentido-mamlouk-palace-resort-ex-sunrise/pv0n2YOaxzi9U_ZovS_4KyAAogiZNeZhvhz3Z4GFrIbufsWbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIj05QQVjTMmACagMxMm9yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGxwQFMtMs4DYDKmAkgAAHJ7OvgpIjWoDACDWMBBAuZ71kz/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 11818,
     "operator": "Join UP!",
@@ -1584,7 +1584,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFSATA/1443fd74c899b0521af6c78d54fdf8bda288dfdc2367697958e286297e63b710.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFSATA/dbfcf8c5a8e546b2a9ae6d813de8229f75ba41f6d0fd40ca2812f98bd1017eb6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/labranda-sataya-marsa-alam-9/pVMSqawxsWR0kdGE6NMoeNAAogDoAtOIlc1us_yz1lGxeIsrs0x2CmPyHq95g3FnvqShgqBFZJVFgwwLm82AZIoU5QQViEM2ACckAaABUHFwBcA1gFQI8DW6eGAV7WeVK8FFMAS7EvYQBM-PlEDe_cjQkgAFHPm8D23wFP5LILXZz4r_klAg1jAQIMKqWJ3A/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/labranda-sataya-marsa-alam-9/pVMSqawxsWR0kdGE6NMoeNAAogDoAtOIlc1us_yz1lGxeIsrs0x2CmPyHq95g3FnvqShgqBFZJVFgw4tu82AZIoU5QQViDM2ACckAaABUHFwBcA1gFQI8DW6eGAV7WeVK8FFMAS7EvYQBM-PlEDe_cjQkgAFHPm8D23wFP5LILXZz4r_klAg1jAQIMpkB-og/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 3562,
     "operator": "Itaka",
@@ -1617,7 +1617,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3745/4e003fc5faa984d8d46450d614d98adf11f8e681e12db9754dc8bb8babda5975.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3745/99f26104c98e82164fd4bb07ed973b9bbeacb0f046dd4485b7165d8189dc15fa.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,nabq-bay/sea-gardens-sharm-el-sheikh/phoUOOz5iOk8tAGTXWUBNOAAogIo0kOKxGO9nzUBY0m0U6HgAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZIs05QQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEa0ZQIBkTKCiAU8AS8cjUAAbmGEd5IsQIBwNzOnBCQESYwENYwEGDBNbI10/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,nabq-bay/sea-gardens-sharm-el-sheikh/phoUOOz5iOk8tAGTXWUBNOAAogIo0kOKxGO9nzUBY0m0U6HgAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZIs05QQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEa0ZQIBkTKCiAU8AS8cjUAAbmGEd5IsQIBwNzOnBCQESYwENYwEGDMNgDVo/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 2024,
     "operator": "Coral Travel",
@@ -1650,7 +1650,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/124028/9709f1767491e2747b804c4d39d28572bee5e05078899eb1a118edc65dec4cab.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/124028/b54be6a18fada035e63bb1b033938258da579436dab25bb61ab8581f2cb23e7f.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/utopia-blue-resort-13/pzLaVsnlFd0-38mAn0CW2HAAogOaKa0V1ziShWXATN-VeN7fR6oLh_mx-sI3abnqg0OCkqBEVYSU0wwLm82AZItU5QAVi8MmACagJBSXIiHBH8yAe5BJ34TKsEmQQbqIhHGN-1SgGXgLagDgIAYwECDHAXPj8/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/utopia-blue-resort-13/pzLaVsnlFd0-38mAn0CW2HAAogOaKa0V1ziShWXATN-VeN7fR6oLh_mx-sI3abnqg0OCkqBEVYSU0w4tu82AZItU5QAVi7MmACagJBSXIiHBH8yAe5BJ34TKsEmQQbqIhHGN-1SgGXgLagDgIAYwECDIbPdu8/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -1683,7 +1683,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26463/33b7741a6f93d998b22de0b56c800de112cbdd4e695885efa2537d212d54be83.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26463/109a5d84ea476003809c6035e94eaecd6989e59fd839d17429f2e724a1bd2ead.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/sea-club-sharm-el-sheikh/pILtUYt73-fujZaOZ2qXGEAAogLYWSTIqpekor66Lb-J7gAqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZItk5QQVjUMmACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARosYBXrw0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdaOgNnE5s2gMAINYwEADFOaVNY/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/sea-club-sharm-el-sheikh/pILtUYt73-fujZaOZ2qXGEAAogLYWSTIqpekor66Lb-J7gAqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZItk5QQVjTMmACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARosYBXrw0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdaOgNnE5s2gMAINYwEADEGH3MQ/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 5355,
     "operator": "Join UP!",
@@ -1716,7 +1716,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/27882/bd5f6f98c09bf799e459ceeb73fe638e9d3f0d8118938f6373a59b8db5fe2ba3.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/27882/464e0a79b41fd42cd4d1f2a60339fa30fb6ce286360c4bd69f8c0590cf550007.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,dahab,c/le-meridien-dahab-bay/poe_7S01Wo2cRdQJxxr1pnAAogaYjHUiP2my3qB9g9uPSD46FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIw05QQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARrdEBXrEpUqYgUwBLxyNhAEzljDoNgMqYCSAAAezCw6jk5s2gMAINYwEAC_kntkA/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,dahab,c/le-meridien-dahab-bay/poe_7S01Wo2cRdQJxxr1pnAAogaYjHUiP2my3qB9g9uPSD46FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIw05QQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARrdEBXrEpUqYgUwBLxyNhAEzljDoNgMqYCSAAAezCw6jk5s2gMAINYwEAC4an7_M/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 1711,
     "operator": "Join UP!",
@@ -1749,7 +1749,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/50000/0e136529a6b8eae5672fbf61c225dfe3bc7f7618efae7d71c8769d38255f67f8.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/50000/d4f47dabcbdc87c25337c92d21664ce89135a90f01961b7027a1c1a09eff9a46.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/aqua-mondo-resort-14/p6XJ1THbXqRQG3o3GePBQIAAoguRz_osIhMSOgy4z2Ag5HLgAAAAAy1gQATtYEAAcAAAAqBFdFWlkwwLm82AZIxk5QQViMMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckOeAR8AHAECABYAFwYS7QMTrwYUjQQVXxj8AkCWb0zLMk8AUJyTAUsAEcg_HeKlECAcG8yxNA3Qv40JARJjAQxjAQILgH0bRg/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/aqua-mondo-resort-14/p6XJ1THbXqRQG3o3GePBQIAAoguRz_osIhMSOgy4z2Ag5HLgAAAAAy1gQATtYEAAcAAAAqBFdFWlkw4tu82AZIxk5QQViLMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckOeAR8AHAECABYAFwYS7QMTrwYUjQQVXxj8AkCWb0zLMk8AUJyTAUsAEcg_HeKlECAcG8yxNA3Qv40JARJjAQxjAQILo47tGw/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 1035,
     "operator": "Coral Travel",
@@ -1782,7 +1782,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26526/3672799abd41ea34dc63d5745fad4cfc19adcd15d5573423fc6884db8c384b73.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26526/6878817c031353b5170be8411e07cda971301d32c5ae7a3c97f04a60d8d4f273.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/oriental-resort/p05JRRhpVuqe2JfGvNWoE1AAogUohFsSuCbLRJ6Fcsu-83HaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZI3E5QQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4cYBXv0zUqYgUwBLxyNhAEzljDoNgMqYCSAAAdWCvNDE5s2gMAINYwEADA5b9-c/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/oriental-resort/p05JRRhpVuqe2JfGvNWoE1AAogUohFsSuCbLRJ6Fcsu-83HaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZI3E5QQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4cYBXv0zUqYgUwBLxyNhAEzljDoNgMqYCSAAAdWCvNDE5s2gMAINYwEADEicTH8/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 6634,
     "operator": "Join UP!",
@@ -1815,7 +1815,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGPRIM/dead6251084bbd685b4732e49eb3c389e3cdd9c279c54037c129947caf8b715b.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGPRIM/5c1153de7d5a6398623ae7bf5e6f3df098d410debd8c6e0de38004b1a13998ea.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/prima-life-makadi-bay/pWU3ZZUKPMIBpQ5_q6tcEFAAogN45nJHXSe9Brqz0TMeM1g3SdRf4caLuAgfs8K4gn7m0qBFZJVFgwwLm82AZI3U5QQViMMmACckAaABUHFwBcA1gFQI8DW7-DAVOPLVIAXq9PS-1DYQBM-PlEDercjQkgAFGk6dn7jwFPk88SXZCE8_N1Ag9jAQIOD7lbxw/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/prima-life-makadi-bay/pWU3ZZUKPMIBpQ5_q6tcEFAAogN45nJHXSe9Brqz0TMeM1g3SdRf4caLuAgfs8K4gn7m0qBFZJVFgw4tu82AZI3U5QQViLMmACckAaABUHFwBcA1gFQI8DW7-DAVOPLVIAXq9PS-1DYQBM-PlEDercjQkgAFGk6dn7jwFPk88SXZCE8_N1Ag9jAQIO_XoNPg/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3163,
     "operator": "Itaka",
@@ -1824,9 +1824,9 @@
   {
     "hotel_name": "Gravity Hotel and Aqua Park (ex. Samra B",
     "price": 10078.0,
-    "dates": "2027-08-08 - 2027-08-15",
-    "checkin_date": "2027-08-08",
-    "checkout_date": "2027-08-15",
+    "dates": "2027-08-19 - 2027-08-26",
+    "checkin_date": "2027-08-19",
+    "checkout_date": "2027-08-26",
     "duration": "7 nocy",
     "duration_nights": 7,
     "departure_airport": "WAW",
@@ -1848,7 +1848,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41299/ba802508f31fd34a1752212ceb8652f55584254937c662f5aa38ac322a2e0463.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41299/3442b2955699c4fff4f6ea9b1f5c0ab3e516eb7da3119c377789adc1999c5e82.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/samra-bay-resort/pgnu9s6e9_248wjvrBfjluAAoguHhLBhDzhdphd211mkSAfrohR3ApteTNs0OoPW_qiJIqBEpPSVAwwLm82AZI3k5QQVjcLmACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer08RuD9LtQRhAEzljDoN68mYCSAAAYLtj9mUxsygMAIOYwEADZzxza0/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/samra-bay-resort/piuNelumkdijpj8vdBIs9AAAoguHhLBhDzhdphd211mkSAfhTZIUhpyc6-O6xZWc6GWAAqBEpPSVAw4tu82AZI3k5QQVjjMGACagMwMllyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer08RuD9LtQRhAEzljDoN9smYCSAAAejkj5iVh82gMAIOYwEADfSvQMY/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 42,
     "operator": "Join UP!",
@@ -1881,7 +1881,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGPYRA/c7764cd3166a620f23db9ba2882f924b8e1bacfe07eb9d3e1c69682a571cc058.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGPYRA/7de21f533e3051f60b4ffab422fe2ce6012c8b32921805768722e2bee9df445f.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/dessole-pyramisa-beach-resort-ex-pyramisa-beach-r/pmXbGw-FtwQ24xjJHEFvjGAAog5YiWA9EBLusFbfgquFyBhVMq3Im_kSFEo273jGeMMaoqBFZJVFgwwLm82AZI8U5QQVjUMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBMnPpEDcncjQkgAFHJstr7jwFP7IUSXZCE8_N1AgxjAQILP30Y9A/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/dessole-pyramisa-beach-resort-ex-pyramisa-beach-r/pmXbGw-FtwQ24xjJHEFvjGAAog5YiWA9EBLusFbfgquFyBhVMq3Im_kSFEo273jGeMMaoqBFZJVFgw4tu82AZI8U5QQVjTMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBMnPpEDcncjQkgAFHJstr7jwFP7IUSXZCE8_N1AgxjAQILo0mOJg/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 3357,
     "operator": "Itaka",
@@ -1914,7 +1914,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4068/05046966687dfdd8aa9cfad195e2ad4b01c1a0ca744f0095c7bed1613d04597b.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4068/0620a585eea6d6e46d0795b44adaa1092ba689e34ec303fa1434dbbebcc5239d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/fantazia-resort/ppLYQohGkwflP5Tyq95mg9AAogMh8scAbPM7I3rHJBDWdMhgAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZI9E5QQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEfAbQL1hTLaWAU8AS7EvUAAd1uIQIBwbi9cCDeqcvwkBEmMBDWMBBgyQWAwK/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/fantazia-resort/ppLYQohGkwflP5Tyq95mg9AAogMh8scAbPM7I3rHJBDWdMhgAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZI9E5QQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEfAbQL1hTLaWAU8AS7EvUAAd1uIQIBwbi9cCDeqcvwkBEmMBDWMBBgw78HMY/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 5502,
     "operator": "Coral Travel",
@@ -1947,7 +1947,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/66602/ad704800285e7734ff3083b236da859ea8ee15d27affdcd524e041793e5f00d4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/66602/76136de8f306413d105d1007df86889c19889ddae215ea68428d0ca4e8e1cde3.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/sunrise-select-royal-makadi/pi4hSebcbyg7Y5VaSkkF6TAAog_yFeiot16obV3zqU-yl0jbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZI9k5QQVjUMmACagMxMm9yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGiwQFMw8s4DYDKmAkgAAHp_N_A9ejNoDACDWMBBAswsHCt/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/sunrise-select-royal-makadi/pi4hSebcbyg7Y5VaSkkF6TAAog_yFeiot16obV3zqU-yl0jbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZI9k5QQVjTMmACagMxMm9yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGiwQFMw8s4DYDKmAkgAAHp_N_A9ejNoDACDWMBBAts6d3H/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 13282,
     "operator": "Join UP!",
@@ -1980,7 +1980,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/26/955131fd32f79fe327fc3fa962c0eff4485e86ae210f67fe609f87f804b91b40.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/26/7f3d402812b17be45b1015ec55a4cc7ef2c4b32d6ee14ff9ee6650165ec3b550.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/three-corners-fayrouz-plaza-beach-resort/pDm_9k46slH_VoxfSF8IRvAAog2xeOeR3mptmlQuw2qPwKqwAAAADU1gQA8NYEAAcAAQAqBFdFWlkwwLm82AZIo09QQViMMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCERMS2gNArX1MtpYBTwBLsS9QABuEsgEdyLQPIBwN-u_BCQESYwEOYwEGDXCrZ1A/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/three-corners-fayrouz-plaza-beach-resort/pDm_9k46slH_VoxfSF8IRvAAog2xeOeR3mptmlQuw2qPwKqwAAAADU1gQA8NYEAAcAAQAqBFdFWlkw4tu82AZIo09QQViLMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCERMS2gNArX1MtpYBTwBLsS9QABuEsgEdyLQPIBwN-u_BCQESYwEOYwEGDU3iPxA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 12569,
     "operator": "Coral Travel",
@@ -2013,7 +2013,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26495/17cdca762b5d467cd20e2f0359cd87b42535db4a30e3502e7da5b5ff3d34b03e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26495/9919675d90dcba80d83e4cdf8df31fdd9b8f30d5a7d8170ed7344f2c5e10eb16.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/hilton-sharm-waterfalls-resort/pAH90QrwNRmkIkbnjRgUpIAAogG6pSrfCbl5tZqOB6i-LIv6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIsE9QQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARwsYBXpw0UqYgUwBLxyNhAEzljDoNgMqYCSAAAczu7-eEi86gMAINYwEAC9a_u-0/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/hilton-sharm-waterfalls-resort/pAH90QrwNRmkIkbnjRgUpIAAogG6pSrfCbl5tZqOB6i-LIv6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIsE9QQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARwsYBXpw0UqYgUwBLxyNhAEzljDoNgMqYCSAAAczu7-eEi86gMAINYwEAC9CofLQ/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 1034,
     "operator": "Join UP!",
@@ -2046,7 +2046,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/27877/08bd86f937e2580dbe3b2bdcd08f8a20e84a842c4b7a92c4f7229c96107ae298.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/27877/846dd8e2526cdb8392b7440042b4ee0ec16e091740904a866f41b8e67369215b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/concorde-moreen-beach-spa-resort/p4FyBaqn_ljRew5wh_cQcbAAogtyYZ4AcRuGdKMiKUoAC2UwnVaZKZoqLwDFM2G-nE3u8qBEpPSVAwwLm82AZI6U9QQVi8MmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARqNEBXrYpUrwUUwBLsS9hAEzljDoN_8mYCSAAAeL-37iUys2gMAINYwEACw2bWyI/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/concorde-moreen-beach-spa-resort/p4FyBaqn_ljRew5wh_cQcbAAogtyYZ4AcRuGdKMiKUoAC2UwnVaZKZoqLwDFM2G-nE3u8qBEpPSVAw4tu82AZI6U9QQVi7MmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARqNEBXrYpUrwUUwBLsS9hAEzljDoN_8mYCSAAAeL-37iUys2gMAINYwEAC4YnwFg/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 5310,
     "operator": "Join UP!",
@@ -2079,7 +2079,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123711/a19e4befa0431812a7ba3dc1a69dcde4ed887e66f23de26f404efa27a00bd905.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123711/b6244f8f56c75251d658febf55c1e15afc6ca073672d042b56cdef5e4a77bc3e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/amarina-abu-soma-resort/pvEgcR5CsAHjx85ZsLQOJAAAogFBo57C3lgB4rNEHYZphxxTUWI65x4nflLA0rJBifVMYqBEVYSU0wwLm82AZIkVBQAViMMmACagJBSXIhHBG_xge5BL7yTKsEHBvt4kYYxudKAeGHxaAOAgBjAQIOLMtosQ/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/amarina-abu-soma-resort/pvEgcR5CsAHjx85ZsLQOJAAAogFBo57C3lgB4rNEHYZphxxTUWI65x4nflLA0rJBifVMYqBEVYSU0w4tu82AZIkVBQAViLMmACagJBSXIhHBG_xge5BL7yTKsEHBvt4kYYxudKAeGHxaAOAgBjAQIOs-qmSQ/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 1918,
     "operator": "Exim Tours",
@@ -2112,7 +2112,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26591/ba046e04816573909b4ee1508ba69f44f955a625e966f74845dea50f69cc4c8d.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26591/0d444a65bfa35f0e1bee4bab7942dd622b35337a56a5767fd2cfd49709b1fa76.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/sierra/pDzl5TfWypML8UDubcS-86AAogYjpKpJ5GVO3gU0aT8Dr6kKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIw1BQQVjUMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARoscBXrwzUqYgUwBLxyNhAEzljDoNgMqYCSAAAdSE2KDl5s2gMAINYwEACzWwCJ0/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/sierra/pDzl5TfWypML8UDubcS-86AAogYjpKpJ5GVO3gU0aT8Dr6kKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIw1BQQVjTMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARoscBXrwzUqYgUwBLxyNhAEzljDoNgMqYCSAAAdSE2KDl5s2gMAINYwEACywkCi4/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 10489,
     "operator": "Join UP!",
@@ -2145,7 +2145,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/2678/093de38cc7fe5e9350f3a45386f205f9d6dd93e457c886efee812724f7d36d74.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/2678/c0f2cb406177d6638c527fabde0d9ca94112dcdbfbb560ce74c04913fec8f01d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/stella-makadi-resort/p0bMR53gcRNrxnAOk8jN6UAAogoRuS-ntrXyoK2ynoXFsnEcvsN3PdpXmHGxOP8tvPDVoqBE9SRVgwwLm82AZI6VBQQVjUMmACagZaSS4yLjFyNpsBFQcXAFgIVgJcC0C_BhGbDl2AAU8kU9KdAVIAXq9PS-1DYQBM5Yw6IIDKmAkNAAISYwECDcs2aFg/?operator=OREX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/stella-makadi-resort/p0bMR53gcRNrxnAOk8jN6UAAogoRuS-ntrXyoK2ynoXFsnEcvsN3PdpXmHGxOP8tvPDVoqBE9SRVgw4tu82AZI6VBQQVjTMmACagZaSS4yLjFyNpsBFQcXAFgIVgJcC0C_BhGbDl2AAU8kU9KdAVIAXq9PS-1DYQBM5Yw6IIDKmAkNAAISYwECDaalGy8/?operator=OREX&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 6396,
     "operator": "Anex Tour Poland",
@@ -2178,7 +2178,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26781/3abfc17276649e5e0cc7fff17bcf8d33c0b69a58c259cbdd880fee48571e7801.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26781/95e478f3cc6e69b870a901fb0b46a1e1ebeddf3373cf2eac8541a8aec7356257.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-oasis/poBmapQQqiYb-cI_DVcPfPAAogxf4FB4JJ4Gp0pv0okjEJ96FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZI71BQQVjUMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4MgBXv4xUqYgUwBLxyNhAEzljDoNgMqYCSAAAd7Ih4nUytSgMAINYwEACz4J97w/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-oasis/poBmapQQqiYb-cI_DVcPfPAAogxf4FB4JJ4Gp0pv0okjEJ96FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZI71BQQVjTMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4MgBXv4xUqYgUwBLxyNhAEzljDoNgMqYCSAAAd7Ih4nUytSgMAINYwEAC6jQHDc/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -2211,7 +2211,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123981/7aedc1f233809a088306a5169845dc9dd2d2b930e7ba581b48b60e54e9382216.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123981/85822a9502fa6a36fd1f6579fbb2bed58ecdc789fa079cc792b0abdea3f2fb4a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/amarina-jannah-resort-aquapark-15/p3Kw0unQQkvHlFdjnV1ZCQAAogYB7gh5DPd4qbF0ASkRUNwvR6oLh_mx-sI3abnqg0OCkqBEVYSU0wwLm82AZI9VBQAVi8MmACagJBSXIiHBHNyAe5BMz4TKsEmQQb-4BHGIO9SgHV9bSgDgIAYwECDnZxOsQ/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/amarina-jannah-resort-aquapark-15/p3Kw0unQQkvHlFdjnV1ZCQAAogYB7gh5DPd4qbF0ASkRUNwvR6oLh_mx-sI3abnqg0OCkqBEVYSU0w4tu82AZI9VBQAVi7MmACagJBSXIiHBHNyAe5BMz4TKsEmQQb-4BHGIO9SgHV9bSgDgIAYwECDr_YhRY/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -2220,9 +2220,9 @@
   {
     "hotel_name": "Rewaya Majestic Resort",
     "price": 10432.0,
-    "dates": "2027-08-08 - 2027-08-15",
-    "checkin_date": "2027-08-08",
-    "checkout_date": "2027-08-15",
+    "dates": "2027-08-19 - 2027-08-26",
+    "checkin_date": "2027-08-19",
+    "checkout_date": "2027-08-26",
     "duration": "7 nocy",
     "duration_nights": 7,
     "departure_airport": "WAW",
@@ -2244,7 +2244,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/69229/8145346093f6e9cf2a3cf20cebe0469266fb9cdd3a1f358a941bafddf6042e9a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/69229/a1c8dacb8c4a39a0df1a62f3cc9113354204cf4880a9203d558aee94236e7f93.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/rewaya-majestic-resort-10/pARoISXjtNTctXd_5Pwi6yAAogkbehWi_wJu9nL7s1J44-CLohR3ApteTNs0OoPW_qiJIqBEpPSVAwwLm82AZIwFFQQVjcLmACagNDR21yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHl1QFMgLc4DevJmAkgAAGB5f_flMbMoDACDmMBAA1w2tD7/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/rewaya-majestic-resort-10/pPVGx3Q22jyaRjOsnYMrGvAAogkbehWi_wJu9nL7s1J44-CBTZIUhpyc6-O6xZWc6GWAAqBEpPSVAw4tu82AZIwFFQQVjjMGACagNDR21yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHl1QFMgLc4DfbJmAkgAAHqxO-YlYfNoDACDmMBAA1owZKt/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -2277,7 +2277,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9965/c6e6078800947611f7c0542363b91abffcd758abd2a1f1c190482221d8cccec1.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9965/5e9d643210489e19b9423d8c095c5c4d90bc64d00367d68c489d540d380d81b1.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/concorde-el-salam-front-12/p_GXnkWwgy3_Jq0QUownW_AAogt11xlAQXekhiY73q7DQ2GAAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZI2FFQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEflJQLQzTKCiAU8AS8cjUAAbsYMCHcvpDiAcDczpwQkBEmMBDGMBBgtD8eXE/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/concorde-el-salam-front-12/p_GXnkWwgy3_Jq0QUownW_AAogt11xlAQXekhiY73q7DQ2GAAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZI2FFQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEflJQLQzTKCiAU8AS8cjUAAbsYMCHcvpDiAcDczpwQkBEmMBDGMBBgtB4uV7/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 1085,
     "operator": "Coral Travel",
@@ -2310,7 +2310,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/56260/197f05af001ed0916de1b6f76f790a902b1c778df59190313fc9dddd0c23c7ae.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/56260/5589fbca99a0aa8d9419e1cbf980c58c73ae9733aa8456cea131bf5fe08f2189.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/movenpick-sirena-beach-13/pmrGINpEVkA_ZyrtV27lbVAAogIcN8tGjQ4cuu1an5yT1nYAAAAADU1gQA8NYEAAcAAQAqBFdFWlkwwLm82AZI5FFQQViMMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T7aWAUwAS7EvUAARvHAdkPYPIBwbv8oxDbulkAkBEmMBDWMBBgzEjMvb/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/movenpick-sirena-beach-13/pmrGINpEVkA_ZyrtV27lbVAAogIcN8tGjQ4cuu1an5yT1nYAAAAADU1gQA8NYEAAcAAQAqBFdFWlkw4tu82AZI5FFQQViLMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T7aWAUwAS7EvUAARvHAdkPYPIBwbv8oxDbulkAkBEmMBDWMBBgx8UREb/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -2343,7 +2343,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/40243/ecf70d4ea0232e5a36e3eb73369aae806fcc4fcca440632acd63647dc995e240.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/40243/0c863452f7cbb84f0adb2f928f41feb7dd9b9e1a89b0de1710e90b5c0ae90518.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,al-dzuna/ancient-sands-el-gouna/pAzPdS3JwaAfsDvkQyI1hqAAogwABv5ISM7jmG4d4RFpQV0rNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZI5VFQQVjUMmACagMwMHdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer08RmDdL1QxhAEzljDoNgMqYCSAAAcjC--_EitOgMAINYwEADCP4Kw4/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,al-dzuna/ancient-sands-el-gouna/pAzPdS3JwaAfsDvkQyI1hqAAogwABv5ISM7jmG4d4RFpQV0rNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZI5VFQQVjTMmACagMwMHdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer08RmDdL1QxhAEzljDoNgMqYCSAAAcjC--_EitOgMAINYwEADNs5vdM/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 2869,
     "operator": "Join UP!",
@@ -2376,7 +2376,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26474/c537df7d18f0b303f438dfae006c43b35442d8aec0cdd853ae66084ef5f73acb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26474/3da4304e69f145d0677de85503b073ca4f66c49071d5c84867d2cd131b4d672e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/tropitel-naama-bay/phkYPWK88YuANbAWWVf-XBAAogYAzhFM3NUdoDhjgtG8x4aKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZI61FQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARrcYBXrE0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdTS75DF5s2gMAINYwEAC41ApF8/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/tropitel-naama-bay/phkYPWK88YuANbAWWVf-XBAAogYAzhFM3NUdoDhjgtG8x4aKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZI61FQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARrcYBXrE0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdTS75DF5s2gMAINYwEAC5Sd6i0/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 4902,
     "operator": "Join UP!",
@@ -2409,7 +2409,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/55518/0cc97508edb5cb3f5cfd78a86b236b1eff35a9cb9c2d1bd7dced81d0eb3d026e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/55518/8c1a811837cc68ec8404e6def72a385b7bca2dd3f3b3a6eed1188d265b58fa59.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/royal-regency-club/peulH0SBHsJClScM3oFdfvAAogpBT1pD9WSgb69PwiZAR9RqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZI8VFQQVjUMmACagMwZGJyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABHWakyPojkNgMqYCSAAAcWMhPnU5s2gMAIOYwEADZlZWZw/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/royal-regency-club/peulH0SBHsJClScM3oFdfvAAogpBT1pD9WSgb69PwiZAR9RqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZI8VFQQVjTMmACagMwZGJyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABHWakyPojkNgMqYCSAAAcWMhPnU5s2gMAIOYwEADXgfFZQ/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 214,
     "operator": "Join UP!",
@@ -2442,7 +2442,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1352/1e7c8d4eafcfcfe0432bb45b4e968b6e0669ccd407fafaba444f329c1d02e817.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1352/416971e2c6ab95e68129fa78b1e53191d7f892bbd49deb26497bc48a89b900af.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/cleopatra-luxury-resort-makadi-bay/pd8NAo4z_Ywbbay1yilphBAAogmopxbfg5RSqCotZZIF6MwtmsYxyMgs_yQ-OmgsJiayQqBFJOQlcwwLm82AZI8lFQQViMMmACagRDQWdLcjmfARUHFwBWA1gFChlArwcR8QIZvV5M3SlTiiFSABDDL0vZY2EAD-qoSB2LAiDtq4oJDQACDWMBBww_1wYM/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/cleopatra-luxury-resort-makadi-bay/pd8NAo4z_Ywbbay1yilphBAAogmopxbfg5RSqCotZZIF6MwtmsYxyMgs_yQ-OmgsJiayQqBFJOQlcw4tu82AZI8lFQQViLMmACagRDQWdLcjmfARUHFwBWA1gFChlArwcR8QIZvV5M3SlTiiFSABDDL0vZY2EAD-qoSB2LAiDtq4oJDQACDWMBBwyW9tlW/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 2948,
     "operator": "Rainbow Tours",
@@ -2475,7 +2475,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/HRGSGB/2120bf4e8d253ef3c6a0ee8b9c9135e746610c1e1c79c6b57c94cfb2c45110f4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/HRGSGB/6330484160e96436bd8b196e6e512001a539d46df24cf704d3c7024eada894a9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sunrise-select-garden-beach-resort-spa/pXeXPsBJdCBjthn8RS-DqZAAogewv1WPTH-uS-xasjWwyMZrHo50dEL0kpANNdjfvYZfUqBFNGUEwwwLm82AZI_VFQQVjUMmACciILAhUFIgQSI1zMAkAuW9eRUg3uiIMJUZ6IvvYDAhJjAQQLLDyQlQ/?operator=SFPL&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sunrise-select-garden-beach-resort-spa/pXeXPsBJdCBjthn8RS-DqZAAogewv1WPTH-uS-xasjWwyMZrHo50dEL0kpANNdjfvYZfUqBFNGUEww4tu82AZI_VFQQVjTMmACciILAhUFIgQSI1zMAkAuW9eRUg3uiIMJUZ6IvvYDAhJjAQQLbNGt5Q/?operator=SFPL&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 9531,
     "operator": "Sun&Fun",
@@ -2508,7 +2508,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26452/4b40d1d4cb50d83a58e968f7a5f2f1ef6b538aee6771f9f24983f0d1e6ae74ed.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26452/2dc7c51d757e4444dcb905f89e8fc0134c6500ea23386c71a21e3a4a5b0703e6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/jaz-mirabel-park/pAxOp-ok_wd3lCP2llYurdAAog0u1tr9KxpdRBOmvdv5vIoaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIhlJQQVjUMmACckMUARUGFwBcA1gFVgJAygZP4gFdAFvyAhGlwwFexzRSpiBTAEvHI2EATOWMOg2AypgJIAAB48rvh8XmzaAwAg1jAQAMm7tQ6A/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/jaz-mirabel-park/pAxOp-ok_wd3lCP2llYurdAAog0u1tr9KxpdRBOmvdv5vIoaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIhlJQQVjTMmACckMUARUGFwBcA1gFVgJAygZP4gFdAFvyAhGlwwFexzRSpiBTAEvHI2EATOWMOg2AypgJIAAB48rvh8XmzaAwAg1jAQAMBaOjPQ/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 3846,
     "operator": "Join UP!",
@@ -2541,7 +2541,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6252/37b752f16253900c9f12a83030c83407cb142cdf2b5dc316b9c4d5228c6c7291.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6252/d2f27ecd4225306e25658044bbfbb8c9c5e598986709b3fed5a3963cdacfb068.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/hilton-marsa-alam-nubian-resort/pSds83m7gVRYATTpeZoRbgAAogZnbdAme5uXUAjUDn3yKxcwAAAADU1gQA8NYEAAcAAQAqBFdFWlkwwLm82AZIpFJQQViMMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEfgsQLVQTLaWAU8AS7EvUAAbnDEdsLUQIBwN-u_BCQESYwEOYwEGDXd-V1o/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/hilton-marsa-alam-nubian-resort/pSds83m7gVRYATTpeZoRbgAAogZnbdAme5uXUAjUDn3yKxcwAAAADU1gQA8NYEAAcAAQAqBFdFWlkw4tu82AZIpFJQQViLMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEfgsQLVQTLaWAU8AS7EvUAAbnDEdsLUQIBwN-u_BCQESYwEOYwEGDTWd9m0/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 9815,
     "operator": "Coral Travel",
@@ -2574,7 +2574,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/30306/7546f994881019fdfd35a6aa2fb02b5c6a2dc822e312bf3e95a076a7ff265946.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/30306/4a2810936434e3c3cf954364a9a9ba985ed44a073de977e0717f383099d8e66e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/laguna-beach-marsa-alam/prOlBOWFdKxRjac0E1o82bAAogZzR211TANEb6H9uOjveLvwAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZI6lJQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EcFrTPUqTwBLsS9QAB3W4hAgHBuAw0EN9bCACQESYwEMYwEGCxivs1w/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/laguna-beach-marsa-alam/prOlBOWFdKxRjac0E1o82bAAogZzR211TANEb6H9uOjveLvwAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZI6lJQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EcFrTPUqTwBLsS9QAB3W4hAgHBuAw0EN9bCACQESYwEMYwEGC6-DXkA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 149,
     "operator": "Coral Travel",
@@ -2605,7 +2605,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/7954/f98ed18af039a50cc9d874f82bb38229d0d1829c896a247fffea04e4dd359bf2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/7954/3304f91fce3130ef7a2e09c0a6ccb2dfa90bded6bdaf1004ef76953f26bb40bb.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/dreams-beach-marsa-alam/pUf8k3vqewKsbL7nDUhwo4AAog7vDo6sAk4JzrT55xUJhcevpa_6QDYhn-BmuG9LVR7RUqBE9SRVgwwLm82AZI61JQQViUMWACagZESS4yLjFyNpsBFQcXAFwDWAVWAkDKBl2DJE8kEZATXonFAVO8FFIAS7EvYQBM5Yw6IPjJmAkNAAISYwECC3Ka5Fs/?operator=OREX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/dreams-beach-marsa-alam/pUf8k3vqewKsbL7nDUhwo4AAog7vDo6sAk4JzrT55xUJhcevpa_6QDYhn-BmuG9LVR7RUqBE9SRVgw4tu82AZI61JQQViTMWACagZESS4yLjFyNpsBFQcXAFwDWAVWAkDKBl2DJE8kEZATXonFAVO8FFIAS7EvYQBM5Yw6IPjJmAkNAAISYwECC524GCo/?operator=OREX&adults=2&children=2020-08-12",
     "ta_rating": 3.7,
     "ta_reviews": 836,
     "operator": "Anex Tour Poland",
@@ -2638,7 +2638,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/50799/4563b5dda30facba46d4666424d378d2117db8295b2ca9beb852d3981d1c2b23.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/50799/bd2a4e78d84f2758573d61185a48629b37a8a6113a4d31c64e3f951cef510f07.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-resort-sharm-el-sheikh/pKBOOLAKMOrrA3AAa9wGcLAAog_256vh2SV-mp4K_HWoXg1AAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZImlNQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T6CiAUwAS8cjUAAR50UdlacQIBwbzMIDDYCnvgkBEmMBDWMBBgwJdnG5/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-resort-sharm-el-sheikh/pKBOOLAKMOrrA3AAa9wGcLAAog_256vh2SV-mp4K_HWoXg1AAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZImlNQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T6CiAUwAS8cjUAAR50UdlacQIBwbzMIDDYCnvgkBEmMBDWMBBgy6BMdz/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -2671,7 +2671,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/42/e72f385e51bf4cb331682557ca3c5e2e7535f18f8ddae1f85d5f090b053b3b8c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/42/c4ef19598b4d3943f7505da56a9b7b96bb86496c50db70fd9f90197920359971.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/coral-beach-rotana-tiran/pjpZQ8vwFB14S0xzU4vEhmAAogc8oWBbrequEGiBeQhi56IgAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZIxFNQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWABcGESMSygNArX1MoKIBTwBLxyNQAB387BAgHBvvl2MN3dHeCAESYwEMYwEGC1p57qE/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/coral-beach-rotana-tiran/pjpZQ8vwFB14S0xzU4vEhmAAogc8oWBbrequEGiBeQhi56IgAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZIxFNQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWABcGESMSygNArX1MoKIBTwBLxyNQAB387BAgHBvvl2MN3dHeCAESYwEMYwEGCyJUf_U/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 5.0,
     "ta_reviews": 1,
     "operator": "Coral Travel",
@@ -2704,7 +2704,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7194/f4e4a251c470b85e8bbb28a83ebeb946da8d45c4f61831b6376c8c83d937d1e6.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7194/512cd831eacdca1a5ccf2b9d5f6417ec40e5706b737a7d9973bde3b6be7eb97c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/palm-royale-soma-bay/p-JVLNPfCIjTSOgrJ2XwSSAAogdrXHCQwg4vZ541naFM-AndmsYxyMgs_yQ-OmgsJiayQqBFJOQlcwwLm82AZI3FNQQViMMmACagREUTBlcjufARUHFwBWA1gFCpgBQLAGEcMwGeswEO0mTPACU4ohUgBLnJMBYQAP6qhIHYsCIO2rigkNAAIOYwEHDXJyNwo/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,soma-bay/palm-royale-soma-bay/p-JVLNPfCIjTSOgrJ2XwSSAAogdrXHCQwg4vZ541naFM-AndmsYxyMgs_yQ-OmgsJiayQqBFJOQlcw4tu82AZI3FNQQViLMmACagREUTBlcjufARUHFwBWA1gFCpgBQLAGEcMwGeswEO0mTPACU4ohUgBLnJMBYQAP6qhIHYsCIO2rigkNAAIOYwEHDQjhtSE/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 6917,
     "operator": "Rainbow Tours",
@@ -2737,7 +2737,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/MUHCARO/cf5daad0c34bf3a63e514959033222b5619d6f8f7ca53410a3182aafe209784c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/MUHCARO/29d8a20145e91662bf1662d8b677e17c3120cdd946524465a8a934fd2f15e065.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,dolny-egipt,marsa-matruh/carols-beau-rivage-15/pLck_7ozxudoqxn_lSVeMmAAogdZ9rVdgJrXyWU8lpEnA7anird2jnvmvJ-VkXSsrIILoqBFZJVFgwwLm82AZImVRQQVi8MmACckAaABUHFwBcA1gFQI8DW5eFAVP0XlIAXvIbS-1DYQBM5PpEDYDcjQkgAFGY98aYuQFPnfs4XaSH7tZMAgxjAQILpnI5PQ/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,dolny-egipt,marsa-matruh/carols-beau-rivage-15/pLck_7ozxudoqxn_lSVeMmAAogdZ9rVdgJrXyWU8lpEnA7anird2jnvmvJ-VkXSsrIILoqBFZJVFgw4tu82AZImVRQQVi7MmACckAaABUHFwBcA1gFQI8DW5eFAVP0XlIAXvIbS-1DYQBM5PpEDYDcjQkgAFGY98aYuQFPnfs4XaSH7tZMAgxjAQILT6zqtQ/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 2265,
     "operator": "Itaka",
@@ -2770,7 +2770,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/RMFMAD/ebe42cce2ef07c757ad95a6a81ab79d39f57f334dcafdf39ddd51c1f785092aa.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/RMFMAD/848577135f7d2f5b743b301279c3340d6e4f609440bf6fb877102074f6e8921e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/el-malikia-resort-abu-dabbab-ex-sol-y-mar/pd07Fj3lBTxuDHJTRvldyXAAogMZKuDnxNdqC9_aJPbBCK_InkBlANGRIQyrZ7ix8IMysqBFNGUEwwwLm82AZIs1RQQViEM2ACciILAhUFIgYSJ1zGAkAuW5f0UQ2wpoMJUabj45IGAhJjAQcNPCt8RA/?operator=SFPL&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/el-malikia-resort-abu-dabbab-ex-sol-y-mar/pd07Fj3lBTxuDHJTRvldyXAAogMZKuDnxNdqC9_aJPbBCK_InkBlANGRIQyrZ7ix8IMysqBFNGUEww4tu82AZIs1RQQViDM2ACciILAhUFIgYSJ1zGAkAuW5f0UQ2wpoMJUabj45IGAhJjAQcNYKu84A/?operator=SFPL&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 6386,
     "operator": "Sun&Fun",
@@ -2803,7 +2803,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/25411/4fe34cf4960e9aa25b16cb4e2f4c5f67bfb056447199ce726d6acaf955605d18.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/25411/b87e82b773fae33efb853c5d65404ebad7b08d59c6f21ca9a5b8bdb718228f18.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/sea-world-resort-marsa-alam/pzqUljjowcZQBACCGlWzJsAAogXMj5-CW9ypOsR4cZ2P8npQAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZIwlRQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EaJFTJRRTwBLsS9QABuVsgMdwbANIBwN9fPBCQESYwENYwECDCBotp0/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/sea-world-resort-marsa-alam/pzqUljjowcZQBACCGlWzJsAAogXMj5-CW9ypOsR4cZ2P8npQAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZIwlRQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EaJFTJRRTwBLsS9QABuVsgMdwbANIBwN9fPBCQESYwENYwECDMJSTBE/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 4215,
     "operator": "Coral Travel",
@@ -2836,7 +2836,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/80701/02239322f9126ab6f2eab9bb7c9b099a8690469c7e4d91964296e8fcaec1cc92.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/80701/db4ce58bcf43681573ce2c5a343cd118dd557f366e9ee13fd59d158330183da2.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/serenity-sky-arc-10/po8-oMKLvBaprTK_RBihIbAAog4zjassxPNu2OZKd3Wd7xJ7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZI7lRQQVjUMmACagNQbkVyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABG1rwJMsN03DYDKmAkgAAHJ8v-3labVoDACDWMBAAtTpbsH/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/serenity-sky-arc-10/po8-oMKLvBaprTK_RBihIbAAog4zjassxPNu2OZKd3Wd7xJ7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZI7lRQQVjTMmACagNQbkVyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABG1rwJMsN03DYDKmAkgAAHJ8v-3labVoDACDWMBAAt4o7U9/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -2869,7 +2869,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/85003/12a146fcf40c19e569c9a4dc7a1b5463d437451bc1d6d96977b36e0b9d9f1da0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/85003/e53e91e20eaa6637fb4b2d44a45146d2823b515942fdd5befb2bdd42069924c9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-pearl-10/p4n8_cuuU2ZRVT7nTpsTSGAAogdC84M3Lo6NxQnsgZJIoZ2AAAAABx2gQAjdoEAAcAAAAqBFdFWlkwwLm82AZI9FRQQVjUMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQZ4BkwGUAZUBmAEfAAIBFgAcABcGEu0DQK19T8syTABLnJMBUAARg9ECHeacDiAcG9WxIA2Lt6EJARJjAQxjAQYLb_ZPfg/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-pearl-10/p4n8_cuuU2ZRVT7nTpsTSGAAogdC84M3Lo6NxQnsgZJIoZ2AAAAABx2gQAjdoEAAcAAAAqBFdFWlkw4tu82AZI9FRQQVjTMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQZ4BkwGUAZUBmAEfAAIBFgAcABcGEu0DQK19T8syTABLnJMBUAARg9ECHeacDiAcG9WxIA2Lt6EJARJjAQxjAQYLsJdkVA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -2902,7 +2902,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/58596/2531dbefda903543277ce4e1057440a5b67badd205a71f8fabb82f126e25314a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/58596/dafff690b72dd8696597b300aa703029205c6f2f28ba61119134d689d1805e9e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/sunrise-anjum-resort-12/p3-si2guZ8LOzgoHAkY0QnAAog4b2uM5PG5VPbf9e0Cjw8nQAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZIk1VQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T7aWAUwAS7EvUAAb1S0Rh1Ud-t8PIBwN9fPBCQESYwEMYwEEC1Ynrrw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/sunrise-anjum-resort-12/p3-si2guZ8LOzgoHAkY0QnAAog4b2uM5PG5VPbf9e0Cjw8nQAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZIk1VQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T7aWAUwAS7EvUAAb1S0Rh1Ud-t8PIBwN9fPBCQESYwEMYwEECwt6dF0/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.9,
     "ta_reviews": 904,
     "operator": "Coral Travel",
@@ -2935,7 +2935,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/11/c88e2cfca84fd2a8ba0a4e8c454c260a3c6a49e261d09e2b2e342eae164cc9fc.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/11/708d8892c89f926d392dcb4c55a984d7bcbcb0aec4512afb19d6256fd68734b6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/crowne-plaza-sahara-oasis-resort/pjbF660wZJV6d6kQ7CQhpJAAog1Cnmk4-TMflNgHUeNPnU5QAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZInlVQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEQQS6QNArX1MtpYBTwBLsS9QABvlqwId8bYOIBwN9fPBCQESYwENYwECDCsBcKQ/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/crowne-plaza-sahara-oasis-resort/pjbF660wZJV6d6kQ7CQhpJAAog1Cnmk4-TMflNgHUeNPnU5QAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZInlVQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEQQS6QNArX1MtpYBTwBLsS9QABvlqwId8bYOIBwN9fPBCQESYwENYwECDLDwU1M/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3541,
     "operator": "Coral Travel",
@@ -2968,11 +2968,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/142/9cd6702bc082bba59f437e8e0a5aa35b327d1e9a8c8fe6e44a51abe83e051def.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/142/f2d3f0a05a83b11a85aa9a6a5bfbdff5c5f6fe1eba018867c4ca9ccdd70141de.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/moevenpick-golf-club/pkVHUIpzOJbEYb0jty1Q6PAAogmcUPASBNJdVXd0zwBI1ElwAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZIqlVQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEYcBEuYCQK19TKCiAU8AS8cjUAAblqwDHebADSAcDczpwQkBEmMBDGMBBgvLnoBJ/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/moevenpick-golf-club/pkVHUIpzOJbEYb0jty1Q6PAAogmcUPASBNJdVXd0zwBI1ElwAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZIqlVQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEYcBEuYCQK19TKCiAU8AS8cjUAAblqwDHebADSAcDczpwQkBEmMBDGMBBgtmTnbo/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5434,
     "operator": "Coral Travel",
-    "_resolved_hid": "movenpick-resort-sharm-el-sheikh"
+    "_resolved_hid": "movenpick-resort-spa-el-gouna"
   },
   {
     "hotel_name": "Sunrise Crystal Bay Resort",
@@ -3001,7 +3001,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/66597/b6aa0839d9d01f6bc63a1493a20d100898be6886a3e7004231166c020d7c7b18.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/66597/18f17b41944ea0e007bf592dd2863f5a0bb7f3e7fb9540d3014aa093ff715939.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sunrise-cristal-bay-ex-coral-sea/p31MjDZIfl522-Ehozt9yqAAogbw2gWvWe0utQf5vZbJtoU7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIr1VQQVjUMmACagNEYW5yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGdwQFMyMs4DYDKmAkgAAHZ0oOw9ejNoDACDWMBBAu0V-d3/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/sunrise-cristal-bay-ex-coral-sea/p31MjDZIfl522-Ehozt9yqAAogbw2gWvWe0utQf5vZbJtoU7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIr1VQQVjTMmACagNEYW5yQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABGdwQFMyMs4DYDKmAkgAAHZ0oOw9ejNoDACDWMBBAs54FGP/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 9342,
     "operator": "Join UP!",
@@ -3032,7 +3032,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/7363/d065e3bcec22412c3092fa37767aba9f3fda5da5bb383b2927fc9c77f286ee49.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/OREX/IMG/7363/788bcebbe01bfe895a1b117d2c2b424a6344afa979bd7fc0fc64cb6d73ad8054.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/amarina-jannah-heights-resort-aqua-park/p_z8tu6rsvmgd_MjSX1s3CAAogziFoWQPdl1TNGrGL9pJBDUJ5F7587lDJvnkBUGJ-lBkqBE9SRVgwwLm82AZIzVVQQVi8MmACagdRSUkuMi4xcjabARUHFwBcA1gFVgJAygZdgyRPJBHBDl7YyQFTvBRSAEuxL2EATOWMOiD_yZgJDQACEmMBAgy0pK4B/?operator=OREX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/amarina-jannah-heights-resort-aqua-park/p_z8tu6rsvmgd_MjSX1s3CAAogziFoWQPdl1TNGrGL9pJBDUJ5F7587lDJvnkBUGJ-lBkqBE9SRVgw4tu82AZIzVVQQVi7MmACagdRSUkuMi4xcjabARUHFwBcA1gFVgJAygZdgyRPJBHBDl7YyQFTvBRSAEuxL2EATOWMOiD_yZgJDQACEmMBAgySYlDx/?operator=OREX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Anex Tour Poland",
@@ -3065,7 +3065,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/61555/eee4ff832dec501c71eaa43bfbdab91136f53aac48cb10f3d93748a7682d8b6f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/61555/65c7b5e3965f057072beab1ef769396f669c358e96841783f7d028631a3f45c0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/harmony-makadi-bay/pxJjflt6KzGdKGZWyQm_yiAAogROgq8Eepf9okk996x-uOd7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZI-lVQQVjUMmACagMwRkhyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHrmQFM-vI4DYDKmAkgAAHiwoeo1OjNoDACDWMBAAxN0WKV/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/harmony-makadi-bay/pxJjflt6KzGdKGZWyQm_yiAAogROgq8Eepf9okk996x-uOd7NC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZI-lVQQVjTMmACagMwRkhyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwBer09L7UNhABHrmQFM-vI4DYDKmAkgAAHiwoeo1OjNoDACDWMBAAz5aTOQ/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 3.3,
     "ta_reviews": 840,
     "operator": "Join UP!",
@@ -3098,7 +3098,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26782/b89b31ebb2006da91316a6ced2426e25a0a1145efa5278668f77d55c20d392f1.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26782/8b57f03d6256f010373be5ec307a5af0bf4f8e002ed39efea9684c8cb4b26241.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-aquamarine/pRG8i8Eqvl3F6iw427CKA4AAogdtUdrxaDlJ42Q7icg5X1iqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIg1ZQQVjUMmACckMUARUGFwBcA1gFVgJAygZP4gFdAFvpPRH4igFe_TFSpiBTAEvHI2EATOWMOg2AypgJIAAB6fiTidTK1KAwAg1jAQALkqG2TQ/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-aquamarine/pRG8i8Eqvl3F6iw427CKA4AAogdtUdrxaDlJ42Q7icg5X1iqFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIg1ZQQVjTMmACckMUARUGFwBcA1gFVgJAygZP4gFdAFvpPRH4igFe_TFSpiBTAEvHI2EATOWMOg2AypgJIAAB6fiTidTK1KAwAg1jAQAL0tzWZA/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 11514,
     "operator": "Join UP!",
@@ -3131,7 +3131,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26382/fb7a6a302762d6fcc4b4350318b9067c76829c414d8d8c739d25fd6e4fcc03e2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26382/5be92ca7e35ea9fb80b7523a13740873fd0d506ba2e6d2cdc64e49c9230c63be.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/steigenberger-aqua-magic/pym6zZNq7ODAV8DOCFbdZKAAogiqnbkJue4xmavpdOe0DSzrNC-zJjxVaGMZHx3UBT3zIqBEpPSVAwwLm82AZIjlZQQVjUMmACagMwMHdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARohpejTVL7UNhAEzljDoNgMqYCSAAAdeU3Ijz6M2gMAINYwEACzl5BVI/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/steigenberger-aqua-magic/pym6zZNq7ODAV8DOCFbdZKAAogiqnbkJue4xmavpdOe0DSzrNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw4tu82AZIjlZQQVjTMmACagMwMHdyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARohpejTVL7UNhAEzljDoNgMqYCSAAAdeU3Ijz6M2gMAINYwEAC7yzdo4/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 9933,
     "operator": "Join UP!",
@@ -3164,7 +3164,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/30116/3511a40b62761c313e75de9c81b464b3f5ff8be9cb869b3ca8edbd8e1ddbb0ea.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/30116/95e478f3cc6e69b870a901fb0b46a1e1ebeddf3373cf2eac8541a8aec7356257.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-harem/p67OjuJgkdxGr5yh_hVF7eAAogdipxR79a7J_EOsJSaiHqC6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAwwLm82AZIolZQQVjUMmACckMUARUGFwBcA1gFVgJAygZP4gFdAFvOlgERmUxe9xdSpiBTAEvHI2EATOWMOg2AypgJIAABw_CPkdTK1KAwAg1jAQALX77HhA/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-harem/p67OjuJgkdxGr5yh_hVF7eAAogdipxR79a7J_EOsJSaiHqC6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw4tu82AZIolZQQVjTMmACckMUARUGFwBcA1gFVgJAygZP4gFdAFvOlgERmUxe9xdSpiBTAEvHI2EATOWMOg2AypgJIAABw_CPkdTK1KAwAg1jAQALNoZobg/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -3195,7 +3195,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/125199/88632f22c0ecddfbc387e8deca407ab51b5239cf56dc065e8e3cbf8fab0dd7a5.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/125199/61403e7a786ada0e6b4a5db2af53d82673b5e7f331cddbaac74c6b90f3982709.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-alma-heights-ross-park-collection-9/phxAFq2QNAP_WQBpV-wD7vAAog9Cw_aHUFEjhg8bUYRJOeyeQ22JVKFPw2PKmYH9S1ab4qBEVYSU0wwLm82AZIu1ZQAViULmACagNVQUlyIRwRj9IHuQTr5kyrBBwbnZJKGMKIUQHC-LSQDwIAYwECC7JLMfw/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/serenity-alma-heights-ross-park-collection-9/phxAFq2QNAP_WQBpV-wD7vAAog9Cw_aHUFEjhg8bUYRJOeyeQ22JVKFPw2PKmYH9S1ab4qBEVYSU0w4tu82AZIu1ZQAViTLmACagNVQUlyIRwRj9IHuQTr5kyrBBwbnZJKGMKIUQHC-LSQDwIAYwECC3_z2gM/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -3228,7 +3228,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3912/b7fe7bd078a37d0e1446f7e95318cbe2b1b4a485c3eb3b5f9e2b3f19abe4d9d3.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/3912/8da491823b0efa2e8e1e188acabaeb9272e2fd1e02baca1c54167d41b18f4737.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/stella-di-mare-beach-spa/p4WyJK-9UfffwDZl9VcyXSAAogk_tOEm12ukhP-y-JE_av8gAAAAAE2gQAINoEAAcAEgAqBFdFWlkwwLm82AZI2FZQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdQaQNliTKCiAU8AS8cjUAAb_qADHf7LDSAcDczpwQkBEmMBDWMBAgxREz1t/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/stella-di-mare-beach-spa/p4WyJK-9UfffwDZl9VcyXSAAogk_tOEm12ukhP-y-JE_av8gAAAAAE2gQAINoEAAcAEgAqBFdFWlkw4tu82AZI2FZQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdQaQNliTKCiAU8AS8cjUAAb_qADHf7LDSAcDczpwQkBEmMBDWMBAgyrSGgV/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 7207,
     "operator": "Coral Travel",
@@ -3261,7 +3261,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/10/81fd487bd80d3e3aaf8b5698e474d356533e329027087940a06f54d6692d023e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/10/63f1e71de602d1f7ec0d0f80ac2ca6314c389b76dc74e4450cf4d5fed37e6268.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/crowne-plaza-sahara-sands-resort/puJNVu0FaIRze8S3e1u_g3AAogqkgSyx37cGG1LGBekCQy0wAAAADe1AQA-tQEAAcAAQAqBFdFWlkwwLm82AZI6lZQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEQMS6gNArX1MtpYBTwBLsS9QABvlqwId8bYOIBwN9fPBCQESYwENYwECDGnKSFQ/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/crowne-plaza-sahara-sands-resort/puJNVu0FaIRze8S3e1u_g3AAogqkgSyx37cGG1LGBekCQy0wAAAADe1AQA-tQEAAcAAQAqBFdFWlkw4tu82AZI6lZQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEQMS6gNArX1MtpYBTwBLsS9QABvlqwId8bYOIBwN9fPBCQESYwENYwECDA72McA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3433,
     "operator": "Coral Travel",
@@ -3294,7 +3294,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/16/fb6a8073e2203f85e91d3d4d966298d8ad3042c4744dc3e0b15e053e1a6e97c1.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/16/77b82c52be65816f6e496304638836aa06fdde1f7413cc321c7108f16f4670d0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/intercontinental-the-palace-port-ghalib/pRhV-leMctkMTz1ZvH2tEvAAogy5hwecX8X791kDymN9kUoQAAAADe1AQA-tQEAAcAAQAqBFdFWlkww7m82AZIjldQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEQkS5ANArX1MtpYBTwBLsS9QABvlqwId8bYOIBwN9fPBCQESYwENYwECDFWuSPs/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,port-ghalib/intercontinental-the-palace-port-ghalib/pRhV-leMctkMTz1ZvH2tEvAAogy5hwecX8X791kDymN9kUoQAAAADe1AQA-tQEAAcAAQAqBFdFWlkw5du82AZIjldQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEQkS5ANArX1MtpYBTwBLsS9QABvlqwId8bYOIBwN9fPBCQESYwENYwECDBaMNX8/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 3589,
     "operator": "Coral Travel",
@@ -3327,7 +3327,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26783/a00bab846d95f0d85a2b88639a417e83ba3799694f94437261e47d5090ccec94.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26783/192a29906b961117e64723483f2376be9e73cb45a02175148a01094c9706492e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-sultan/p6HFr2O5Fl9Q82t4SnU3YdAAogZ8wpCN6XHv2IzF-P0pD3NaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIkFdQQVjUMmACagM5b0dyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4sgBXvwxUqYgUwBLxyNhAEzljDoNgMqYCSAAAcn084_UytSgMAINYwEAC1QikSY/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-coral-bay-sultan/p6HFr2O5Fl9Q82t4SnU3YdAAogZ8wpCN6XHv2IzF-P0pD3NaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIkFdQQVjTMmACagM5b0dyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4sgBXvwxUqYgUwBLxyNhAEzljDoNgMqYCSAAAcn084_UytSgMAINYwEAC7tCybM/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -3360,7 +3360,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/58677/8b57f03d6256f010373be5ec307a5af0bf4f8e002ed39efea9684c8cb4b26241.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/58677/85c39ed095742315cbfe5694475653f154d04fe778f1276751a8b60dc23f0500.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/domina-coral-bay-bellavista-12/p5xX7md_sMzIued9xkuKYdAAogCKSpwyiWrbn-D4H2yenZK6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIp1dQQVjUMmACagMxMnFyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABGtgwFMuIk5DYDKmAkgAAHgkpCZ1MrUoDACDWMBAAtJa5oJ/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/domina-coral-bay-bellavista-12/p5xX7md_sMzIued9xkuKYdAAogCKSpwyiWrbn-D4H2yenZK6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIp1dQQVjTMmACagMxMnFyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABGtgwFMuIk5DYDKmAkgAAHgkpCZ1MrUoDACDWMBAAuskcld/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -3393,7 +3393,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/35695/408e8940b4e0c2b5c52d8fa79f8acc40b8bc00ddede82667e3363fafd18d7f16.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/35695/6f3e11ae5fe289f19d03580d7ec67037ee8d37d1fe9a99fe9ce598dbfa0ed23b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/coral-sea-holiday-village/p7e0LI3ptPATyNOJjMrbhKAAogFNwGuo71zQ1MPy9d9_7q_KFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZItFdQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBEdQTUtIMUwBLxyNhAEzljDoNgMqYCSAAAer894Dj5s2gMAINYwEADGNwR_0/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/coral-sea-holiday-village/p7e0LI3ptPATyNOJjMrbhKAAogFNwGuo71zQ1MPy9d9_7q_KFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZItFdQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBEdQTUtIMUwBLxyNhAEzljDoNgMqYCSAAAer894Dj5s2gMAINYwEADEMY7KE/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 9670,
     "operator": "Join UP!",
@@ -3426,7 +3426,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26485/51bd7d6e30b4a482822bef3b725e83017c5763d43b357598c8aa0baae0f280d4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26485/7cb9d05ff2ea2d4ac7c9649ad629c0fd3c703cbedd90206a6fdb6653dac2fd93.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/novotel-sharm-palm/pttH3yl9x6JyU4ZdD1_6hoAAogh7qjVSzUOHrm93CIoKfAO6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIuFdQQVjUMmACagMxMm9yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARuMYBXqY0UqYgUwBLxyNhAEzljDoNgMqYCSAAAeuMjICD6dOgMAINYwEADOQwrRI/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/novotel-sharm-palm/pttH3yl9x6JyU4ZdD1_6hoAAogh7qjVSzUOHrm93CIoKfAO6FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIuFdQQVjTMmACagMxMm9yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARuMYBXqY0UqYgUwBLxyNhAEzljDoNgMqYCSAAAeuMjICD6dOgMAINYwEADPmELRM/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -3459,44 +3459,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFREEF/83678999ca68108dd7625cb77bfbc3b8e1b0da10e2b6637c6c55b4d59e3a60e8.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RMFREEF/9ecade0d03822ef8f8c6666aea1341165342efeeb799fc7072c981a4ef5a0b74.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/reef-oasis-suakin-resort-11/p4OvQmA9AhnaXY5u5VXqp4AAogxJ-hLL_tBmofCAmk8lmNCLs0x2CmPyHq95g3FnvqShgqBFZJVFgww7m82AZI5VdQQViEM2ACckAaABUHFwBcA1gFQI8DW6eGAV7WeVK8FFMAS7EvYQBMnPpEDcvcjQkgAFG407323wFP-_oNXZz4r_klAgxjAQILtdTS_w/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/reef-oasis-suakin-resort-11/p4OvQmA9AhnaXY5u5VXqp4AAogxJ-hLL_tBmofCAmk8lmNCLs0x2CmPyHq95g3FnvqShgqBFZJVFgw5du82AZI5VdQQViDM2ACckAaABUHFwBcA1gFQI8DW6eGAV7WeVK8FFMAS7EvYQBMnPpEDcvcjQkgAFG407323wFP-_oNXZz4r_klAgxjAQIL-RcSHQ/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Itaka",
     "_resolved_hid": "sentido-reef-oasis-suakin-resort"
-  },
-  {
-    "hotel_name": "JAZ LAMAYA RESORT",
-    "price": 11270.0,
-    "dates": "2027-08-31 - 2027-09-07",
-    "checkin_date": "2027-08-31",
-    "checkout_date": "2027-09-07",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14/a372b5d9b3e08461289cac8f600185c4869fcec70ce92f7de1e17d980457207d.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14/a372b5d9b3e08461289cac8f600185c4869fcec70ce92f7de1e17d980457207d.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/a372b5d9b3e08461289cac8f600185c4869fcec70ce92f7de1e17d980457207d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/99e626b4accbe92124bcc6c4ecc64b84f70fefb82e024936ec0534c07a742ec7.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/2f04870fd6e29d7f3076ed7d9715f023e1da5e2f2c40880f6430b89a3402c9ef.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/83a17a881e68810289fbffd98617816bc9f5217affd0137b134e732c9e489ca7.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/1bdbbdd9ffd9ad8afd31468b760f308234c2c482dbd258b0fd7ea5d18c875308.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/ac25e002a53f27483ec729903f38ae359c7d6973eb3b70f41e27c7ce59c0943a.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/09c27db602f7c01ee9f26ba54e5836d4a4cb7b561b8c432b6be6584f1f23b33d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/aff416f22b3b193cda3bfb60505634691d087b927ed4a5c0a0962e2b2375b092.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/a0d4009121ae581e67493350d43323c465b0c4c287a1bd6d613e11ea993fdd1a.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/bf0886a01b721ea26c400e7f5c67570c7bac3067296183e78a2534d0f356e831.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/30a6d23d13afe8c210c2dc1dbcd8c991459dd393975a38169fc3a33b558e2822.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/4b2d9bd6f9892fb602a5f303abcc240819fb54482b3e859c980f1014582daafa.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,madinat-coraya/iberotel-lamaya-resort/pcx-DaLWnDdZ3E5sEZu6W0AAogdWjEy2Gd5pWaL03cQhqnEwAAAADe1AQA-tQEAAcAAQAqBFdFWlkww7m82AZIhlhQQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByPp4BkwGUAZUBmAEfABwBAgAWBBcCEQcS5gNArX1MtpYBTwBLsS9QABvJkRAdjVEgHA3188EJARJjAQ1jAQMMHtchGg/?operator=WEZY&adults=2&children=2020-08-12",
-    "ta_rating": 4.6,
-    "ta_reviews": 5617,
-    "operator": "Coral Travel",
-    "_resolved_hid": "jaz-lamaya-resort-ex-iberotel"
   },
   {
     "hotel_name": "JAZ BELVEDERE",
@@ -3525,11 +3492,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/107/0935c5132d62eb694565b68f9f2dd4bd8b1b44a9593561451f538efbf33218cb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/107/39dbfbc983abc746162b670ac58bf7537157086ff37f4a93ed8d51c4a043a202.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/jaz-belvedere/pK0pbKe0AMJtw1bwAk4ScBAAogAnQhHogF8jxkPccRBPNnIAAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZIhlhQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEWQSiQNArX1MoKIBTwBLxyNQABu42gkdxJIHIBwNzOnBCQESYwEMYwEDC6yC8Bo/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/jaz-belvedere/pK0pbKe0AMJtw1bwAk4ScBAAogAnQhHogF8jxkPccRBPNnIAAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZIhlhQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEWQSiQNArX1MoKIBTwBLxyNQABu42gkdxJIHIBwNzOnBCQESYwEMYwEDC-YV_tA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5477,
     "operator": "Coral Travel",
     "_resolved_hid": "jaz-belvedere"
+  },
+  {
+    "hotel_name": "JAZ LAMAYA RESORT",
+    "price": 11270.0,
+    "dates": "2027-08-31 - 2027-09-07",
+    "checkin_date": "2027-08-31",
+    "checkout_date": "2027-09-07",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14/a372b5d9b3e08461289cac8f600185c4869fcec70ce92f7de1e17d980457207d.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/14/a372b5d9b3e08461289cac8f600185c4869fcec70ce92f7de1e17d980457207d.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/a372b5d9b3e08461289cac8f600185c4869fcec70ce92f7de1e17d980457207d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/99e626b4accbe92124bcc6c4ecc64b84f70fefb82e024936ec0534c07a742ec7.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/2f04870fd6e29d7f3076ed7d9715f023e1da5e2f2c40880f6430b89a3402c9ef.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/83a17a881e68810289fbffd98617816bc9f5217affd0137b134e732c9e489ca7.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/1bdbbdd9ffd9ad8afd31468b760f308234c2c482dbd258b0fd7ea5d18c875308.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/ac25e002a53f27483ec729903f38ae359c7d6973eb3b70f41e27c7ce59c0943a.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/09c27db602f7c01ee9f26ba54e5836d4a4cb7b561b8c432b6be6584f1f23b33d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/aff416f22b3b193cda3bfb60505634691d087b927ed4a5c0a0962e2b2375b092.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/a0d4009121ae581e67493350d43323c465b0c4c287a1bd6d613e11ea993fdd1a.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/bf0886a01b721ea26c400e7f5c67570c7bac3067296183e78a2534d0f356e831.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/30a6d23d13afe8c210c2dc1dbcd8c991459dd393975a38169fc3a33b558e2822.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/14/4b2d9bd6f9892fb602a5f303abcc240819fb54482b3e859c980f1014582daafa.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,madinat-coraya/iberotel-lamaya-resort/pcx-DaLWnDdZ3E5sEZu6W0AAogdWjEy2Gd5pWaL03cQhqnEwAAAADe1AQA-tQEAAcAAQAqBFdFWlkw5du82AZIhlhQQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByPp4BkwGUAZUBmAEfABwBAgAWBBcCEQcS5gNArX1MtpYBTwBLsS9QABvJkRAdjVEgHA3188EJARJjAQ1jAQMMt4BPog/?operator=WEZY&adults=2&children=2020-08-12",
+    "ta_rating": 4.6,
+    "ta_reviews": 5617,
+    "operator": "Coral Travel",
+    "_resolved_hid": "jaz-lamaya-resort-ex-iberotel"
   },
   {
     "hotel_name": "Movenpick Hurghada - Accor Hotels",
@@ -3558,7 +3558,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26343/00ffbc1ad3c4adb73792123465ce834e67aba86e33df88c88e5a5192d78654c5.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26343/4b6661a1576248e5f5db7dcb22952d50daf6cfdb99387a95c81575dd56815dcc.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/mercure-hurghada-ex-sofitel/pFixQ7UTsRyDeAbZsoHVdOAAogwpBmcp4oH4q7ZvtsqMorjbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAww7m82AZIuVhQQVjUMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR-xletDVL7UNhAEzljDoNgMqYCSAAAdaQkLjjitagMAINYwEACyb9SHI/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/mercure-hurghada-ex-sofitel/pFixQ7UTsRyDeAbZsoHVdOAAogwpBmcp4oH4q7ZvtsqMorjbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw5du82AZIuVhQQVjTMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwAR-xletDVL7UNhAEzljDoNgMqYCSAAAdaQkLjjitagMAINYwEAC4gY5YI/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 7930,
     "operator": "Join UP!",
@@ -3591,7 +3591,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGLUXU/9ea929f3a2fb8676e96ee595fa18196eaf44ace9b123c0aa50dc996068ad84e2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGLUXU/0a7b3699196cf946f0702106f0ca96aea8960884821191a5fb31dacd83c091a5.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/the-v-luxury-resort-13/pS-NDaI3O7QWQBkmdhw2hdAAogSAH8ZZqa7-hDwAgGFp_zbFMq3Im_kSFEo273jGeMMaoqBFZJVFgww7m82AZI3VhQQVjUMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBM-PlEDe3cjQkgAFH12c77jwFPwN4dXZCE8_N1AgxjAQIL0XYtMw/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/the-v-luxury-resort-13/pS-NDaI3O7QWQBkmdhw2hdAAogSAH8ZZqa7-hDwAgGFp_zbFMq3Im_kSFEo273jGeMMaoqBFZJVFgw5du82AZI3VhQQVjTMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBM-PlEDe3cjQkgAFH12c77jwFPwN4dXZCE8_N1AgxjAQIL3XsF5w/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Itaka",
@@ -3624,7 +3624,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/7427/2a13183107c763a16b1ca9bd879674b5bf2ebba44771df52f015ab14a5cb6f41.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/7427/66d83d7fb2cec2231a8fa44236fa0206fccdcb3c928b1eff10b4034cba57fad6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/dessole-pyramisa-egipt-sharm-el-sheikh-egipt/pRHIeN8uyCfnfUtUsb-2DSAAogMat7S9PVGTuaXi_-oFFtSwAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZI4lhQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEY82QJ5HTKCiAU8AS8cjUAAbiF0d9I8QIBwNzOnBCQESYwENYwEHDBN_EVo/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/dessole-pyramisa-egipt-sharm-el-sheikh-egipt/pRHIeN8uyCfnfUtUsb-2DSAAogMat7S9PVGTuaXi_-oFFtSwAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZI4lhQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEY82QJ5HTKCiAU8AS8cjUAAbiF0d9I8QIBwNzOnBCQESYwENYwEHDC6tkXc/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 1774,
     "operator": "Coral Travel",
@@ -3657,7 +3657,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123818/062a5a1e738a10b38dbe438737c0d550fbcf99ce09f4e7af77b9bbcbd7935127.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123818/471350ef07cb2d4b7c0a118c3838a13a30c671e490ef826e77b34f6385ed6208.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/iberotel-makadi-saraya/p1dSZ8aZMqIgijoOm-WhjDAAog6dq3C50sm2wI0zDAURDvzDUWI65x4nflLA0rJBifVMYqBEVYSU0ww7m82AZI51hQAViMMmACagJBSXIhHBGqxwe5BNPxTKsEHBua-0YY3I1JAZHPvYoOAgBjAQIMjUXtTw/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/iberotel-makadi-saraya/p1dSZ8aZMqIgijoOm-WhjDAAog6dq3C50sm2wI0zDAURDvzDUWI65x4nflLA0rJBifVMYqBEVYSU0w5du82AZI51hQAViLMmACagJBSXIhHBGqxwe5BNPxTKsEHBua-0YY3I1JAZHPvYoOAgBjAQIM8vMYLA/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 6376,
     "operator": "Exim Tours",
@@ -3690,7 +3690,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/3634/ab7446931bd11f21868b286afa0a317374fde6dc0f03ba43c314f95737d8838c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/3634/ea4f6601b7a4a5c5a6110e26545f7b4112a8f376732da23853636f23b1d89fd6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/radisson-blu-resort-el-quseir/pbyXOGzzifzFtjZiUNv2eoAAogaOGVnbAVJiNVZYMNvqZRkW-W9qYPWoh7JEQEA9pwo8IqBFJOQlcww7m82AZI-1hQQVi8MmACagRCd2NjcjqfARUHFwBWA1gFCk5A-gYR2xQQ7hUZuDZMqitT1YMBUgBLsS9hAA-G8kYdlQIgyeKLCQ0AAgxjAQYLjaAneg/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,al-kusajr/radisson-blu-resort-el-quseir/pbyXOGzzifzFtjZiUNv2eoAAogaOGVnbAVJiNVZYMNvqZRkW-W9qYPWoh7JEQEA9pwo8IqBFJOQlcw5du82AZI-1hQQVi7MmACagRCd2NjcjqfARUHFwBWA1gFCk5A-gYR2xQQ7hUZuDZMqitT1YMBUgBLsS9hAA-G8kYdlQIgyeKLCQ0AAgxjAQYLCmfKAA/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 3052,
     "operator": "Rainbow Tours",
@@ -3723,7 +3723,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGIBEG/6a3c39000ee3964b0ddddd0fe90e513fccee8366e7fcda23388d3447d0594b20.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HRGIBEG/69803f2aa4bc3128f54fa465e491f5e6d3d79264242a4d23ca67632061ef4ffd.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/jaz-aquamarine-ex-iberotel-aquamarine/pnOdi7RhTWajm1osEhnTTfAAog86CnYihFPlaupbMjwZr44VMq3Im_kSFEo273jGeMMaoqBFZJVFgww7m82AZIhVlQQVjUMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBMwPpEDaXcjQkgAFHLzsT7jwFP6uknXZCE8_N1AgxjAQILUfl16A/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/jaz-aquamarine-ex-iberotel-aquamarine/pnOdi7RhTWajm1osEhnTTfAAog86CnYihFPlaupbMjwZr44VMq3Im_kSFEo273jGeMMaoqBFZJVFgw5du82AZIhVlQQVjTMmACckAaABUHFwBcA1gFQI8DW5eFAVO3K1IAXq9PS-1DYQBMwPpEDaXcjQkgAFHLzsT7jwFP6uknXZCE8_N1AgxjAQILBbqTdA/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 16360,
     "operator": "Itaka",
@@ -3756,7 +3756,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/35696/5d3c0d6c585aab244a9676e93897b875574d4d0db58e8e5de7a41a06c7e9255f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/35696/9938f8fabc87fd2327b3df3312f6d599df3d8f2b592879ee5941047fa7b5ca9a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/coral-sea-water-world/p5_aJPnCkkjGcIqtswgEjZAAogiwVAr_uHQ-nksYc1IaRWSaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIk1lQQVjUMmACagMxMm9yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBEdUTUtEMUwBLxyNhAEzljDoNgMqYCSAAAcOI3Ijj5s2gMAINYwEADEbqL5U/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/coral-sea-water-world/p5_aJPnCkkjGcIqtswgEjZAAogiwVAr_uHQ-nksYc1IaRWSaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIk1lQQVjTMmACagMxMm9yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBEdUTUtEMUwBLxyNhAEzljDoNgMqYCSAAAcOI3Ijj5s2gMAINYwEADGE9EWs/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 9103,
     "operator": "Join UP!",
@@ -3789,7 +3789,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26285/79696bfffcbfa4c320d608c8f4ce081187c9ce4f35c7a8c7856d47fbc98f0351.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26285/ad77a6856bafbf23dc7fe19d4fd36c37b2b49d72d04b279410375d77a86fff48.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/albatros-palace/pRiIbpXzSE74GgTmD-2o-aAAog1EmPJJekrOArzoZQUagHXbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAww7m82AZIp1lQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARwRle7jVL7UNhAEzljDoNgMqYCSAAAdby96f06M2gMAINYwEADMu-u54/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/albatros-palace/pRiIbpXzSE74GgTmD-2o-aAAog1EmPJJekrOArzoZQUagHXbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw5du82AZIp1lQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARwRle7jVL7UNhAEzljDoNgMqYCSAAAdby96f06M2gMAINYwEADABu4vg/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 2808,
     "operator": "Join UP!",
@@ -3822,7 +3822,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/27296/d915da8dc3bd851717c18a9c6b2e42914c38eee00fbd18b51fee37c6b5b4c195.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/27296/0b3c167eaa6288e9a71e4517e1fa0cfc45edad838d2bf0d5c1599509b5abcc89.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-royal/pKnMbec1y0ZRNgFTjnXsX5AAogK4NhTOFrFT5GnW6cb78h-QAAAABx2gQAjdoEAAcAAAAqBFdFWlkww7m82AZIqFlQQVjUMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfAAIBFgAcABcGEu0DQK19T8syTAARtCFL6HFQABvgxQ8diagBIBwN4OjBCQESYwEMYwEGC4puggE/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/titanic-royal/pKnMbec1y0ZRNgFTjnXsX5AAogK4NhTOFrFT5GnW6cb78h-QAAAABx2gQAjdoEAAcAAAAqBFdFWlkw5du82AZIqFlQQVjTMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfAAIBFgAcABcGEu0DQK19T8syTAARtCFL6HFQABvgxQ8diagBIBwN4OjBCQESYwEMYwEGC_MhV1I/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 4026,
     "operator": "Coral Travel",
@@ -3855,7 +3855,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123812/b53e3946141ff2cf8bcd1ee5b726c97665e122cdab971c4e44ed53225c042e84.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123812/ce6c636bcf049a0e2921caa5d2e358b7a1ff1b70bb985c67344616180f91be5a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/jaz-makadi-aquaviva/pbvKY0HfwVUyRz0dR762dIAAogLiLAVIOsdexB5ox5WbLwrTUWI65x4nflLA0rJBifVMYqBEVYSU0ww7m82AZIrVlQAViMMmACagJBSXIhHBGkxwe5BNnxTKsEHBvE-kYY3I1JAf-Nv4oOAgBjAQIM2rVGxA/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/jaz-makadi-aquaviva/pbvKY0HfwVUyRz0dR762dIAAogLiLAVIOsdexB5ox5WbLwrTUWI65x4nflLA0rJBifVMYqBEVYSU0w5du82AZIrVlQAViLMmACagJBSXIhHBGkxwe5BNnxTKsEHBvE-kYY3I1JAf-Nv4oOAgBjAQIMGgNvmA/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 10083,
     "operator": "Exim Tours",
@@ -3888,7 +3888,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/HRGMLR/a134fbcef7afbc789f6b8f59bb6aec08973f7548237469c53f22dcee297cfe77.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/HRGMLR/317f56dab601f1850995c100fe712a763e8c8ac405cb14a5275a622d7f07057b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,safaga/club-magic-life-kalawy-imperial/plAFo-W-0T-OnY5gXumpgmAAogDSq1EBp0iJKDNIvrn_xb-7Ho50dEL0kpANNdjfvYZfUqBFNGUEwww7m82AZI21lQQVjUMmACciMLAhUFIgQSI0D6AlvjBFyv_AUNs5nPCVGCzb32AwISYwEGC1cvcbI/?operator=SFPL&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,safaga/club-magic-life-kalawy-imperial/plAFo-W-0T-OnY5gXumpgmAAogDSq1EBp0iJKDNIvrn_xb-7Ho50dEL0kpANNdjfvYZfUqBFNGUEww5du82AZI21lQQVjTMmACciMLAhUFIgQSI0D6AlvjBFyv_AUNs5nPCVGCzb32AwISYwEGC81kjr4/?operator=SFPL&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 1567,
     "operator": "Sun&Fun",
@@ -3921,7 +3921,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/90/4f4152b574797cc673777abd4dd27c5106d6799f6332db0bc0428b0aea984ffa.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/90/b9b4f483a51d68fd4b8d80a70b2860e321e785984ea312cf3dfbda4bfff5e795.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/citadel-azur-resort/phiavKfaqnFly4D6-4lFFBAAogLJP9qGi2MIttyno7L-AHrgAAAAAy1gQATtYEAAcAAAAqBFdFWlkww7m82AZIm1pQQViMMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckKeAR8AHAECABYEFwIRUxKaAxOvBhSNBBVfGPwCQJZvT8syTABQnJMBSwAb7pQCHbzQDiAcDZzxwQkBEmMBDWMBAgy85nPO/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/citadel-azur-resort/phiavKfaqnFly4D6-4lFFBAAogLJP9qGi2MIttyno7L-AHrgAAAAAy1gQATtYEAAcAAAAqBFdFWlkw5du82AZIm1pQQViLMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckKeAR8AHAECABYEFwIRUxKaAxOvBhSNBBVfGPwCQJZvT8syTABQnJMBSwAb7pQCHbzQDiAcDZzxwQkBEmMBDWMBAgxlCnvk/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 4446,
     "operator": "Coral Travel",
@@ -3954,7 +3954,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/80716/aec384aef53af78d088b51461509376916704316df02ffadc0e9bc4f326688a7.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/80716/73d0d8a91ae37c6318106d0f8d7e5c06ac9758529675afad37590dba13a0392c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/club-azur/px8BLEAlE13ggopFHopQIeAAogWi5dreAqZ2NDY8k8FIHwqAAAAABx2gQAjdoEAAcAAAAqBFdFWlkww7m82AZI4FpQQVjUMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T8syTABLnJMBUAARxK8CG7VyHfDLDSAcDeDowQkBEmMBDWMBAwvJlJoF/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/club-azur/px8BLEAlE13ggopFHopQIeAAogWi5dreAqZ2NDY8k8FIHwqAAAAABx2gQAjdoEAAcAAAAqBFdFWlkw5du82AZI4FpQQVjTMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T8syTABLnJMBUAARxK8CG7VyHfDLDSAcDeDowQkBEmMBDWMBAwsMm9_1/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3968,
     "operator": "Coral Travel",
@@ -3987,44 +3987,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6261/f25f70b86fc33911b014f7343431f8f593a62a315d3001948e3cc343481696a0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6261/9fde6ed5aaa5a54d7dca5d1fc28e3bd013f5a2faf652a1a2ff83ff0f175d074c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/moevenpick-el-quseir/p9vg2uuiMmlrjDK0PemVA5AAogU8SS67vBL22ssvGZPQtctgAAAADU1gQA8NYEAAcAAQAqBFdFWlkww7m82AZI7VpQQViMMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYEtQKxQTLaWAU8AS7EvUAAdzOYQIBwbu4BkDb_v3QgBEmMBDGMBBgvlKXkj/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/moevenpick-el-quseir/p9vg2uuiMmlrjDK0PemVA5AAogU8SS67vBL22ssvGZPQtctgAAAADU1gQA8NYEAAcAAQAqBFdFWlkw5du82AZI7VpQQViLMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYEtQKxQTLaWAU8AS7EvUAAdzOYQIBwbu4BkDb_v3QgBEmMBDGMBBgt6aAhe/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 2716,
     "operator": "Coral Travel",
     "_resolved_hid": "movenpick-resort-el-quseir"
-  },
-  {
-    "hotel_name": "NUBIAN VILLAGE",
-    "price": 11677.0,
-    "dates": "2027-08-28 - 2027-09-04",
-    "checkin_date": "2027-08-28",
-    "checkout_date": "2027-09-04",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/127/904ea2548af9e6582d707bcb2ee7699d00b5b14d3e440575720663f97f147ba9.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/127/904ea2548af9e6582d707bcb2ee7699d00b5b14d3e440575720663f97f147ba9.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/904ea2548af9e6582d707bcb2ee7699d00b5b14d3e440575720663f97f147ba9.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/d08a3e95f779e8356a4cadf012ad64245f29aed6b9f05655e610be884bae2320.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/d8423513be38f285e007868aa1b5d6bec0ff56703ec87a49510464186077dffb.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/30aeadb68d6d6f9472fe3118e95574b815a6635b5a5b034ef0ec454e0b1572e9.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/6a26b8a312811c764d37a84f1bf1f543ee12b931a9bd3156cc892893ddca862e.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/d84e3b76fe90624158b501049f012c42bd93e0a2d67918ac71998254abca38ad.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/7b182bd50a7139c210d50dba477a6df0e4b99a9ae26b6d4a57add190f206c64f.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/88c410a1a314a9104d2e44e413020c40025cf76b80ff74625ca19a55c1215245.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/a1048e7d8db2f7de96aa7ebd0b9c5d3b07ddc9691ed6126e956467516aca2c66.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/c3326eb77ab6e010458037ac61c9430432ea6bb862d387722b5506eb349e1dd8.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/99d59824307a094b673865efabcf5e4b6981913039df267e20faaaea6a3f55db.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/5811b0f7cdc6f306db4ee9ef772670ee534f9750b1898c53ea78391448c27ebf.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/nubian-village/ps5o4XcLzYzzvGulYhgRUBAAogb9rkzSeHILiUs9M25wBRGwAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZInVtQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXgS9QJArX1MoKIBTwBLxyNQABuruwQd0bEMIBwNzOnBCQESYwEMYwEGCxszdC4/?operator=WEZY&adults=2&children=2020-08-12",
-    "ta_rating": 4.5,
-    "ta_reviews": 4766,
-    "operator": "Coral Travel",
-    "_resolved_hid": "nubian-village"
   },
   {
     "hotel_name": "NUBIAN ISLAND",
@@ -4053,11 +4020,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/126/b5fec78e9a64ac1e30ed4020b43636eb44479dfdafab2013aebcd116c52d5b17.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/126/f37adff04115031abeacbd92e45ffa471a8c07ceb9d92da04d17ef37ac363e25.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/nubian-island/pEndnLVbEvGhvQZLLmxCWrAAogv2ik30vOISdSW-rEvGiIlAAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZInVtQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXcS9gJArX1MoKIBTwBLxyNQABuruwQd0bEMIBwNzOnBCQESYwEMYwEGCxlF3Ic/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/nubian-island/pEndnLVbEvGhvQZLLmxCWrAAogv2ik30vOISdSW-rEvGiIlAAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZInVtQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXcS9gJArX1MoKIBTwBLxyNQABuruwQd0bEMIBwNzOnBCQESYwEMYwEGC9qpubg/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 3761,
     "operator": "Coral Travel",
     "_resolved_hid": "nubian-island"
+  },
+  {
+    "hotel_name": "NUBIAN VILLAGE",
+    "price": 11677.0,
+    "dates": "2027-08-28 - 2027-09-04",
+    "checkin_date": "2027-08-28",
+    "checkout_date": "2027-09-04",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/127/904ea2548af9e6582d707bcb2ee7699d00b5b14d3e440575720663f97f147ba9.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/127/904ea2548af9e6582d707bcb2ee7699d00b5b14d3e440575720663f97f147ba9.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/904ea2548af9e6582d707bcb2ee7699d00b5b14d3e440575720663f97f147ba9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/d08a3e95f779e8356a4cadf012ad64245f29aed6b9f05655e610be884bae2320.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/d8423513be38f285e007868aa1b5d6bec0ff56703ec87a49510464186077dffb.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/30aeadb68d6d6f9472fe3118e95574b815a6635b5a5b034ef0ec454e0b1572e9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/6a26b8a312811c764d37a84f1bf1f543ee12b931a9bd3156cc892893ddca862e.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/d84e3b76fe90624158b501049f012c42bd93e0a2d67918ac71998254abca38ad.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/7b182bd50a7139c210d50dba477a6df0e4b99a9ae26b6d4a57add190f206c64f.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/88c410a1a314a9104d2e44e413020c40025cf76b80ff74625ca19a55c1215245.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/a1048e7d8db2f7de96aa7ebd0b9c5d3b07ddc9691ed6126e956467516aca2c66.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/c3326eb77ab6e010458037ac61c9430432ea6bb862d387722b5506eb349e1dd8.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/99d59824307a094b673865efabcf5e4b6981913039df267e20faaaea6a3f55db.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/127/5811b0f7cdc6f306db4ee9ef772670ee534f9750b1898c53ea78391448c27ebf.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/nubian-village/ps5o4XcLzYzzvGulYhgRUBAAogb9rkzSeHILiUs9M25wBRGwAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZInVtQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXgS9QJArX1MoKIBTwBLxyNQABuruwQd0bEMIBwNzOnBCQESYwEMYwEGC-kTCWI/?operator=WEZY&adults=2&children=2020-08-12",
+    "ta_rating": 4.5,
+    "ta_reviews": 4766,
+    "operator": "Coral Travel",
+    "_resolved_hid": "nubian-village"
   },
   {
     "hotel_name": "Pickalbatros Dana Beach Resort",
@@ -4086,7 +4086,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26286/3fc3a584806a41432076ee5e9bdb827dbd8a69038612f928b5da400a13c5bcef.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26286/532a5dbde54572ded71a98416e5a282a7385acb018a24a24c1a0c763c3e5a1c7.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/dana-beach/pzqtyw-U9QMDbsM6HuZoK0AAogwJ8_Xo79FBrxJbe6xx0XxbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAww7m82AZIt1tQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARwhle7TVL7UNhAEzljDoNgMqYCSAAAdyQwKj06M2gMAINYwEADJ2uHvM/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/dana-beach/pzqtyw-U9QMDbsM6HuZoK0AAogwJ8_Xo79FBrxJbe6xx0XxbNC-zJjxVaGMZHx3UBT3zIqBEpPSVAw5du82AZIt1tQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARwhle7TVL7UNhAEzljDoNgMqYCSAAAdyQwKj06M2gMAINYwEADJ_0Vi0/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2650,
     "operator": "Join UP!",
@@ -4119,7 +4119,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4313/ea47dec31a08bff40db2f1105e52eaa7fd79d2578c735c31722cf4238ea33936.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4313/1005b7e4c79ac95e485464fc059b459a78156eb6acdf071d597afc4bffa07fd4.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,el-gouna/sheraton-miramar-el-gouna/pjnc2jfMI-xWHD-q2D-wy2AAogkQr1_faLXVk6X9N_M--E4AAAAAAy1gQATtYEAAcAAAAqBFdFWlkww7m82AZI6VtQQViMMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckOeAR8AHAECABYAFwYS7QMTrwYUjQQVXxj8AhHOD0DIX0_LMkwAUJyTAUsAG8eHAh3j3Q4gHA2c8cEJARJjAQ1jAQYMF9bruw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,el-gouna/sheraton-miramar-el-gouna/pjnc2jfMI-xWHD-q2D-wy2AAogkQr1_faLXVk6X9N_M--E4AAAAAAy1gQATtYEAAcAAAAqBFdFWlkw5du82AZI6VtQQViLMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckOeAR8AHAECABYAFwYS7QMTrwYUjQQVXxj8AhHOD0DIX0_LMkwAUJyTAUsAG8eHAh3j3Q4gHA2c8cEJARJjAQ1jAQYMQXrI4A/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 5637,
     "operator": "Coral Travel",
@@ -4152,7 +4152,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/124/783423bffc558083ee4ad4f66e93dee56dd640a0d55c3152afa7aef50adc0b73.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/124/a6a4fdbf01a1ad90f6b7f6ee3b48eccc15d75e81c03d09731b525ff35b427718.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/novotel-sharm-beach/pDJ0XixNhzHwaxLnyDJv7tAAog7TTuveFNxKjeVuiT7nS8OgAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZIo15QQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXUS-AJArX1MoKIBTwBLxyNQABu-ggIdvuoOIBwNzOnBCQESYwENYwEHDECo6PM/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/novotel-sharm-beach/pDJ0XixNhzHwaxLnyDJv7tAAog7TTuveFNxKjeVuiT7nS8OgAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZIo15QQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXUS-AJArX1MoKIBTwBLxyNQABu-ggIdvuoOIBwNzOnBCQESYwENYwEHDB-nqgM/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5676,
     "operator": "Coral Travel",
@@ -4185,7 +4185,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59342/4cf98ef4f538bfe9235f2fd9cb717d4ab370099cb4ec68841f366750c63b0e44.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/59342/2b61830a41b3e6f0aa15a9e5f83a9dc79b8e3120bc83f4edb54f8eb5c6345bc4.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,nabq-bay/club-magic-life-sharm-el-sheikh/p6mhtRZjIOpMhhqjAXFumrAAogbD_VrN6rtrHWErRmBGabOKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIx15QQVjUMmACagMwbkhyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABHGiAFMn4Q5DYDKmAkgAAHhjoSQ8-bNoDACDWMBAAyKXRJT/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,nabq-bay/club-magic-life-sharm-el-sheikh/p6mhtRZjIOpMhhqjAXFumrAAogbD_VrN6rtrHWErRmBGabOKFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIx15QQVjTMmACagMwbkhyQ5sBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwBLxyNhABHGiAFMn4Q5DYDKmAkgAAHhjoSQ8-bNoDACDWMBAAxNn2ot/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5787,
     "operator": "Join UP!",
@@ -4218,7 +4218,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26785/ad88b926c8336ed67427332b9fa0cc2e6c5c1693ac788cc7bff5f8e59deb775d.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26785/a00bab846d95f0d85a2b88639a417e83ba3799694f94437261e47d5090ccec94.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-kings-lake/pq-vT-U3kpMzTbWd8t9xnsAAogrUkx4pl1m6zH8YaHPNkAbaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZI7V5QQVjUMmACagMxMmJyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR5MgBXvoxUqYgUwBLxyNhAEzljDoNgMqYCSAAAe3q_4_UytSgMAINYwEAC1IHXOM/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/domina-kings-lake/pq-vT-U3kpMzTbWd8t9xnsAAogrUkx4pl1m6zH8YaHPNkAbaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZI7V5QQVjTMmACagMxMmJyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR5MgBXvoxUqYgUwBLxyNhAEzljDoNgMqYCSAAAe3q_4_UytSgMAINYwEAC-BOK7Q/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Join UP!",
@@ -4251,7 +4251,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/19932/bceeaa591793ab7172b22963929e66ea2fbc3911c2a227a1735bfce28f01f10f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/19932/f86baa899b524d4b33ea71d3171d0dc0493a05af907b2dcb02d06ee96628caff.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/albatros-white-beach/pHxfjwdlx8o6NHChUxV99-AAoguFgwGdKHiUbFsndszML1fgAAAABx2gQAjdoEAAcAAAAqBFdFWlkww7m82AZIl19QQVjUMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EbsaTJAYTwBLnJMBUAAd6e0QIBwbrq0hDbK7oAkBEmMBDWMBAgzV9Id2/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/albatros-white-beach/pHxfjwdlx8o6NHChUxV99-AAoguFgwGdKHiUbFsndszML1fgAAAABx2gQAjdoEAAcAAAAqBFdFWlkw5du82AZIl19QQVjTMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EbsaTJAYTwBLnJMBUAAd6e0QIBwbrq0hDbK7oAkBEmMBDWMBAgyiKo-9/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 3459,
     "operator": "Coral Travel",
@@ -4284,7 +4284,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26457/186554854172c32f969694f86c0c2f0083dac4a9ef8964b8c19b7b97c2531975.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26457/d65193fc1e79b8f4149f6fe76565fac56a0867cd97039927897468606b0dc1e8.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/renaissance-golden-view-beach/pE48ppA2bwOJa-oLRO7BsSAAogAER6gYyxOMEUSSsZSAPl_KFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIwV9QQVjUMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARnMYBXsI0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdTK66Dk5s2gMAINYwEAC23IdzM/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/renaissance-golden-view-beach/pE48ppA2bwOJa-oLRO7BsSAAogAER6gYyxOMEUSSsZSAPl_KFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIwV9QQVjTMmACagMwMEZyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARnMYBXsI0UqYgUwBLxyNhAEzljDoNgMqYCSAAAdTK66Dk5s2gMAINYwEAC_Gs4P0/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 6877,
     "operator": "Join UP!",
@@ -4317,7 +4317,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/29224/19a2ae265e1dd329012b40f460c356e4631a8093ceafe038089d464ab8b44d90.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/29224/a2c54198c86134100c21853764b98fb5fd7919f46601c02e26cf60773bb47973.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/jaz-maraya/pC0j7d1K38Vs5JQ3Z4xuIQAAog_LN3MP_WG0NxfSa6fwK8lQAAAADe1AQA-tQEAAcAAQAqBFdFWlkww7m82AZI719QQViEM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EYdjTK8zTwBLsS9QABvFhwIdkdsOIBwN9fPBCQESYwENYwEGDEpOpBY/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/jaz-maraya/pC0j7d1K38Vs5JQ3Z4xuIQAAog_LN3MP_WG0NxfSa6fwK8lQAAAADe1AQA-tQEAAcAAQAqBFdFWlkw5du82AZI719QQViDM2ADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EYdjTK8zTwBLsS9QABvFhwIdkdsOIBwN9fPBCQESYwENYwEGDK9Ps2E/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.9,
     "ta_reviews": 2317,
     "operator": "Coral Travel",
@@ -4350,7 +4350,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/191/1d25d2dfde58e88027c243591957fd8e733fa5860a41c07949ecfa78a142a733.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/191/b0fae70a9358531405a4d1d1eda8f095bfdb682c5992d30b663f548b016eb404.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/desert-rose/p52nBtFo8KHybf6cz0lRXFAAog4r_ML8IT0OVawB4QUcy6RQAAAABx2gQAjdoEAAcAAAAqBFdFWlkww7m82AZIlGBQQVjUMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEbgBErUCQK19TMsyTwBLnJMBUAAbyIkCHaHkDiAcDeDowQkBEmMBDWMBBgyHI9Eo/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/desert-rose/p52nBtFo8KHybf6cz0lRXFAAog4r_ML8IT0OVawB4QUcy6RQAAAABx2gQAjdoEAAcAAAAqBFdFWlkw5du82AZIlGBQQVjTMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEbgBErUCQK19TMsyTwBLnJMBUAAbyIkCHaHkDiAcDeDowQkBEmMBDWMBBgwccMuH/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 8647,
     "operator": "Coral Travel",
@@ -4383,7 +4383,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/78607/b07165b6afbcb43033540c39081711ba16d7fa2280c31600f726b75754ab7601.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/78607/d012e2b336e29182ec2d09442ad98bcaff34d7f2f7c36650abe96349be51e9f4.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/xanadu-club-makadi-bay-11/pQScSIWIdlCbAn2RjmiOc_AAogJ9cm9U9Zf5T3FOVeZNCVSwAAAAAy1gQATtYEAAcAAAAqBFdFWlkww7m82AZIn2BQQViMMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckSeAR8AHAECABcGFgAS7QMTrwYUjQQVXxj8AkCWb0zLMk8AUJyTAUsAEYefAh2jxg4gHBvR9CcNy_yZCQESYwEMYwEDCwkrT30/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/xanadu-club-makadi-bay-11/pQScSIWIdlCbAn2RjmiOc_AAogJ9cm9U9Zf5T3FOVeZNCVSwAAAAAy1gQATtYEAAcAAAAqBFdFWlkw5du82AZIn2BQQViLMmADahNMT1QgUG9saXNoIEFpcmxpbmVzckSeAR8AHAECABcGFgAS7QMTrwYUjQQVXxj8AkCWb0zLMk8AUJyTAUsAEYefAh2jxg4gHBvR9CcNy_yZCQESYwEMYwEDCzE6cIE/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -4416,7 +4416,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123710/f7ee930e557e5728df002a631e5114730b527e8e1561a7e976b3d4569b3905b9.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123710/763b0b6d62652702ff00657a8795506d2718622f0dfc06203732c3373e58bb8b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/el-kasr-sahl-hasheesh-10/py9HXpFt0TO0FKnWXekYmfAAogbN3tOPtwA4g1UsnI7ouX4DUWI65x4nflLA0rJBifVMYqBEVYSU0ww7m82AZIz2BQAViMMmACagJBSXIhHBG-xge5BL_yTKsEHBvM4kYY3edKAcDrvqAOAgBjAQIHzbqukA/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,sahl-hasheesh/el-kasr-sahl-hasheesh-10/py9HXpFt0TO0FKnWXekYmfAAogbN3tOPtwA4g1UsnI7ouX4DUWI65x4nflLA0rJBifVMYqBEVYSU0w5du82AZIz2BQAViLMmACagJBSXIhHBG-xge5BL_yTKsEHBvM4kYY3edKAcDrvqAOAgBjAQIHnEDwvw/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -4449,7 +4449,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/74918/2585d943659430509515a78bbd80f65efccc783508e55a6fa40880beb5c0b124.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/74918/a8643502961c04e78e6c89511d5e5f127addf4375cd0970070a47f4522a098ac.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/maritim-jolie-ville-golf/pQIGXcNemAVtGx0Xdi4Wi7AAogCsgdJVQJ22TdNNx7W549AgAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZI1mBQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQZ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T6CiAUwAS8cjUAARnoICHd7qDiAcG-zSNQ3glowJARJjAQ1jAQQMEE5p0A/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/maritim-jolie-ville-golf/pQIGXcNemAVtGx0Xdi4Wi7AAogCsgdJVQJ22TdNNx7W549AgAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZI1mBQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQZ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T6CiAUwAS8cjUAARnoICHd7qDiAcG-zSNQ3glowJARJjAQ1jAQQMCAW8ww/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 3791,
     "operator": "Coral Travel",
@@ -4482,7 +4482,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/96/cbf6eda9ec3cf0b4316dbdc182e41f1f92dec6205d25ae5dd01795830c29da56.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/96/55b221e29e9fcbbe1094f9efb933a55697fe09b4a0f837f919d48d758ce372b6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/grand-rotana/pQBFdPIRnkB9SeCXUpJPacAAog_jxi98HpylUEP0VnSO2L4gAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZI7GBQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEVkSlANArX1MoKIBTwBLxyNQABvzvAIdibAOIBwNzOnBCQESYwEMYwEHC1ILIqI/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/grand-rotana/pQBFdPIRnkB9SeCXUpJPacAAog_jxi98HpylUEP0VnSO2L4gAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZI7GBQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEVkSlANArX1MoKIBTwBLxyNQABvzvAIdibAOIBwNzOnBCQESYwEMYwEHC9Tueic/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 6146,
     "operator": "Coral Travel",
@@ -4515,7 +4515,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26527/7658305f623d846c5e435ca0a3a6a6c7c3dcff59dae95505040491aecd1241e1.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26527/98eea3faf88736c4c8da74a074097ea5e6ffd4121805fc7b1a5916c058082495.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/sultan-gardens-resort/pdfYu1et23ohYFLzzTC047AAogDE1uesm4p-CNwk-TCPsWGaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZI8WBQQVjUMmACagNLTWJyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4sYBXvwzUqYgUwBLxyNhAEzljDoNgMqYCSAAAeb237Dl5s2gMAINYwEGC6A0zes/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/sultan-gardens-resort/pdfYu1et23ohYFLzzTC047AAogDE1uesm4p-CNwk-TCPsWGaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZI8WBQQVjTMmACagNLTWJyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQAR4sYBXvwzUqYgUwBLxyNhAEzljDoNgMqYCSAAAeb237Dl5s2gMAINYwEGC1vcg5s/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 10628,
     "operator": "Join UP!",
@@ -4548,7 +4548,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/101/6c2297ee127cbd2e74887d771077b4f8eb11748b33435563491fe42e9308d3dc.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/101/766b8fefc6bf14cf4ef0a10b497cc891492dc54d6c1408389511849686c7f179.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/hyatt-regency-sharm/pVV49zYwPt3D04cZ98fmY-AAogQu9_X1OXflHID-ZIS-ALpQAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZI_mBQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByPp4BkwGUAZUBmAEfABwBAgAWBBcCEV4SjwNArX1MoKIBTwBLxyNQABukaR3YgxAgHA3M6cEJARJjAQxjAQYLOipijA/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/hyatt-regency-sharm/pVV49zYwPt3D04cZ98fmY-AAogQu9_X1OXflHID-ZIS-ALpQAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZI_mBQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByPp4BkwGUAZUBmAEfABwBAgAWBBcCEV4SjwNArX1MoKIBTwBLxyNQABukaR3YgxAgHA3M6cEJARJjAQxjAQYLr_G3Aw/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5866,
     "operator": "Coral Travel",
@@ -4581,7 +4581,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/80718/73d0d8a91ae37c6318106d0f8d7e5c06ac9758529675afad37590dba13a0392c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/80718/421f0f590326e294ee70c87ee6ad9f7c39e2a55de457060e1f773362a5bfb912.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/royal-azur-resort/pexGgyGmjlAf_4XVs0pkTaAAognshTSn0UEx4xfFq07sOm1AAAAABx2gQAjdoEAAcAAAAqBFdFWlkww7m82AZIgGFQQVjUMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T8syTABLnJMBUAARxq8CG7NyHfDLDSAcDeDowQkBEmMBDWMBAwvBt3VQ/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,makadi-bay/royal-azur-resort/pexGgyGmjlAf_4XVs0pkTaAAognshTSn0UEx4xfFq07sOm1AAAAABx2gQAjdoEAAcAAAAqBFdFWlkw5du82AZIgGFQQVjTMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T8syTABLnJMBUAARxq8CG7NyHfDLDSAcDeDowQkBEmMBDWMBAwt9WIJ4/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 5109,
     "operator": "Coral Travel",
@@ -4614,44 +4614,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/10796/a271c0e2b20e33aa8bf334d8242bae49beb4fed8998eb971c502f5015bb5db77.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/10796/f210e9f3ae01ee3abc66513a5cf3669d775bdad6d2135c339cf3e9e06918d265.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/monte-carlo-ex-ritz-carlton/pIlp10MWjYPMkl-r5ttpr0AAogwbpSidZ2V4ePUlpdp1ytCwAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZIvmFQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWABcGEu0DEbhQQPUsTKCiAU8AS8cjUAAbqjUd0rcQIBwNzOnBCQESYwEMYwEDC43HFA4/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/monte-carlo-ex-ritz-carlton/pIlp10MWjYPMkl-r5ttpr0AAogwbpSidZ2V4ePUlpdp1ytCwAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZIvmFQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWABcGEu0DEbhQQPUsTKCiAU8AS8cjUAAbqjUd0rcQIBwNzOnBCQESYwEMYwEDCzuRus4/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2304,
     "operator": "Coral Travel",
     "_resolved_hid": "monte-carlo-resort-spa"
-  },
-  {
-    "hotel_name": "Pickalbatros Aqua Park Resort SSH",
-    "price": 12563.0,
-    "dates": "2027-08-29 - 2027-09-05",
-    "checkin_date": "2027-08-29",
-    "checkout_date": "2027-09-05",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/41714/b6be2cb4d8aa8161ed041fc1c3a2ec46bca3a43c044c206b0d7a058de26aa5b8.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/41714/b6be2cb4d8aa8161ed041fc1c3a2ec46bca3a43c044c206b0d7a058de26aa5b8.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/b6be2cb4d8aa8161ed041fc1c3a2ec46bca3a43c044c206b0d7a058de26aa5b8.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/def8acac36769f2f30c69ad26d3f2f41bc646efbd2d32df6bb09df9c0a623377.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/e9b0f93269c80421cb2a03fb6743e850a626f448729f6d7181e539c08672a91c.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/77748314b8284c36f70ca56f54f152f9413bc6835a8e05e3ec20d1ebab296ba5.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/3550531c1ef51cf99c7f8956a5942ea051333f29e0bdae01b596d99c6079d7da.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/624ac45b3cb5ed617fb3dde87d92ab6fa07ccf4f9dbe458b4a503ac991fea9b9.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/96439b6de1b62cab795339d0daebd67e5049531b6a8eb12bbd9f1646958aca8a.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/e4f0268922721fe6cbaebd702149ddacb5501686da0774449a26672f77a02267.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/2c6495d0652850dda028232f2786ca3716303eeb9acd2202572d7a202a643a60.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/70789726c171c433d26ae51bd529c4ad79262f5aa6830a66b4f513d5a5403fe5.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/294b95169de3d6df0bf3cb77dc1c44cb0397c84c1e73d9f9685d196bf670bd6d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/9bc539a92bb7faae0b6a7ac0fb46bb9e5e76e012740f14042c0941406031abf2.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/albatros-aqua-park-sharm-el-sheikh/pcf4gjxBTfXk4EHcTPziZ-AAoglnaU7UKlgzczkLCQthDLiaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIk2JQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwARsSJLlgFhAEzljDoNgMqYCSAAAcn217DV5s2gMAINYwEADN5N6E0/?operator=JOIP&adults=2&children=2020-08-12",
-    "ta_rating": 4.8,
-    "ta_reviews": 3112,
-    "operator": "Join UP!",
-    "_resolved_hid": "pickalbatros-aqua-park-resort-sharm-el-sheikh"
   },
   {
     "hotel_name": "Pickalbatros Palace Resort SSH",
@@ -4680,11 +4647,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26508/3b88150971cca4ca1c91588f530218ebe5a6f56ba6611374bb4f241decbc1733.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26508/0a95e6ee0eb5fa5dc772660537244bcc4316dc88cff15c542f5e421858fc6743.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/cyrene-grand-hotel-ex-melia/pZqzO1bTjY9AODMcae98H9AAoge3hLuQtjuaDGKfpI2Dc606FkcsYdTKu4CIVjrxeK5U4qBEpPSVAww7m82AZIk2JQQVjUMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARz8YBXo80UqYgUwBLxyNhAEzljDoNgMqYCSAAAdzyw9jk5s2gMAINYwEADOSVoOI/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/cyrene-grand-hotel-ex-melia/pZqzO1bTjY9AODMcae98H9AAoge3hLuQtjuaDGKfpI2Dc606FkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIk2JQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQARz8YBXo80UqYgUwBLxyNhAEzljDoNgMqYCSAAAdzyw9jk5s2gMAINYwEADKg7g84/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 2304,
     "operator": "Join UP!",
     "_resolved_hid": "pickalbatros-palace-resort-ssh"
+  },
+  {
+    "hotel_name": "Pickalbatros Aqua Park Resort SSH",
+    "price": 12563.0,
+    "dates": "2027-08-29 - 2027-09-05",
+    "checkin_date": "2027-08-29",
+    "checkout_date": "2027-09-05",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/41714/b6be2cb4d8aa8161ed041fc1c3a2ec46bca3a43c044c206b0d7a058de26aa5b8.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/JOIP/IMG/41714/b6be2cb4d8aa8161ed041fc1c3a2ec46bca3a43c044c206b0d7a058de26aa5b8.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/b6be2cb4d8aa8161ed041fc1c3a2ec46bca3a43c044c206b0d7a058de26aa5b8.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/def8acac36769f2f30c69ad26d3f2f41bc646efbd2d32df6bb09df9c0a623377.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/e9b0f93269c80421cb2a03fb6743e850a626f448729f6d7181e539c08672a91c.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/77748314b8284c36f70ca56f54f152f9413bc6835a8e05e3ec20d1ebab296ba5.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/3550531c1ef51cf99c7f8956a5942ea051333f29e0bdae01b596d99c6079d7da.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/624ac45b3cb5ed617fb3dde87d92ab6fa07ccf4f9dbe458b4a503ac991fea9b9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/96439b6de1b62cab795339d0daebd67e5049531b6a8eb12bbd9f1646958aca8a.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/e4f0268922721fe6cbaebd702149ddacb5501686da0774449a26672f77a02267.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/2c6495d0652850dda028232f2786ca3716303eeb9acd2202572d7a202a643a60.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/70789726c171c433d26ae51bd529c4ad79262f5aa6830a66b4f513d5a5403fe5.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/294b95169de3d6df0bf3cb77dc1c44cb0397c84c1e73d9f9685d196bf670bd6d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/41714/9bc539a92bb7faae0b6a7ac0fb46bb9e5e76e012740f14042c0941406031abf2.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/albatros-aqua-park-sharm-el-sheikh/pcf4gjxBTfXk4EHcTPziZ-AAoglnaU7UKlgzczkLCQthDLiaFkcsYdTKu4CIVjrxeK5U4qBEpPSVAw5du82AZIk2JQQVjTMmACagNDR21yQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBe3voBUqYgUwARsSJLlgFhAEzljDoNgMqYCSAAAcn217DV5s2gMAINYwEADM5feR0/?operator=JOIP&adults=2&children=2020-08-12",
+    "ta_rating": 4.8,
+    "ta_reviews": 3112,
+    "operator": "Join UP!",
+    "_resolved_hid": "pickalbatros-aqua-park-resort-sharm-el-sheikh"
   },
   {
     "hotel_name": "CAESER BAY RESORT NORTH COAST (BRAVO PREMIUM CAESAR BAY RESORT)",
@@ -4713,7 +4713,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/80005/de600942cb3f9a0c3bf462af5ee47bd545f6c36714c27e9203a3368f117ea1b9.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/80005/e95e64a6216d3cc0ba91cdf1b8e33bd180c624e4889fc0e036d9d7845880aff0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,aleksandria,c/caesar-bay-resort-13/pcYo0zYjz2mEX0VqVytQKGAAogl7scW6TpONsuzfhdvtRZwgAAAADJ1wQA4dcEAAcAHQAqBFdFWlkww7m82AZIsGJQQVj8MGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQZ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T8YFTABLocABUAAR_akCG-zpCx3Y1AIgGA2D7sEJARJjAQ5jAQcNmDM7ZA/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,aleksandria,c/caesar-bay-resort-13/pcYo0zYjz2mEX0VqVytQKGAAogl7scW6TpONsuzfhdvtRZwgAAAADJ1wQA4dcEAAcAHQAqBFdFWlkw5du82AZIsGJQQVj7MGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQZ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T8YFTABLocABUAAR_akCG-zpCx3Y1AIgGA2D7sEJARJjAQ5jAQcNq1Jgtw/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 1103,
     "operator": "Coral Travel",
@@ -4746,7 +4746,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/74919/966fd2fbbd2ea7016592f919bc1fd8150ae83287106db38b31c8cd1d10a98165.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/74919/e791a1e744684c5198d23cf774f4bbbd9a703998115e540d1b0f8025ccd41569.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/golf-villas-sharm-el-sheikh-by-rixos-11/pbLf_se4PGgyr_UcGoVQTbAAogvUwJ2iYfAEDJh6BbSI8YawAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZI1mJQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfAAIBHAAWBBcCG3AS_QJArX1PoKIBTABLxyNQABGfggId3eoOIBwNzOnBCQESYwENYwEEDIuOhPg/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,szarm-el-szejk/golf-villas-sharm-el-sheikh-by-rixos-11/pbLf_se4PGgyr_UcGoVQTbAAogvUwJ2iYfAEDJh6BbSI8YawAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZI1mJQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfAAIBHAAWBBcCG3AS_QJArX1PoKIBTABLxyNQABGfggId3eoOIBwNzOnBCQESYwENYwEEDHMq1qs/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -4779,7 +4779,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/81214/e2ddf0d46834888d6475edeeb0ac02b007c63e32cb2c5b75b0ef414fa9382afe.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/81214/bdd78af1200435a4f60d493fa7f43206ca4140802c23f8d63f11d862f10c052d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/jaz-elite-negma-10/pH1NNne9op3Zk7xvagJxM_AAog29nxI52mjcHU788sUMeJIQAAAADU1gQA8NYEAAcAAQAqBFdFWlkww7m82AZI22JQQViMMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T7aWAUwAS7EvUAAb35ECEdchHZazDiAcDfrvwQkBEmMBDGMBAwt8j0XF/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/jaz-elite-negma-10/pH1NNne9op3Zk7xvagJxM_AAog29nxI52mjcHU788sUMeJIQAAAADU1gQA8NYEAAcAAQAqBFdFWlkw5du82AZI22JQQViLMmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfAAIBHAAWBBcCEu0DQK19T7aWAUwAS7EvUAAb35ECEdchHZazDiAcDfrvwQkBEmMBDGMBAwuyITDv/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -4812,7 +4812,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26370/458277a66286631ccb70a73d8ecd29c3d266203aecb582cee0f6c6317adcb1ad.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/JOIP/IMG/26370/6fc4a24f5dd7e275db6e20bd997527a2dddebabff6ca8589f3632795710dacda.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/marriott-hurghada-beach-resort/p9rwGKCKAI_1XCTpxKMV9IAAogvJvsrF-eqCbpNssgkErjD7ohR3ApteTNs0OoPW_qiJIqBEpPSVAww7m82AZIkGNQQVjcLmACagMxMnNyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARlhpemTVL7UNhAEzljDoN68mYCSAAAfWChMHl6NOgMAINYwEABohNpCE/?operator=JOIP&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/marriott-hurghada-beach-resort/p9rwGKCKAI_1XCTpxKMV9IAAogvJvsrF-eqCbpNssgkErjD7ohR3ApteTNs0OoPW_qiJIqBEpPSVAw5du82AZIkGNQQVjbLmACagMxMnNyQpsBFAEVBhcAXANYBVYCQMoGT-IBXQBSr6sBUwARlhpemTVL7UNhAEzljDoN68mYCSAAAfWChMHl6NOgMAINYwEABnYK-nE/?operator=JOIP&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 4486,
     "operator": "Join UP!",
@@ -4845,7 +4845,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123938/f3cd4ab99cd0c3964a400a06b86dc678c84a116787147e90553d938c83887597.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/123938/6f1c130c3241850da645e3143db9b74a50fee0420f2830fd6a61020d76f42a9a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/pickalbatros-vita-resort-portofino-11/pRulrpKeFprjAhBkDJEpNFAAogXGsYc3aZg4vFtP5NOxPIVfR6oLh_mx-sI3abnqg0OCkqBEVYSU0ww7m82AZIrWNQAVi8MmACagJBSXIiHBGiyAe5BPf4TKsEmQQbxPhGGNWLSQH3w86KDgIAYwECDID6CWc/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,marsa-alam,c/pickalbatros-vita-resort-portofino-11/pRulrpKeFprjAhBkDJEpNFAAogXGsYc3aZg4vFtP5NOxPIVfR6oLh_mx-sI3abnqg0OCkqBEVYSU0w5du82AZIrWNQAVi7MmACagJBSXIiHBGiyAe5BPf4TKsEmQQbxPhGGNWLSQH3w86KDgIAYwECDDUImEQ/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -4878,7 +4878,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/119/9ef3fc96f7f4876043f92dd3319d4cfb16750d268ebd3f82265db2ca6e62f431.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/119/1272282f9e628dd046774fc951d1757129e43ebcbe8b88c1c16fe952f99f7c7b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/maritim-jolie-ville-resort-and-casino/pH0f4MRnj1Nkj_DgjgKk0lAAogse8Sm33Sztm1Dp0SXpJS7gAAAAAE2gQAINoEAAcAEgAqBFdFWlkww7m82AZI2mNQQVi8MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXAS_QJArX1MoKIBTwBLxyNQAB387BAgHBvYk3wN9NXFCAESYwEMYwEGC7boL0M/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,sharm-el-sheikh,c/maritim-jolie-ville-resort-and-casino/pH0f4MRnj1Nkj_DgjgKk0lAAogse8Sm33Sztm1Dp0SXpJS7gAAAAAE2gQAINoEAAcAEgAqBFdFWlkw5du82AZI2mNQQVi7MmADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEXAS_QJArX1MoKIBTwBLxyNQAB387BAgHBvYk3wN9NXFCAESYwEMYwEGC4sMl8o/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 2940,
     "operator": "Coral Travel",
@@ -4911,7 +4911,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7417/d59549dab8dc5756e48df154a99a99f777a1eb21a100be5fc3d9ef84b65ed2cb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7417/133a0ed0002fb9d4e7bf8435d8677f861fa16744e9e81555ccbaca24308bad9e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/hilton-plaza-hurghada/pEQ0-16vkOoNrYYXYjrp2xAAog-w68H9FcY7EoOWaLQlbzQtmsYxyMgs_yQ-OmgsJiayQqBFJOQlcww7m82AZI4mNQQViMMmACagRCd2NjcjqfARUHFwBWA1gFCk5A-gYRojIZjC9M3SkQrQRT3RxSAEuckwFhAA_qqEgdiwIg7auKCQ0AAgxjAQYLST72SQ/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/egipt,hurghada,c/hilton-plaza-hurghada/pEQ0-16vkOoNrYYXYjrp2xAAog-w68H9FcY7EoOWaLQlbzQtmsYxyMgs_yQ-OmgsJiayQqBFJOQlcw5du82AZI4mNQQViLMmACagRCd2NjcjqfARUHFwBWA1gFCk5A-gYRojIZjC9M3SkQrQRT3RxSAEuckwFhAA_qqEgdiwIg7auKCQ0AAgxjAQYL2n0suQ/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3637,
     "operator": "Rainbow Tours",
