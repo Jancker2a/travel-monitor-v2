@@ -119,6 +119,16 @@ class TimelineService:
             if now_ts - c_time < _CACHE_TTL_SECONDS:
                 return c_data
 
+        from app.services.precomputed_cache_service import PrecomputedCacheService
+        db_cache_key = f"timeline:{canonical_fid}:{range_param}:{ceiling_pln}"
+        db_cached = await PrecomputedCacheService.get_cached_payload(
+            db, db_cache_key, max_age_seconds=5400
+        )
+        if db_cached is not None:
+            res, _ = db_cached
+            _TIMELINE_CACHE[cache_key] = (now_ts, res)
+            return res
+
         fids = get_all_filter_id_variants(filter_id)
 
         is_pg = (db.bind.dialect.name == "postgresql") if db.bind else False
@@ -291,5 +301,6 @@ class TimelineService:
             "stats": stats,
         }
         _TIMELINE_CACHE[cache_key] = (now_ts, res)
+        await PrecomputedCacheService.set_cached_payload(db, db_cache_key, res)
         return res
 

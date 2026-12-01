@@ -21,6 +21,7 @@ from app.services.hotel_deal_score import compute_hotel_deal_metrics, compute_un
 from app.services.normalization import normalize_airport_code, normalize_board_basis
 from app.services.search_intelligence import get_destination_season_info
 from app.services.hotel_knowledge_service import HotelKnowledgeService
+from app.services.precomputed_cache_service import PrecomputedCacheService
 
 _CATALOG_CACHE: Dict[str, Tuple[float, date, List[Dict[str, Any]], Any]] = {}
 _CACHE_TTL_SECONDS = 900  # 15 minutes in-memory cache; latest_db_ts guard keeps updates fresh
@@ -97,10 +98,28 @@ class CatalogService:
                     max_ts_val = c_max_ts
 
             if cards is None:
+                db_cached = await PrecomputedCacheService.get_cached_payload(
+                    db,
+                    f"catalog:{canonical_fid}",
+                    max_age_seconds=5400,
+                    expected_marker=str(latest_db_ts or ""),
+                )
+                if db_cached is not None:
+                    cards, _ = db_cached
+                    max_ts_val = latest_db_ts
+                    _CATALOG_CACHE[canonical_fid] = (now_ts, today_d, cards, max_ts_val)
+
+            if cards is None:
                 cards, max_ts_val = await cls._compute_catalog_cards(
                     db, filter_id, canonical_fid, prefetched_max_ts=latest_db_ts
                 )
                 _CATALOG_CACHE[canonical_fid] = (now_ts, today_d, cards, max_ts_val)
+                await PrecomputedCacheService.set_cached_payload(
+                    db,
+                    f"catalog:{canonical_fid}",
+                    cards,
+                    snapshot_marker=str(max_ts_val or ""),
+                )
 
         # 5. Apply filters
         # Enforce canonical display ceiling if max_price was not explicitly specified

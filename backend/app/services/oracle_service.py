@@ -31,6 +31,15 @@ class OracleService:
             c_time, c_data = _ORACLE_CACHE[canonical_fid]
             if now_ts - c_time < _ORACLE_CACHE_TTL:
                 return c_data
+
+        from app.services.precomputed_cache_service import PrecomputedCacheService
+        db_cached = await PrecomputedCacheService.get_cached_payload(
+            db, f"oracle:{canonical_fid}", max_age_seconds=5400
+        )
+        if db_cached is not None:
+            res, _ = db_cached
+            _ORACLE_CACHE[canonical_fid] = (now_ts, res)
+            return res
         fids = get_all_filter_id_variants(filter_id)
         is_pg = (db.bind.dialect.name == "postgresql") if db.bind else False
         cohort_col = "cohort_id"
@@ -605,5 +614,8 @@ class OracleService:
             "synthesized_by": macro.get("synthesized_by", "Аналитический движок (данные БД)"),
         }
         _ORACLE_CACHE[canonical_fid] = (now_ts, res)
+        await PrecomputedCacheService.set_cached_payload(
+            db, f"oracle:{canonical_fid}", res
+        )
         return res
 

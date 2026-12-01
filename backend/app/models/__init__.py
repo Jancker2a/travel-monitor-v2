@@ -7,6 +7,7 @@ from app.models.filter_monitor import FilterMonitor
 from app.models.user import User
 from app.models.user_monitor import UserMonitor
 from app.models.dashboard_subscription import DashboardAlertSubscription
+from app.models.precomputed_cache import PrecomputedCache
 
 __all__ = [
     "Hotel",
@@ -19,6 +20,7 @@ __all__ = [
     "User",
     "UserMonitor",
     "DashboardAlertSubscription",
+    "PrecomputedCache",
 ]
 
 

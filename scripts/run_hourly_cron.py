@@ -150,6 +150,20 @@ async def main():
     except Exception as e:
         logger.error(f"❌ Error during dashboard rebuild: {e}", exc_info=True)
 
+    # 2.5 Precompute DB Showcase Caches for Cold-Start & Rare Filter Instant Loads
+    logger.info(">>> STEP 2.5: Precomputing Showcase Caches for All Canonical Filters...")
+    try:
+        from app.services.precomputed_cache_service import PrecomputedCacheService
+
+        async with AsyncSessionLocal() as db:
+            cache_stats = await PrecomputedCacheService.refresh_all_filter_caches(db)
+            logger.info(
+                f"✅ Precomputed showcase cache refreshed: "
+                f"{cache_stats['filters_refreshed']}/{cache_stats['total_filters']} filters."
+            )
+    except Exception as e:
+        logger.warning(f"⚠️ Non-fatal precomputed cache refresh error: {e}")
+
     # 3. Run Normalized Benchmark Crawler (1p / 8n, today+20d)
     logger.info(">>> STEP 3: Running Normalized Benchmark Crawler...")
     try:

@@ -1,24 +1,41 @@
-import React, { useState, useEffect, useMemo, useCallback, useRef } from "react";
+import React, { useState, useEffect, useMemo, useCallback, useRef, lazy, Suspense } from "react";
 import { SidebarNavigation } from "./components/SidebarNavigation";
 import { HeroTerminal } from "./components/HeroTerminal";
 import { AiMarketBriefing } from "./components/AiMarketBriefing";
 import { Top10TimelineChart } from "./components/Top10TimelineChart";
-import { AnalyticsFold } from "./components/AnalyticsFold";
 import { UniversalTableFilters, FilterState } from "./components/UniversalTableFilters";
 import { HotelTableView } from "./components/HotelTableView";
 import { HotelCard } from "./components/HotelCard";
-import { HotelPassportDrawer } from "./components/HotelPassportDrawer";
-import { WatchlistDrawer } from "./components/WatchlistDrawer";
-import { UserSettingsModal } from "./components/UserSettingsModal";
-import { MonitorAlertsModal } from "./components/MonitorAlertsModal";
 import { SearchHeader } from "./components/SearchHeader";
-import { GermanArbitrageView } from "./components/GermanArbitrageView";
-import { AuthModal } from "./components/AuthModal";
-import { CreateMonitorModal } from "./components/CreateMonitorModal";
-import { UserMonitorsView } from "./components/UserMonitorsView";
 import { LoadingSpinner } from "./components/common/LoadingSpinner";
-import { DealScoreLegend } from "./components/common/DealScoreLegend";
-import { useIsMobile } from "./hooks/useMediaQuery";
+
+const AnalyticsFold = lazy(() =>
+  import("./components/AnalyticsFold").then((m) => ({ default: m.AnalyticsFold }))
+);
+const HotelPassportDrawer = lazy(() =>
+  import("./components/HotelPassportDrawer").then((m) => ({ default: m.HotelPassportDrawer }))
+);
+const WatchlistDrawer = lazy(() =>
+  import("./components/WatchlistDrawer").then((m) => ({ default: m.WatchlistDrawer }))
+);
+const UserSettingsModal = lazy(() =>
+  import("./components/UserSettingsModal").then((m) => ({ default: m.UserSettingsModal }))
+);
+const MonitorAlertsModal = lazy(() =>
+  import("./components/MonitorAlertsModal").then((m) => ({ default: m.MonitorAlertsModal }))
+);
+const GermanArbitrageView = lazy(() =>
+  import("./components/GermanArbitrageView").then((m) => ({ default: m.GermanArbitrageView }))
+);
+const AuthModal = lazy(() =>
+  import("./components/AuthModal").then((m) => ({ default: m.AuthModal }))
+);
+const CreateMonitorModal = lazy(() =>
+  import("./components/CreateMonitorModal").then((m) => ({ default: m.CreateMonitorModal }))
+);
+const UserMonitorsView = lazy(() =>
+  import("./components/UserMonitorsView").then((m) => ({ default: m.UserMonitorsView }))
+);
 import { resolveFlyTargetUrl } from "./utils/flyUrl";
 import {
   SearchRequest,
@@ -191,21 +208,12 @@ function formatRelativeTime(dateInput?: string | Date | null): string {
 }
 
 export const App: React.FC = () => {
-  const isMobile = useIsMobile();
-  const hasManualViewModeRef = useRef(false);
   const pendingHashFilterRef = useRef<string | null>(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<"filter" | "search" | "arbitrage" | "my_monitors">("filter");
   const [activeFilterId, setActiveFilterId] = useState<string>("turkey_7_10");
   const [filterType, setFilterType] = useState<FilterType>("rolling");
-  const [viewMode, setViewMode] = useState<"cards" | "table" | "arbitrage">(() =>
-    typeof window !== "undefined" && window.innerWidth < 768 ? "cards" : "table"
-  );
-
-  useEffect(() => {
-    if (hasManualViewModeRef.current) return;
-    setViewMode((prev) => (prev === "arbitrage" ? prev : isMobile ? "cards" : "table"));
-  }, [isMobile]);
+  const [viewMode, setViewMode] = useState<"cards" | "table" | "arbitrage">("table");
 
   // Auth & Multi-tenant State
   const [currentUser, setCurrentUser] = useState<UserProfile | null>(() => getStoredUser());
@@ -328,30 +336,15 @@ export const App: React.FC = () => {
   // Current active preset config
   const currentPreset = FILTER_PRESETS[activeFilterId] || FILTER_PRESETS["turkey_7_10_days"];
 
-  const getDefaultResultsViewMode = useCallback((): "cards" | "table" => {
-    return typeof window !== "undefined" ? (window.innerWidth < 768 ? "cards" : "table") : "table";
-  }, []);
-
-  const handleViewModeChange = useCallback(
-    (mode: "cards" | "table" | "arbitrage") => {
-      hasManualViewModeRef.current = true;
-      setViewMode(mode);
-      if (mode !== "arbitrage" && activeTab === "arbitrage") {
-        const fallbackTab = isAdmin ? "filter" : "search";
-        setActiveTab(fallbackTab);
-        window.location.hash = fallbackTab === "filter" ? `#/radar/${activeFilterId}` : "#/search";
-      }
-    },
-    [activeTab, activeFilterId, isAdmin]
-  );
-
   // Navigation tab switcher synced with URL hash (#/search, #/radar/:id, #/arbitrage, #/monitors)
   const navigateToTab = (tab: "filter" | "search" | "arbitrage" | "my_monitors", filterId?: string) => {
     setActiveTab(tab);
     if (tab === "search") {
       setActiveUserMonitor(null);
       window.location.hash = "#/search";
-      setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
+      if (viewMode === "arbitrage") {
+        setViewMode("table");
+      }
     } else if (tab === "arbitrage") {
       setActiveUserMonitor(null);
       window.location.hash = "#/arbitrage";
@@ -362,7 +355,6 @@ export const App: React.FC = () => {
     } else {
       const target = filterId || activeFilterId;
       window.location.hash = `#/radar/${target}`;
-      setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
     }
   };
 
@@ -370,21 +362,21 @@ export const App: React.FC = () => {
   useEffect(() => {
     const syncFromHash = () => {
       const hash = window.location.hash.toLowerCase();
-
       if (hash.includes("search")) {
         setActiveUserMonitor(null);
         setActiveTab("search");
-        setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
+        if (viewMode === "arbitrage") {
+          setViewMode("table");
+        }
       } else if (hash.includes("arbitrage")) {
         setActiveUserMonitor(null);
-        setActiveTab("arbitrage");
+        setActiveTab("filter");
         setViewMode("arbitrage");
       } else if (hash.includes("monitors")) {
         setActiveUserMonitor(null);
         setActiveTab("my_monitors");
       } else if (hash.startsWith("#/monitor/")) {
         const monitorId = hash.replace("#/monitor/", "").split("?")[0];
-        setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
         if (activeUserMonitorRef.current?.id.toLowerCase() === monitorId.toLowerCase()) {
           setActiveTab("filter");
           return;
@@ -401,7 +393,6 @@ export const App: React.FC = () => {
         if (!isAdmin) {
           window.location.hash = "#/search";
           setActiveTab("search");
-          setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
           return;
         }
         const rawId = hash.replace("#/radar/", "").replace("#/filter/", "").split("?")[0];
@@ -414,11 +405,9 @@ export const App: React.FC = () => {
           }
         }
         setActiveTab("filter");
-        setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
       } else {
         if (!isAdmin) {
           setActiveTab("search");
-          setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
         }
       }
 
@@ -432,7 +421,7 @@ export const App: React.FC = () => {
     syncFromHash();
     window.addEventListener("hashchange", syncFromHash);
     return () => window.removeEventListener("hashchange", syncFromHash);
-  }, [isAdmin, getDefaultResultsViewMode]);
+  }, [isAdmin]);
 
   useEffect(() => {
     const hash = window.location.hash.toLowerCase();
@@ -452,7 +441,7 @@ export const App: React.FC = () => {
     const hash = window.location.hash;
     if (isAdmin) {
       const hasExplicitFilter = hash.startsWith("#/radar/") || hash.startsWith("#/filter/") || hash.startsWith("#/monitor/");
-      if (!hasExplicitFilter && !hash.startsWith("#/search") && !hash.startsWith("#/monitors") && !hash.startsWith("#/arbitrage")) {
+      if (!hasExplicitFilter && !hash.startsWith("#/search") && !hash.startsWith("#/monitors")) {
         loadFilterResults("turkey_7_10");
       }
     } else {
@@ -603,7 +592,6 @@ export const App: React.FC = () => {
     setActiveUserMonitor(null);
     setActiveFilterId(filterId);
     setActiveTab("filter");
-    setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
     setDashboardLastUpdated(null);
     setTableFilters(INITIAL_FILTERS);
     loadFilterResults(filterId);
@@ -615,7 +603,6 @@ export const App: React.FC = () => {
   const handleOpenMonitorDashboard = (monitor: UserMonitor) => {
     setActiveUserMonitor(monitor);
     setActiveTab("filter");
-    setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
     setTableFilters(INITIAL_FILTERS);
     setDashboardLastUpdated(monitor.last_checked_at || monitor.created_at || null);
     window.location.hash = `#/monitor/${monitor.id}`;
@@ -1188,308 +1175,251 @@ export const App: React.FC = () => {
         }}
       />
 
-      {/* Sticky Top Navbar + Secondary Mode Bar (<1024px) */}
-      <div className="sticky top-0 z-30 shadow-md">
-        <header className="bg-slate-900 text-white py-2.5 sm:py-3 px-3 sm:px-6 border-b border-slate-800">
-          <div className="max-w-[1880px] mx-auto flex items-center justify-between gap-2 min-w-0">
-            <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1">
-              <button
-                id="sidebarToggle"
-                type="button"
-                onClick={() => setIsSidebarOpen(!isSidebarOpen)}
-                className="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors border border-slate-700 shrink-0 cursor-pointer"
-                title="Открыть меню фильтров"
-              >
-                <Menu className="w-5 h-5" />
-              </button>
+      {/* Top Navbar */}
+      <header className="bg-slate-900 text-white py-3 px-4 sm:px-6 border-b border-slate-800 sticky top-0 z-30 shadow-md">
+        <div className="max-w-[1880px] mx-auto flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <button
+              id="sidebarToggle"
+              type="button"
+              onClick={() => setIsSidebarOpen(!isSidebarOpen)}
+              className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors border border-slate-700"
+              title="Открыть меню фильтров"
+            >
+              <Menu className="w-5 h-5" />
+            </button>
 
-              {activeTab === "search" ? (
-                <div className="flex items-center gap-2 sm:gap-3 min-w-0 flex-1">
-                  <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-sky-500 flex items-center justify-center font-extrabold text-white shadow-md shadow-blue-500/20 text-base shrink-0">
-                    🔍
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="text-xs sm:text-sm font-black tracking-tight flex items-center gap-2 min-w-0">
-                      <span className="bg-gradient-to-r from-blue-400 via-indigo-300 to-sky-300 bg-clip-text text-transparent truncate">
-                        TRAVEL SEARCH
-                      </span>
-                      <span className="hidden sm:inline-flex text-[9px] font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 px-1.5 py-0.5 rounded-full items-center gap-1 shrink-0">
-                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                        LIVE META ENGINE
-                      </span>
-                    </div>
-                    <p className="hidden sm:flex text-[10px] text-slate-400 items-center gap-2 truncate">
-                      <span>Поиск туров по всем странам и датам</span>
-                      <span className="text-slate-600">•</span>
-                      <span className="text-slate-300">Neon DB (2.12M цен) + Fly.pl Live</span>
-                    </p>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => navigateToTab("filter")}
-                    className="hidden xl:inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-semibold bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700/80 transition-all ml-2 shrink-0"
-                    title="Вернуться к мониторингу 30 фильтров"
-                  >
-                    <span>← К радару мониторинга</span>
-                  </button>
+            {activeTab === "search" ? (
+              <div className="flex items-center gap-3">
+                <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 via-indigo-600 to-sky-500 flex items-center justify-center font-extrabold text-white shadow-md shadow-blue-500/20 text-base">
+                  🔍
                 </div>
-              ) : (
-                <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
-                  <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center font-extrabold text-white shadow-md shadow-blue-500/20 shrink-0">
-                    {activeUserMonitor ? "📡" : "✈️"}
-                  </div>
-                  <div className="min-w-0 flex-1">
-                    <div className="text-xs sm:text-sm font-black tracking-tight flex items-center gap-2 min-w-0">
-                      <span className="truncate">TRAVEL MONITOR</span>
-                      <span className="hidden sm:inline-flex text-[9px] font-bold bg-blue-500/20 text-blue-400 border border-blue-500/30 px-1.5 py-0.5 rounded-full shrink-0">
-                        {activeUserMonitor ? "📡 МОЙ РАДАР" : "v2.0 DUAL-ENGINE"}
-                      </span>
-                    </div>
-                    <p className="hidden sm:block text-[10px] text-slate-400 truncate max-w-sm sm:max-w-md">
-                      {dashboardTitle}
-                    </p>
-                  </div>
-                  {activeUserMonitor && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        if (activeUserMonitor?.filter_params) {
-                          handleSearch({
-                            ...(activeUserMonitor.filter_params as unknown as SearchRequest),
-                            filter_id: `monitor_${activeUserMonitor.id}`,
-                            force_live_refresh: true,
-                          });
-                        }
-                      }}
-                      className="hidden md:inline-flex ml-2 px-2.5 py-1 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 font-bold text-xs border border-sky-500/30 transition-colors items-center gap-1 cursor-pointer shrink-0"
-                      title="Обновить замер цен с Fly.pl"
-                    >
-                      <RefreshCw className={`w-3 h-3 ${isLoading ? "animate-spin" : ""}`} />
-                      <span>Обновить ⚡</span>
-                    </button>
-                  )}
-                </div>
-              )}
-            </div>
-
-            <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
-              <div className="hidden lg:flex items-center gap-1 bg-slate-800/90 p-1 rounded-2xl border border-slate-700">
-                {isAdmin && (
-                  <button
-                    type="button"
-                    data-testid="admin-radar-nav-btn"
-                    onClick={() => {
-                      navigateToTab("filter");
-                      handleViewModeChange("table");
-                    }}
-                    className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeTab === "filter" && viewMode !== "arbitrage"
-                      ? "bg-amber-500 text-slate-950 shadow-sm"
-                      : "text-amber-400 hover:text-white hover:bg-slate-700/50"
-                      }`}
-                  >
-                    <Radio className="w-3.5 h-3.5" />
-                    <span>👑 Радары админа</span>
-                  </button>
-                )}
-
-                <button
-                  type="button"
-                  onClick={() => navigateToTab("search")}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeTab === "search"
-                    ? "bg-blue-600 text-white shadow-sm"
-                    : "text-slate-300 hover:text-white hover:bg-slate-700/50"
-                    }`}
-                >
-                  <span>🔍 Интерактивный поиск</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => navigateToTab("my_monitors")}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeTab === "my_monitors"
-                    ? "bg-blue-600 text-white shadow-sm"
-                    : "text-slate-300 hover:text-white hover:bg-slate-700/50"
-                    }`}
-                >
-                  <span>📡 Мои мониторинги</span>
-                  {userMonitors.length > 0 && (
-                    <span className="px-1.5 py-0.2 rounded-full bg-sky-500/30 text-sky-300 text-[10px] font-black">
-                      {userMonitors.length}
+                <div>
+                  <div className="text-sm font-black tracking-tight flex items-center gap-2">
+                    <span className="bg-gradient-to-r from-blue-400 via-indigo-300 to-sky-300 bg-clip-text text-transparent">
+                      TRAVEL SEARCH
                     </span>
-                  )}
+                    <span className="text-[9px] font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 px-1.5 py-0.5 rounded-full flex items-center gap-1">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                      LIVE META ENGINE
+                    </span>
+                  </div>
+                  <p className="text-[10px] text-slate-400 flex items-center gap-2">
+                    <span>Поиск туров по всем странам и датам</span>
+                    <span className="text-slate-600">•</span>
+                    <span className="text-slate-300">Neon DB (2.12M цен) + Fly.pl Live</span>
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => navigateToTab("filter")}
+                  className="hidden xl:inline-flex items-center gap-1.5 px-3 py-1 rounded-xl text-xs font-semibold bg-slate-800/80 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700/80 transition-all ml-2"
+                  title="Вернуться к мониторингу 30 фильтров"
+                >
+                  <span>← К радару мониторинга</span>
                 </button>
               </div>
+            ) : (
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center font-extrabold text-white shadow-md shadow-blue-500/20">
+                  {activeUserMonitor ? "📡" : "✈️"}
+                </div>
+                <div>
+                  <div className="text-sm font-black tracking-tight flex items-center gap-2">
+                    <span>TRAVEL MONITOR</span>
+                    <span className="text-[9px] font-bold bg-blue-500/20 text-blue-400 border border-blue-500/30 px-1.5 py-0.5 rounded-full">
+                      {activeUserMonitor ? "📡 МОЙ РАДАР" : "v2.0 DUAL-ENGINE"}
+                    </span>
+                  </div>
+                  <p className="text-[10px] text-slate-400 truncate max-w-sm sm:max-w-md">
+                    {dashboardTitle}
+                  </p>
+                </div>
+                {activeUserMonitor && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (activeUserMonitor?.filter_params) {
+                        handleSearch({
+                          ...(activeUserMonitor.filter_params as unknown as SearchRequest),
+                          filter_id: `monitor_${activeUserMonitor.id}`,
+                          force_live_refresh: true,
+                        });
+                      }
+                    }}
+                    className="ml-2 px-2.5 py-1 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 font-bold text-xs border border-sky-500/30 transition-colors flex items-center gap-1 cursor-pointer"
+                    title="Обновить замер цен с Fly.pl"
+                  >
+                    <RefreshCw className={`w-3 h-3 ${isLoading ? "animate-spin" : ""}`} />
+                    <span>Обновить ⚡</span>
+                  </button>
+                )}
+              </div>
+            )}
+          </div>
+
+          <div className="flex items-center gap-3">
+            <div className="hidden md:flex items-center gap-1 bg-slate-800/90 p-1 rounded-2xl border border-slate-700">
+              {isAdmin && (
+                <button
+                  type="button"
+                  data-testid="admin-radar-nav-btn"
+                  onClick={() => {
+                    navigateToTab("filter");
+                    setViewMode("table");
+                  }}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeTab === "filter" && viewMode !== "arbitrage"
+                    ? "bg-amber-500 text-slate-950 shadow-sm"
+                    : "text-amber-400 hover:text-white hover:bg-slate-700/50"
+                    }`}
+                >
+                  <Radio className="w-3.5 h-3.5" />
+                  <span>👑 Радары админа</span>
+                </button>
+              )}
 
               <button
                 type="button"
-                onClick={() => setIsWatchlistOpen(true)}
-                className="relative inline-flex items-center justify-center gap-1.5 sm:gap-2 min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-all border border-slate-700 shrink-0 cursor-pointer"
-                title="Watchlist / Избранное"
+                onClick={() => navigateToTab("search")}
+                className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeTab === "search"
+                  ? "bg-blue-600 text-white shadow-sm"
+                  : "text-slate-300 hover:text-white hover:bg-slate-700/50"
+                  }`}
               >
-                <Bell className="w-4 h-4 text-amber-400 fill-current shrink-0" />
-                <span className="hidden sm:inline">Watchlist</span>
-                {watchlistItems.length > 0 && (
-                  <span className="w-5 h-5 rounded-full bg-amber-500 text-white text-[10px] font-bold flex items-center justify-center shrink-0">
-                    {watchlistItems.length}
+                <span>🔍 Интерактивный поиск</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => navigateToTab("my_monitors")}
+                className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeTab === "my_monitors"
+                  ? "bg-blue-600 text-white shadow-sm"
+                  : "text-slate-300 hover:text-white hover:bg-slate-700/50"
+                  }`}
+              >
+                <span>📡 Мои мониторинги</span>
+                {userMonitors.length > 0 && (
+                  <span className="px-1.5 py-0.2 rounded-full bg-sky-500/30 text-sky-300 text-[10px] font-black">
+                    {userMonitors.length}
                   </span>
                 )}
               </button>
-
-              {/* Admin Onboarding CTA only for system owner if not yet admin or if no admin exists */}
-              {currentUser && !isAdmin && (!adminStatus.has_admin || currentUser.email.toLowerCase() === "jancker2a@gmail.com") && (
-                <button
-                  type="button"
-                  data-testid="claim-admin-btn"
-                  onClick={handleClaimAdmin}
-                  className="min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs shadow-sm transition-all cursor-pointer animate-pulse shrink-0"
-                  title="Назначить свой аккаунт Администратором системы"
-                >
-                  <Crown className="w-3.5 h-3.5 text-slate-950 shrink-0" />
-                  <span className="hidden sm:inline">👑 Назначить меня админом</span>
-                </button>
-              )}
-
-              {/* User Profile / Auth Button */}
-              {currentUser ? (
-                <div className="flex items-center gap-1 sm:gap-1.5 pl-1.5 sm:pl-2 border-l border-slate-700 shrink-0">
-                  <button
-                    type="button"
-                    data-testid="user-profile-btn"
-                    onClick={() => setIsUserSettingsOpen(true)}
-                    className="min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 flex items-center justify-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold transition-colors cursor-pointer shrink-0"
-                    title="Мой профиль и настройки Telegram"
-                  >
-                    <UserIcon className="w-3.5 h-3.5 text-blue-400 shrink-0" />
-                    <span className="max-w-[110px] truncate hidden sm:inline">
-                      {currentUser.full_name || currentUser.email.split("@")[0]}
-                    </span>
-                    {isAdmin && (
-                      <span className="text-[10px] bg-amber-500/20 text-amber-300 px-1 py-0.2 rounded border border-amber-500/30 font-black shrink-0">
-                        👑
-                      </span>
-                    )}
-                  </button>
-                  <button
-                    type="button"
-                    data-testid="user-settings-btn"
-                    onClick={() => setIsUserSettingsOpen(true)}
-                    className="hidden sm:inline-flex p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-colors cursor-pointer shrink-0"
-                    title="Настройки профиля и Telegram"
-                  >
-                    <Settings className="w-3.5 h-3.5" />
-                  </button>
-                  <button
-                    type="button"
-                    data-testid="logout-btn"
-                    onClick={async () => {
-                      await logoutUser();
-                      setCurrentUser(null);
-                      setUserMonitors([]);
-                    }}
-                    className="min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 flex items-center justify-center p-2 rounded-xl bg-slate-800 hover:bg-rose-950/60 text-slate-400 hover:text-rose-400 border border-slate-700 transition-colors cursor-pointer shrink-0"
-                    title="Выйти из аккаунта"
-                  >
-                    <LogOut className="w-3.5 h-3.5" />
-                  </button>
-                </div>
-              ) : (
-                <button
-                  type="button"
-                  data-testid="login-nav-btn"
-                  onClick={() => {
-                    setAuthModalReason(null);
-                    setIsAuthModalOpen(true);
-                  }}
-                  className="min-h-[44px] sm:min-h-0 flex items-center gap-1.5 px-3 sm:px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shadow-sm transition-all cursor-pointer shrink-0"
-                >
-                  <UserIcon className="w-3.5 h-3.5 shrink-0" />
-                  <span>Войти</span>
-                </button>
-              )}
             </div>
-          </div>
-        </header>
-
-        {/* Secondary Sticky Mode-Tab Bar for Mobile & Tablet (<1024px) */}
-        <nav
-          aria-label="Переключение разделов"
-          className="lg:hidden bg-slate-900/95 backdrop-blur-md border-b border-slate-800 px-3 sm:px-6 py-1.5"
-        >
-          <div className="max-w-[1880px] mx-auto flex items-center gap-1.5 overflow-x-auto scrollbar-none">
-            {isAdmin && (
-              <button
-                type="button"
-                onClick={() => {
-                  navigateToTab("filter");
-                  handleViewModeChange(getDefaultResultsViewMode());
-                }}
-                className={`min-h-[44px] px-3 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer ${
-                  activeTab === "filter" && viewMode !== "arbitrage"
-                    ? "bg-amber-500 text-slate-950 shadow-sm"
-                    : "text-amber-400 hover:text-white bg-slate-800/70"
-                }`}
-              >
-                <Radio className="w-3.5 h-3.5 shrink-0" />
-                <span>👑 Радары админа</span>
-              </button>
-            )}
 
             <button
-              type="button"
-              onClick={() => navigateToTab("search")}
-              className={`min-h-[44px] px-3 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer ${
-                activeTab === "search"
-                  ? "bg-blue-600 text-white shadow-sm"
-                  : "text-slate-300 hover:text-white bg-slate-800/70"
-              }`}
+              onClick={() => setIsWatchlistOpen(true)}
+              className="relative inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-white transition-all border border-slate-700"
             >
-              <span>🔍 Интерактивный поиск</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => navigateToTab("my_monitors")}
-              className={`min-h-[44px] px-3 py-2 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 whitespace-nowrap shrink-0 cursor-pointer ${
-                activeTab === "my_monitors"
-                  ? "bg-blue-600 text-white shadow-sm"
-                  : "text-slate-300 hover:text-white bg-slate-800/70"
-              }`}
-            >
-              <span>📡 Мои мониторинги</span>
-              {userMonitors.length > 0 && (
-                <span className="px-1.5 py-0.2 rounded-full bg-sky-500/30 text-sky-300 text-[10px] font-black">
-                  {userMonitors.length}
+              <Bell className="w-4 h-4 text-amber-400 fill-current" />
+              <span className="hidden sm:inline">Watchlist</span>
+              {watchlistItems.length > 0 && (
+                <span className="w-5 h-5 rounded-full bg-amber-500 text-white text-[10px] font-bold flex items-center justify-center">
+                  {watchlistItems.length}
                 </span>
               )}
             </button>
+
+            {/* Admin Onboarding CTA only for system owner if not yet admin or if no admin exists */}
+            {currentUser && !isAdmin && (!adminStatus.has_admin || currentUser.email.toLowerCase() === "jancker2a@gmail.com") && (
+              <button
+                type="button"
+                data-testid="claim-admin-btn"
+                onClick={handleClaimAdmin}
+                className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs shadow-sm transition-all cursor-pointer animate-pulse"
+                title="Назначить свой аккаунт Администратором системы"
+              >
+                <Crown className="w-3.5 h-3.5 text-slate-950" />
+                <span className="hidden sm:inline">👑 Назначить меня админом</span>
+              </button>
+            )}
+
+            {/* User Profile / Auth Button */}
+            {currentUser ? (
+              <div className="flex items-center gap-1.5 pl-2 border-l border-slate-700">
+                <button
+                  type="button"
+                  data-testid="user-profile-btn"
+                  onClick={() => setIsUserSettingsOpen(true)}
+                  className="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold transition-colors cursor-pointer"
+                  title="Мой профиль и настройки Telegram"
+                >
+                  <UserIcon className="w-3.5 h-3.5 text-blue-400" />
+                  <span className="max-w-[110px] truncate hidden sm:inline">
+                    {currentUser.full_name || currentUser.email.split("@")[0]}
+                  </span>
+                  {isAdmin && (
+                    <span className="text-[10px] bg-amber-500/20 text-amber-300 px-1 py-0.2 rounded border border-amber-500/30 font-black">
+                      👑
+                    </span>
+                  )}
+                </button>
+                <button
+                  type="button"
+                  data-testid="user-settings-btn"
+                  onClick={() => setIsUserSettingsOpen(true)}
+                  className="p-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition-colors cursor-pointer"
+                  title="Настройки профиля и Telegram"
+                >
+                  <Settings className="w-3.5 h-3.5" />
+                </button>
+                <button
+                  type="button"
+                  data-testid="logout-btn"
+                  onClick={async () => {
+                    await logoutUser();
+                    setCurrentUser(null);
+                    setUserMonitors([]);
+                  }}
+                  className="p-2 rounded-xl bg-slate-800 hover:bg-rose-950/60 text-slate-400 hover:text-rose-400 border border-slate-700 transition-colors cursor-pointer"
+                  title="Выйти из аккаунта"
+                >
+                  <LogOut className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            ) : (
+              <button
+                type="button"
+                data-testid="login-nav-btn"
+                onClick={() => {
+                  setAuthModalReason(null);
+                  setIsAuthModalOpen(true);
+                }}
+                className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shadow-sm transition-all cursor-pointer"
+              >
+                <UserIcon className="w-3.5 h-3.5" />
+                <span>Войти</span>
+              </button>
+            )}
           </div>
-        </nav>
-      </div>
+        </div>
+      </header>
 
       {/* Main Container */}
       <main className="max-w-[1880px] mx-auto px-4 sm:px-6 lg:px-8 py-5 flex-1 w-full space-y-6">
         {/* If in My Monitors Tab */}
         {activeTab === "my_monitors" ? (
-          <UserMonitorsView
-            currentUser={currentUser}
-            monitors={userMonitors}
-            isLoading={isLoadingMonitors}
-            onRefresh={loadUserMonitors}
-            onOpenCreateModal={() => {
-              if (!currentUser) {
-                setAuthModalReason("🔒 Для создания персонального мониторинга цен и получения уведомлений необходимо войти или зарегистрироваться.");
+          <Suspense fallback={<LoadingSpinner variant="overlay" size="lg" label="Загрузка мониторингов..." />}>
+            <UserMonitorsView
+              currentUser={currentUser}
+              monitors={userMonitors}
+              isLoading={isLoadingMonitors}
+              onRefresh={loadUserMonitors}
+              onOpenCreateModal={() => {
+                if (!currentUser) {
+                  setAuthModalReason("🔒 Для создания персонального мониторинга цен и получения уведомлений необходимо войти или зарегистрироваться.");
+                  setIsAuthModalOpen(true);
+                  return;
+                }
+                setIsCreateMonitorOpen(true);
+              }}
+              onRequestAuth={() => {
+                setAuthModalReason("🔒 Войдите или зарегистрируйтесь, чтобы создать свой мониторинг поиска или тура.");
                 setIsAuthModalOpen(true);
-                return;
-              }
-              setIsCreateMonitorOpen(true);
-            }}
-            onRequestAuth={() => {
-              setAuthModalReason("🔒 Войдите или зарегистрируйтесь, чтобы создать свой мониторинг поиска или тура.");
-              setIsAuthModalOpen(true);
-            }}
-            onOpenDashboard={handleOpenMonitorDashboard}
-            onConfigureAlerts={(m) => handleOpenMonitorAlerts(m.id, m.title)}
-          />
+              }}
+              onOpenDashboard={handleOpenMonitorDashboard}
+              onConfigureAlerts={(m) => handleOpenMonitorAlerts(m.id, m.title)}
+            />
+          </Suspense>
         ) : (
           <>
             {/* If in Search Tab */}
@@ -1513,37 +1443,6 @@ export const App: React.FC = () => {
             {/* Filter dashboard headers & folds: in BOTH canonical radars and user monitors */}
             {activeTab === "filter" && (
               <>
-                {/* Mobile (<768px) Monitor Refresh Action moved out of cramped header */}
-                {activeUserMonitor && (
-                  <div className="md:hidden flex items-center justify-between gap-2 bg-slate-900 text-white px-3.5 py-2.5 rounded-2xl border border-slate-800 shadow-sm">
-                    <div className="min-w-0 flex-1">
-                      <div className="text-[10px] font-bold text-sky-300 uppercase tracking-wider">
-                        📡 Мой радар
-                      </div>
-                      <div className="text-xs font-extrabold truncate">
-                        {activeUserMonitor.title}
-                      </div>
-                    </div>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        if (activeUserMonitor?.filter_params) {
-                          handleSearch({
-                            ...(activeUserMonitor.filter_params as unknown as SearchRequest),
-                            filter_id: `monitor_${activeUserMonitor.id}`,
-                            force_live_refresh: true,
-                          });
-                        }
-                      }}
-                      className="min-h-[44px] px-3 py-2 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 text-sky-200 font-bold text-xs border border-sky-500/30 transition-colors flex items-center gap-1.5 cursor-pointer shrink-0"
-                      title="Обновить замер цен с Fly.pl"
-                    >
-                      <RefreshCw className={`w-3.5 h-3.5 ${isLoading ? "animate-spin" : ""}`} />
-                      <span>Обновить ⚡</span>
-                    </button>
-                  </div>
-                )}
-
                 {/* 1. Hero Terminal Banner with Metadata Chips & 4 White KPI Cards */}
                 <HeroTerminal
                   title={dashboardTitle}
@@ -1570,7 +1469,8 @@ export const App: React.FC = () => {
                 />
 
                 {/* 4. Second Fold: 📊 Расширенная аналитика и тренды рынка */}
-                <AnalyticsFold
+                <Suspense fallback={null}>
+                  <AnalyticsFold
                   hotels={results}
                   topDrops={topDrops}
                   airportStats={airportStats}
@@ -1597,28 +1497,22 @@ export const App: React.FC = () => {
                     }
                   }}
                 />
+                </Suspense>
               </>
             )}
 
             {/* 5. Universal Toolbar: Вид (Карточки / Таблица / Арбитраж) + Фильтры */}
             <UniversalTableFilters
               viewMode={viewMode}
-              onViewModeChange={handleViewModeChange}
+              onViewModeChange={setViewMode}
               filters={tableFilters}
               onFilterChange={setTableFilters}
               onClear={() => setTableFilters(INITIAL_FILTERS)}
               regions={availableRegions}
               airports={availableAirports}
               arbitrageCount={activeTab === "filter" ? arbitrageCount : 0}
-              showArbitrageTab={activeTab === "filter" || viewMode === "arbitrage"}
+              showArbitrageTab={activeTab === "filter"}
               onOpenMonitorAlerts={activeTab === "filter" ? () => handleOpenMonitorAlerts() : undefined}
-              sortField={sortField}
-              sortAsc={sortAsc}
-              onSortChange={(field, asc) => {
-                setSortField(field);
-                setSortAsc(asc);
-              }}
-              isLastMinute={isCurrentLastMinute}
               onSaveSearchAsMonitor={
                 activeTab === "search"
                   ? () => {
@@ -1637,14 +1531,16 @@ export const App: React.FC = () => {
 
             {/* 6. Mode Switch Views */}
             {viewMode === "arbitrage" ? (
-              <GermanArbitrageView
-                filterId={activeTab === "filter" ? dashboardArbitrageScope.filterId : undefined}
-                country={activeTab === "filter" ? dashboardArbitrageScope.country : undefined}
-                filterTitle={activeTab === "filter" ? dashboardArbitrageScope.title : undefined}
-                onOpenPassport={(id) => setActiveHotelPassport(id)}
-                onToggleWatchlist={handleToggleArbitrageWatchlist}
-                watchedCohortHashes={watchedCohortHashes}
-              />
+              <Suspense fallback={<LoadingSpinner variant="overlay" size="lg" label="Загрузка DE-арбитража..." />}>
+                <GermanArbitrageView
+                  filterId={activeTab === "filter" ? dashboardArbitrageScope.filterId : undefined}
+                  country={activeTab === "filter" ? dashboardArbitrageScope.country : undefined}
+                  filterTitle={activeTab === "filter" ? dashboardArbitrageScope.title : undefined}
+                  onOpenPassport={(id) => setActiveHotelPassport(id)}
+                  onToggleWatchlist={handleToggleArbitrageWatchlist}
+                  watchedCohortHashes={watchedCohortHashes}
+                />
+              </Suspense>
             ) : viewMode === "table" ? (
               <HotelTableView
                 hotels={filteredHotels}
@@ -1662,12 +1558,10 @@ export const App: React.FC = () => {
             ) : (
               <div className="space-y-4 relative" id="cardsSection">
                 {/* Cards Section Header */}
-                <div className="flex items-center justify-between gap-2 flex-wrap">
+                <div className="flex items-center justify-between">
                   <h3 className="text-base font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
                     <span>🏨</span>
-                    <span>
-                      Все отели<span className="hidden md:inline"> • клик по карточке откроет паспорт справа</span>
-                    </span>
+                    <span>Все отели • клик по карточке откроет паспорт справа</span>
                   </h3>
                   <span className="text-sm text-slate-500 font-semibold">
                     Показано <b className="text-slate-900 font-black">{filteredHotels.length}</b>
@@ -1675,8 +1569,50 @@ export const App: React.FC = () => {
                   </span>
                 </div>
 
-                {/* Deal Score Legend: collapsible on <640px, expanded on >=640px */}
-                <DealScoreLegend isLastMinute={isCurrentLastMinute} />
+                {/* Deal Score Legend */}
+                <div className="deal-legend bg-slate-50 border border-slate-200/90 rounded-2xl p-3.5 text-xs text-slate-700 leading-relaxed shadow-2xs">
+                  <strong className="text-slate-900 font-bold">{isCurrentLastMinute ? "Статусы горящих туров:" : "Как читать Deal Score:"}</strong>{" "}
+                  {isCurrentLastMinute ? (
+                    <>
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200">
+                        🔥 БРАТЬ (СБРОС)
+                      </span>{" "}
+                      = реальный сброс цены перед вылетом (дисконт от сезонной нормы),{" "}
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-slate-700 bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200">
+                        ⚖️ БЕЗ СКИДКИ
+                      </span>{" "}
+                      = стандартная цена сезона (срочной скидки нет),{" "}
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-rose-700 bg-rose-50 px-1.5 py-0.5 rounded border border-rose-200">
+                        ⚠️ НАЦЕНКА
+                      </span>{" "}
+                      = горящий тур дороже обычного регулярного тарифа.{" "}
+                      В колонке <b>ДО ВЫЛЕТА</b> показана срочность: ⚡ Сегодня, ⚡ Завтра, ⚡ 2–4 дн.
+                    </>
+                  ) : (
+                    <>
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-amber-700 bg-amber-50 px-1.5 py-0.5 rounded border border-amber-200">
+                        🔥 Hot
+                      </span>{" "}
+                      = очень сильная возможность,{" "}
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200">
+                        ✅ Good
+                      </span>{" "}
+                      = хороший момент,{" "}
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-slate-700 bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200">
+                        ↔ Normal
+                      </span>{" "}
+                      = обычный уровень (~50),{" "}
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-red-700 bg-red-50 px-1.5 py-0.5 rounded border border-red-200">
+                        📈 Bad
+                      </span>{" "}
+                      = подорожало за 48ч и vs средней,{" "}
+                      <span className="inline-flex items-center gap-0.5 font-extrabold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded border border-blue-200">
+                        ⏳ Warm-up
+                      </span>{" "}
+                      = пока мало истории. Confidence: Low / Medium / High — степень надежности оценки. TripAdvisor слегка сдвигает Deal Score; без отзывов влияние минимально.
+                    </>
+                  )}
+                </div>
 
                 {isLoading && filteredHotels.length === 0 ? (
                   <LoadingSpinner
@@ -1713,51 +1649,52 @@ export const App: React.FC = () => {
               </div>
             )}
 
-                {/* Load More Button for Interactive Search */}
-                {activeTab === "search" && (hasMore || (totalFound > 0 && results.length < totalFound)) && (
-                  <div className="flex flex-col items-center justify-center py-6 gap-2">
-                    <button
-                      type="button"
-                      onClick={handleLoadMore}
-                      disabled={isLoadingMore}
-                      className="inline-flex items-center gap-2.5 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-bold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer"
-                    >
-                      {isLoadingMore ? (
-                        <>
-                          <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
-                          <span>Подгружаем следующие предложения с Fly.pl...</span>
-                        </>
-                      ) : (
-                        <>
-                          <span>🔄 Загрузить ещё предложения</span>
-                          <span className="bg-blue-700 px-2.5 py-0.5 rounded-full text-xs font-black">
-                            +{Math.min(100, Math.max(1, totalFound - results.length))}
-                          </span>
-                        </>
-                      )}
-                    </button>
-                    <span className="text-xs text-slate-500 font-medium">
-                      Показано {results.length} из {totalFound} найденных отелей
-                    </span>
-                  </div>
-                )}
-              </>
+            {/* Load More Button for Interactive Search */}
+            {activeTab === "search" && (hasMore || (totalFound > 0 && results.length < totalFound)) && (
+              <div className="flex flex-col items-center justify-center py-6 gap-2">
+                <button
+                  type="button"
+                  onClick={handleLoadMore}
+                  disabled={isLoadingMore}
+                  className="inline-flex items-center gap-2.5 px-6 py-3 rounded-2xl bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white font-bold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer"
+                >
+                  {isLoadingMore ? (
+                    <>
+                      <div className="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin" />
+                      <span>Подгружаем следующие предложения с Fly.pl...</span>
+                    </>
+                  ) : (
+                    <>
+                      <span>🔄 Загрузить ещё предложения</span>
+                      <span className="bg-blue-700 px-2.5 py-0.5 rounded-full text-xs font-black">
+                        +{Math.min(100, Math.max(1, totalFound - results.length))}
+                      </span>
+                    </>
+                  )}
+                </button>
+                <span className="text-xs text-slate-500 font-medium">
+                  Показано {results.length} из {totalFound} найденных отелей
+                </span>
+              </div>
             )}
-          </main>
+          </>
+        )}
+      </main>
 
-        {/* 7. Hotel AI Passport Drawer (Slides out from RIGHT) */}
-        {(() => {
-          const activePassportHotel = results.find(
-            (h) =>
-              h.hotel_id === activeHotelPassport ||
-              (activeHotelPassport &&
-                h.hotel_name.trim().toLowerCase() === activeHotelPassport.trim().toLowerCase())
-          ) || null;
-          const isPassportWatched = activePassportHotel
-            ? watchedCohortHashes.has(activePassportHotel.current_offer.cohort_hash)
-            : false;
+      {/* 7. Hotel AI Passport Drawer (Slides out from RIGHT) */}
+      {(() => {
+        const activePassportHotel = results.find(
+          (h) =>
+            h.hotel_id === activeHotelPassport ||
+            (activeHotelPassport &&
+              h.hotel_name.trim().toLowerCase() === activeHotelPassport.trim().toLowerCase())
+        ) || null;
+        const isPassportWatched = activePassportHotel
+          ? watchedCohortHashes.has(activePassportHotel.current_offer.cohort_hash)
+          : false;
 
-          return (
+        return activeHotelPassport ? (
+          <Suspense fallback={null}>
             <HotelPassportDrawer
               hotelId={activeHotelPassport}
               filterId={
@@ -1789,44 +1726,52 @@ export const App: React.FC = () => {
               onSwitchFilter={(newFilterId) => handleSelectFilter(newFilterId)}
               onClose={() => setActiveHotelPassport(null)}
             />
-          );
-        })()}
+          </Suspense>
+        ) : null;
+      })()}
 
-        {/* Watchlist Drawer */}
-        <WatchlistDrawer
-          isOpen={isWatchlistOpen}
-          onClose={() => setIsWatchlistOpen(false)}
-          items={watchlistItems}
-          onDeleteItem={handleDeleteWatchlist}
-          onUpdateItem={handleUpdateWatchlistItem}
-          onOpenPassport={(hotelId) => {
-            setIsWatchlistOpen(false);
-            setActiveHotelPassport(hotelId);
-          }}
-          currentUser={currentUser}
-          onOpenUserSettings={() => {
-            setIsWatchlistOpen(false);
-            if (currentUser) {
-              setIsUserSettingsOpen(true);
-            } else {
-              setAuthModalReason("Для настройки Telegram-уведомлений выполните вход в аккаунт.");
-              setIsAuthModalOpen(true);
-            }
-          }}
-        />
+      {/* Watchlist Drawer */}
+      {isWatchlistOpen && (
+        <Suspense fallback={null}>
+          <WatchlistDrawer
+            isOpen={isWatchlistOpen}
+            onClose={() => setIsWatchlistOpen(false)}
+            items={watchlistItems}
+            onDeleteItem={handleDeleteWatchlist}
+            onUpdateItem={handleUpdateWatchlistItem}
+            onOpenPassport={(hotelId) => {
+              setIsWatchlistOpen(false);
+              setActiveHotelPassport(hotelId);
+            }}
+            currentUser={currentUser}
+            onOpenUserSettings={() => {
+              setIsWatchlistOpen(false);
+              if (currentUser) {
+                setIsUserSettingsOpen(true);
+              } else {
+                setAuthModalReason("Для настройки Telegram-уведомлений выполните вход в аккаунт.");
+                setIsAuthModalOpen(true);
+              }
+            }}
+          />
+        </Suspense>
+      )}
 
-        {/* User Profile & Telegram Settings Modal */}
-        {currentUser && (
+      {/* User Profile & Telegram Settings Modal */}
+      {currentUser && isUserSettingsOpen && (
+        <Suspense fallback={null}>
           <UserSettingsModal
             isOpen={isUserSettingsOpen}
             onClose={() => setIsUserSettingsOpen(false)}
             currentUser={currentUser}
             onUserUpdated={(updated) => setCurrentUser(updated)}
           />
-        )}
+        </Suspense>
+      )}
 
-        {/* Monitor Alert Settings Modal */}
-        {activeAlertMonitor && (
+      {/* Monitor Alert Settings Modal */}
+      {activeAlertMonitor && isMonitorAlertsOpen && (
+        <Suspense fallback={null}>
           <MonitorAlertsModal
             isOpen={isMonitorAlertsOpen}
             onClose={() => setIsMonitorAlertsOpen(false)}
@@ -1839,42 +1784,51 @@ export const App: React.FC = () => {
               setIsAuthModalOpen(true);
             }}
           />
-        )}
+        </Suspense>
+      )}
 
-        {/* Auth Modal */}
-        <AuthModal
-          isOpen={isAuthModalOpen}
-          onClose={() => {
-            setIsAuthModalOpen(false);
-            setAuthModalReason(null);
-          }}
-          reasonMessage={authModalReason}
-          hasAdmin={adminStatus.has_admin}
-          onAuthSuccess={(u) => {
-            setCurrentUser(u);
-            if (u.role === "ADMIN") {
-              setAdminStatus({ has_admin: true, admin_email: u.email });
-            }
-            loadUserMonitors();
-            setAuthModalReason(null);
-          }}
-        />
+      {/* Auth Modal */}
+      {isAuthModalOpen && (
+        <Suspense fallback={null}>
+          <AuthModal
+            isOpen={isAuthModalOpen}
+            onClose={() => {
+              setIsAuthModalOpen(false);
+              setAuthModalReason(null);
+            }}
+            reasonMessage={authModalReason}
+            hasAdmin={adminStatus.has_admin}
+            onAuthSuccess={(u) => {
+              setCurrentUser(u);
+              if (u.role === "ADMIN") {
+                setAdminStatus({ has_admin: true, admin_email: u.email });
+              }
+              loadUserMonitors();
+              setAuthModalReason(null);
+            }}
+          />
+        </Suspense>
+      )}
 
-        {/* Create User Monitor Modal */}
-        <CreateMonitorModal
-          isOpen={isCreateMonitorOpen}
-          onClose={() => setIsCreateMonitorOpen(false)}
-          onCreated={(m) => {
-            setUserMonitors((prev) => [m, ...prev]);
-            handleOpenMonitorDashboard(m);
-          }}
-          currentSearchReq={lastSearchReq || undefined}
-          currentUser={currentUser}
-          onRequestAuth={() => {
-            setIsCreateMonitorOpen(false);
-            setIsAuthModalOpen(true);
-          }}
-        />
+      {/* Create User Monitor Modal */}
+      {isCreateMonitorOpen && (
+        <Suspense fallback={null}>
+          <CreateMonitorModal
+            isOpen={isCreateMonitorOpen}
+            onClose={() => setIsCreateMonitorOpen(false)}
+            onCreated={(m) => {
+              setUserMonitors((prev) => [m, ...prev]);
+              handleOpenMonitorDashboard(m);
+            }}
+            currentSearchReq={lastSearchReq || undefined}
+            currentUser={currentUser}
+            onRequestAuth={() => {
+              setIsCreateMonitorOpen(false);
+              setIsAuthModalOpen(true);
+            }}
+          />
+        </Suspense>
+      )}
     </div>
   );
 };

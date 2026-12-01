@@ -608,6 +608,15 @@ class AnalyticsService:
             if now_ts - c_time < _ANALYTICS_CACHE_TTL:
                 return c_data
 
+        from app.services.precomputed_cache_service import PrecomputedCacheService
+        db_cached = await PrecomputedCacheService.get_cached_payload(
+            db, f"filter_analytics:{canonical_fid}", max_age_seconds=5400
+        )
+        if db_cached is not None:
+            result, _ = db_cached
+            _FILTER_ANALYTICS_CACHE[canonical_fid] = (now_ts, result)
+            return result
+
         is_pg = (db.bind.dialect.name == "postgresql") if db.bind else False
         join_col = "cohort_id"
         fids = get_all_filter_id_variants(filter_id)
@@ -843,6 +852,9 @@ class AnalyticsService:
             },
         }
         _FILTER_ANALYTICS_CACHE[canonical_fid] = (now_ts, result)
+        await PrecomputedCacheService.set_cached_payload(
+            db, f"filter_analytics:{canonical_fid}", result
+        )
         return result
 
     @classmethod
@@ -886,6 +898,15 @@ class AnalyticsService:
             c_time, c_data = _FILTER_DEPARTURES_CACHE[canonical_fid]
             if now_ts - c_time < _ANALYTICS_CACHE_TTL:
                 return c_data
+
+        from app.services.precomputed_cache_service import PrecomputedCacheService
+        db_cached = await PrecomputedCacheService.get_cached_payload(
+            db, f"filter_departures:{canonical_fid}", max_age_seconds=5400
+        )
+        if db_cached is not None:
+            out, _ = db_cached
+            _FILTER_DEPARTURES_CACHE[canonical_fid] = (now_ts, out)
+            return out
 
         is_pg = (db.bind.dialect.name == "postgresql") if db.bind else False
         join_col = "cohort_id"
@@ -1012,6 +1033,9 @@ class AnalyticsService:
             },
         }
         _FILTER_DEPARTURES_CACHE[canonical_fid] = (now_ts, out)
+        await PrecomputedCacheService.set_cached_payload(
+            db, f"filter_departures:{canonical_fid}", out
+        )
         return out
 
     @classmethod
