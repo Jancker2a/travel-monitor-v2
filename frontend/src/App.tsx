@@ -36,6 +36,9 @@ const CreateMonitorModal = lazy(() =>
 const UserMonitorsView = lazy(() =>
   import("./components/UserMonitorsView").then((m) => ({ default: m.UserMonitorsView }))
 );
+const FilterMonitorsView = lazy(() =>
+  import("./components/FilterMonitorsView").then((m) => ({ default: m.FilterMonitorsView }))
+);
 import { resolveFlyTargetUrl } from "./utils/flyUrl";
 import {
   SearchRequest,
@@ -210,7 +213,7 @@ function formatRelativeTime(dateInput?: string | Date | null): string {
 export const App: React.FC = () => {
   const pendingHashFilterRef = useRef<string | null>(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<"filter" | "search" | "arbitrage" | "my_monitors">("filter");
+  const [activeTab, setActiveTab] = useState<"filter" | "search" | "arbitrage" | "my_monitors" | "admin_radars">("filter");
   const [activeFilterId, setActiveFilterId] = useState<string>("turkey_7_10");
   const [filterType, setFilterType] = useState<FilterType>("rolling");
   const [viewMode, setViewMode] = useState<"cards" | "table" | "arbitrage">("table");
@@ -336,8 +339,8 @@ export const App: React.FC = () => {
   // Current active preset config
   const currentPreset = FILTER_PRESETS[activeFilterId] || FILTER_PRESETS["turkey_7_10_days"];
 
-  // Navigation tab switcher synced with URL hash (#/search, #/radar/:id, #/arbitrage, #/monitors)
-  const navigateToTab = (tab: "filter" | "search" | "arbitrage" | "my_monitors", filterId?: string) => {
+  // Navigation tab switcher synced with URL hash (#/search, #/radar/:id, #/arbitrage, #/monitors, #/admin-radars)
+  const navigateToTab = (tab: "filter" | "search" | "arbitrage" | "my_monitors" | "admin_radars", filterId?: string) => {
     setActiveTab(tab);
     if (tab === "search") {
       setActiveUserMonitor(null);
@@ -352,6 +355,9 @@ export const App: React.FC = () => {
     } else if (tab === "my_monitors") {
       setActiveUserMonitor(null);
       window.location.hash = "#/monitors";
+    } else if (tab === "admin_radars") {
+      setActiveUserMonitor(null);
+      window.location.hash = "#/admin-radars";
     } else {
       const target = filterId || activeFilterId;
       window.location.hash = `#/radar/${target}`;
@@ -372,6 +378,14 @@ export const App: React.FC = () => {
         setActiveUserMonitor(null);
         setActiveTab("filter");
         setViewMode("arbitrage");
+      } else if (hash.includes("admin-radars")) {
+        if (!isAdmin) {
+          window.location.hash = "#/search";
+          setActiveTab("search");
+          return;
+        }
+        setActiveUserMonitor(null);
+        setActiveTab("admin_radars");
       } else if (hash.includes("monitors")) {
         setActiveUserMonitor(null);
         setActiveTab("my_monitors");
@@ -1264,11 +1278,8 @@ export const App: React.FC = () => {
                 <button
                   type="button"
                   data-testid="admin-radar-nav-btn"
-                  onClick={() => {
-                    navigateToTab("filter");
-                    setViewMode("table");
-                  }}
-                  className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${activeTab === "filter" && viewMode !== "arbitrage"
+                  onClick={() => navigateToTab("admin_radars")}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 cursor-pointer ${activeTab === "admin_radars"
                     ? "bg-amber-500 text-slate-950 shadow-sm"
                     : "text-amber-400 hover:text-white hover:bg-slate-700/50"
                     }`}
@@ -1397,7 +1408,15 @@ export const App: React.FC = () => {
       {/* Main Container */}
       <main className="max-w-[1880px] mx-auto px-4 sm:px-6 lg:px-8 py-5 flex-1 w-full space-y-6">
         {/* If in My Monitors Tab */}
-        {activeTab === "my_monitors" ? (
+        {activeTab === "admin_radars" && isAdmin ? (
+          <Suspense fallback={<LoadingSpinner variant="overlay" size="lg" label="Загрузка 24/7 радаров..." />}>
+            <FilterMonitorsView
+              onSelectMonitor={(m) => {
+                handleSelectFilter(m.id);
+              }}
+            />
+          </Suspense>
+        ) : activeTab === "my_monitors" ? (
           <Suspense fallback={<LoadingSpinner variant="overlay" size="lg" label="Загрузка мониторингов..." />}>
             <UserMonitorsView
               currentUser={currentUser}

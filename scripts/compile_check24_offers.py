@@ -43,9 +43,22 @@ def parse_nights(text: str):
 
 
 def main():
-    root_v1 = Path("/Users/andreiyankouski/travel-price-monitor/data/filters")
-    out_path = Path("/Users/andreiyankouski/travel-monitor-v2/backend/app/knowledge/check24_offers_kb.json")
+    import argparse
+
+    repo_root = Path(__file__).resolve().parents[1]
+    default_v1 = repo_root.parent / "travel-price-monitor" / "data" / "filters"
+    default_out = repo_root / "backend" / "app" / "knowledge" / "check24_offers_kb.json"
+
+    parser = argparse.ArgumentParser(description="Compile Check24 offers KB from V1 archives")
+    parser.add_argument("--v1-data-dir", default=os.environ.get("V1_DATA_DIR", str(default_v1)))
+    parser.add_argument("--output", default=str(default_out))
+    args = parser.parse_args()
+
+    root_v1 = Path(args.v1_data_dir)
+    out_path = Path(args.output)
     out_path.parent.mkdir(parents=True, exist_ok=True)
+    if not root_v1.exists():
+        raise FileNotFoundError(f"V1 data filters directory not found: {root_v1}")
 
     dest_map = {
         "turkey": "Turkey",

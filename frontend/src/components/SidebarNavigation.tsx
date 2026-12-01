@@ -37,7 +37,7 @@ interface SidebarNavigationProps {
   userMonitors?: UserMonitor[];
   activeUserMonitorId?: string | null;
   onSelectUserMonitor?: (monitor: UserMonitor) => void;
-  activeTab: "filter" | "search" | "arbitrage" | "my_monitors";
+  activeTab: "filter" | "search" | "arbitrage" | "my_monitors" | "admin_radars";
   currentUser?: UserProfile | null;
   isAdmin?: boolean;
   onOpenAuth?: () => void;

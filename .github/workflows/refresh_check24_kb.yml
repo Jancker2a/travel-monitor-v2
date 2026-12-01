@@ -1,0 +1,51 @@
+name: Refresh Check24 Arbitrage KB
+
+"on":
+  schedule:
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-check24-kb:
+    name: Compile Check24 KB from V1 Archives
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout travel-monitor-v2
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 1
+
+      - name: Clone V1 travel-monitoring archives
+        run: |
+          git clone --depth 1 https://github.com/Jancker2a/travel-monitoring.git /tmp/v1_repo
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install pandas
+        run: pip install pandas
+
+      - name: Compile check24_offers_kb.json
+        run: |
+          python scripts/compile_check24_offers.py --v1-data-dir /tmp/v1_repo/data/filters
+
+      - name: Commit and push updated Check24 KB
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add backend/app/knowledge/check24_offers_kb.json
+          if git diff --staged --quiet; then
+            echo "ℹ️ Check24 KB is already up to date."
+          else
+            git commit -m "chore(kb): refresh check24_offers_kb.json [skip ci]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+            echo "✅ Updated check24_offers_kb.json pushed to main."
+          fi
