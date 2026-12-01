@@ -145,3 +145,20 @@ async def test_fetch_offers_via_api_captures_full_gallery_and_persists_to_db(set
         await LiveScraperService.process_and_persist_offers(db, req, offers)
         hotel = (await db.execute(select(Hotel).where(Hotel.display_name == "Sample Resort & Spa"))).scalar_one()
         assert len((hotel.specs or {}).get("gallery_photos", [])) == 3
+
+
+def test_knowledge_service_skips_heavy_kb_when_db_json_supplied(monkeypatch):
+    monkeypatch.setattr(HotelKnowledgeService, "_specs_cache", None)
+    monkeypatch.setattr(HotelKnowledgeService, "_rep_cache", None)
+    monkeypatch.setattr(HotelKnowledgeService, "_galleries_cache", {})
+    monkeypatch.setattr(HotelKnowledgeService, "_images_cache", {})
+
+    dossier = HotelKnowledgeService.get_hotel_dossier(
+        hotel_name="Lazy Cache Resort",
+        main_image_url="https://cdn-1.fly.pl/_/rs:fit:800:0/plain/T/lazy.webp",
+        db_specs={"beach_line": 1, "gallery_photos": ["https://cdn-1.fly.pl/_/rs:fit:800:0/plain/T/lazy.webp"]},
+        db_reputation={"pros": ["Чистый песчаный пляж и хороший риф"]},
+    )
+    assert dossier["beach_line"] == 1
+    assert HotelKnowledgeService._specs_cache is None
+    assert HotelKnowledgeService._rep_cache is None

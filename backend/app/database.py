@@ -63,14 +63,19 @@ else:
         new_query = urllib.parse.urlencode(params, doseq=True)
         db_url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, new_query, parsed.fragment))
 
-        # Enable SSL for cloud PostgreSQL (Neon, Supabase, AWS, etc.)
-        if sslmode_val in ("require", "verify-ca", "verify-full", "prefer", "true", "True") or "neon.tech" in db_url:
+        # Enable SSL for external cloud PostgreSQL (Neon, Supabase, Railway public proxy, etc.)
+        # Railway private networking (*.railway.internal) runs over WireGuard without requiring TLS overhead.
+        if (
+            sslmode_val in ("require", "verify-ca", "verify-full", "prefer", "true", "True")
+            or "neon.tech" in db_url
+            or "proxy.rlwy.net" in db_url
+        ):
             connect_args["ssl"] = "require"
 
-    # PostgreSQL / Neon / Supabase connection pool tuning
+    # PostgreSQL / Railway / Neon connection pool tuning (sized for single async worker)
     connect_args["statement_cache_size"] = 0
-    engine_kwargs["pool_size"] = 10
-    engine_kwargs["max_overflow"] = 20
+    engine_kwargs["pool_size"] = 5
+    engine_kwargs["max_overflow"] = 10
 
 engine = create_async_engine(
     db_url,

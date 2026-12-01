@@ -16,11 +16,11 @@ class PriceSnapshot(Base):
     __tablename__ = "price_snapshots"
 
     id = Column(Integer, primary_key=True, autoincrement=True)
-    cohort_id = Column(Integer, ForeignKey("offer_cohorts.cohort_id", ondelete="CASCADE"), nullable=False, index=True)
-    filter_id = Column(String(64), nullable=True, index=True)
-    recorded_at = Column(DateTime(timezone=True), server_default=func.now(), index=True)
+    cohort_id = Column(Integer, ForeignKey("offer_cohorts.cohort_id", ondelete="CASCADE"), nullable=False)
+    filter_id = Column(String(64), nullable=True)
+    recorded_at = Column(DateTime(timezone=True), server_default=func.now())
     total_price_pln = Column(Float, nullable=False)
-    price_per_night_per_pax = Column(Float, nullable=False, index=True)
+    price_per_night_per_pax = Column(Float, nullable=False)
     currency = Column(String(8), default="PLN")
     source = Column(String(32), default="fly_pl")
 
@@ -30,6 +30,7 @@ class PriceSnapshot(Base):
     __table_args__ = (
         Index("idx_snapshot_filter_time", "filter_id", "recorded_at"),
         Index("idx_snapshot_cohort_time", "cohort_id", "recorded_at"),
+        Index("idx_price_snapshots_rec_at", "recorded_at"),
     )
 
     def __repr__(self) -> str:

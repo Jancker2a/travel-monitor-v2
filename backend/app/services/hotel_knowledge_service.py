@@ -40,8 +40,15 @@ class HotelKnowledgeService:
         return name
 
     @classmethod
-    def load_kb(cls):
-        if cls._specs_cache is None:
+    def load_kb(
+        cls,
+        load_specs: bool = True,
+        load_rep: bool = True,
+        load_galleries: bool = True,
+        load_images: bool = True,
+    ):
+        """Lazily loads requested JSON knowledge files into process memory."""
+        if load_specs and cls._specs_cache is None:
             specs_path = KB_DIR / "hotel_specs_kb.json"
             if specs_path.exists():
                 try:
@@ -55,7 +62,7 @@ class HotelKnowledgeService:
             else:
                 cls._specs_cache = {}
 
-        if cls._rep_cache is None:
+        if load_rep and cls._rep_cache is None:
             rep_path = KB_DIR / "hotel_reputation_kb.json"
             if rep_path.exists():
                 try:
@@ -69,7 +76,7 @@ class HotelKnowledgeService:
             else:
                 cls._rep_cache = {}
 
-        if cls._galleries_cache is None:
+        if load_galleries and cls._galleries_cache is None:
             gal_path = KB_DIR / "hotel_galleries_kb.json"
             if gal_path.exists():
                 try:
@@ -83,7 +90,7 @@ class HotelKnowledgeService:
             else:
                 cls._galleries_cache = {}
 
-        if cls._images_cache is None:
+        if load_images and cls._images_cache is None:
             img_path = KB_DIR / "hotel_images_kb.json"
             if img_path.exists():
                 try:
@@ -155,7 +162,12 @@ class HotelKnowledgeService:
         db_specs: Optional[Dict[str, Any]] = None,
         db_reputation: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
-        cls.load_kb()
+        cls.load_kb(
+            load_specs=(not db_specs),
+            load_rep=(not db_reputation),
+            load_galleries=True,
+            load_images=(not main_image_url),
+        )
 
         specs_raw = db_specs or cls._match_entry(hotel_name, cls._specs_cache or {}) or {}
         specs = specs_raw.get("specs", specs_raw) if isinstance(specs_raw, dict) else {}

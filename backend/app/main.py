@@ -131,6 +131,8 @@ async def _async_background_db_maintenance():
                 UPDATE users 
                 SET role = 'ADMIN' 
                 WHERE LOWER(email) = 'jancker2a@gmail.com';
+            """))
+            await conn.execute(text("""
                 DELETE FROM users 
                 WHERE email LIKE '%@travelmonitor.com' 
                    OR email LIKE '%@testmail.com' 
@@ -181,7 +183,6 @@ async def lifespan(app: FastAPI):
                 await conn.execute(text("CREATE INDEX IF NOT EXISTS idx_snapshot_cohort_time ON price_snapshots(cohort_id, recorded_at);"))
                 await conn.execute(text("CREATE INDEX IF NOT EXISTS idx_price_snapshots_rec_at ON price_snapshots(recorded_at DESC);"))
                 await conn.execute(text("CREATE INDEX IF NOT EXISTS idx_cohort_filter_hotel ON offer_cohorts(filter_id, hotel_id);"))
-                await conn.execute(text("CREATE INDEX IF NOT EXISTS idx_cohort_filter_id ON offer_cohorts(filter_id);"))
             except Exception:
                 pass
         logger.info("Database schema initialized successfully.")

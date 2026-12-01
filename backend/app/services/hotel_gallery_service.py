@@ -302,7 +302,7 @@ class HotelGalleryService:
 
         from app.services.hotel_knowledge_service import HotelKnowledgeService
 
-        HotelKnowledgeService.load_kb()
+        HotelKnowledgeService.load_kb(load_specs=False, load_rep=False, load_galleries=True, load_images=False)
 
         target_ids = list(hotel_urls.keys())
         stmt = select(Hotel).where(Hotel.hotel_id.in_(target_ids))
@@ -428,7 +428,7 @@ class HotelGalleryService:
         from app.models.cohort import OfferCohort
         from app.services.hotel_knowledge_service import HotelKnowledgeService
 
-        HotelKnowledgeService.load_kb()
+        HotelKnowledgeService.load_kb(load_specs=False, load_rep=False, load_galleries=True, load_images=False)
 
         stmt = (
             select(Hotel.hotel_id, Hotel.display_name, Hotel.main_image_url, Hotel.specs, OfferCohort.offer_url)

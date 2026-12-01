@@ -35,8 +35,8 @@ class OfferCohort(Base):
 
     cohort_id = Column(Integer, primary_key=True, autoincrement=True)
     cohort_hash = Column(String(32), unique=True, nullable=False, index=True)
-    filter_id = Column(String(64), nullable=True, index=True)
-    hotel_id = Column(String(128), ForeignKey("hotels.hotel_id", ondelete="CASCADE"), nullable=False, index=True)
+    filter_id = Column(String(64), nullable=True)
+    hotel_id = Column(String(128), ForeignKey("hotels.hotel_id", ondelete="CASCADE"), nullable=False)
     destination_code = Column(String(64), nullable=False, index=True)
     checkin_date = Column(Date, nullable=False, index=True)
     checkout_date = Column(Date, nullable=True)

@@ -39,6 +39,34 @@ logging.basicConfig(
 logger = logging.getLogger("travel_monitor_2.cron")
 
 
+async def downsample_old_snapshots():
+    """Compacts PostgreSQL price_snapshots older than 30 days to 1 lowest-price daily point per cohort."""
+    try:
+        async with AsyncSessionLocal() as session:
+            bind = session.bind or session.get_bind()
+            dialect = getattr(getattr(bind, "dialect", None), "name", "")
+            if "postgresql" not in str(dialect).lower():
+                return
+            await session.execute(text("""
+                CREATE TEMP TABLE _keep_old_snaps ON COMMIT DROP AS
+                SELECT DISTINCT ON (cohort_id, (recorded_at AT TIME ZONE 'UTC')::date) id
+                FROM price_snapshots
+                WHERE recorded_at < NOW() - INTERVAL '30 days'
+                ORDER BY cohort_id, (recorded_at AT TIME ZONE 'UTC')::date, total_price_pln ASC, recorded_at ASC;
+            """))
+            await session.execute(text("CREATE INDEX ON _keep_old_snaps(id);"))
+            res = await session.execute(text("""
+                DELETE FROM price_snapshots ps
+                WHERE ps.recorded_at < NOW() - INTERVAL '30 days'
+                  AND NOT EXISTS (SELECT 1 FROM _keep_old_snaps k WHERE k.id = ps.id);
+            """))
+            await session.commit()
+            if res.rowcount:
+                logger.info(f"🧹 Compacted {res.rowcount} >30d duplicate hourly snapshots.")
+    except Exception as e:
+        logger.warning(f"Snapshot compaction skipped: {e}")
+
+
 async def sync_database_sequences():
     """Ensures PostgreSQL sequences match MAX(id) to avoid duplicate key errors."""
     try:
@@ -153,6 +181,11 @@ async def main():
             logger.info(f"✅ Daily Digest run completed: {len(digest_results)} processed.")
     except Exception as e:
         logger.error(f"❌ Error in Daily Digest dispatch: {e}", exc_info=True)
+
+    # 6. Daily snapshot compaction (03:xx UTC) to keep Railway Postgres footprint compact
+    if start_time.hour == 3:
+        logger.info(">>> STEP 6: Running daily >30d snapshot downsampling...")
+        await downsample_old_snapshots()
 
     duration = (datetime.now(timezone.utc) - start_time).total_seconds()
     logger.info("==================================================================")
