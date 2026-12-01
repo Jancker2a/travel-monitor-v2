@@ -153,4 +153,64 @@ async def test_catalog_cache_invalidates_on_newer_snapshot_and_filters_stale_gho
         assert h0["current_min_price"] == 4800.0
 
 
+@pytest.mark.asyncio
+async def test_long_term_timeline_merges_old_intraday_points_into_daily_buckets(setup_test_db):
+    from datetime import datetime, timedelta, timezone
+    from app.models.cohort import OfferCohort
+    from app.models.hotel import Hotel
+    from app.models.price_snapshot import PriceSnapshot
+    from app.services.timeline_service import TimelineService
+
+    fid = "test_timeline_daily_merge"
+    now = datetime.now(timezone.utc)
+    old_day = (now - timedelta(days=45)).replace(hour=0, minute=0, second=0, microsecond=0)
+    dep = now.date() + timedelta(days=20)
+
+    async with setup_test_db() as db:
+        for i in range(4):
+            hid = f"test-tl-hotel-{i}"
+            db.add(Hotel(hotel_id=hid, display_name=f"TL Hotel {i}", country="Египет", region="Хургада", stars=5))
+            coh = OfferCohort(
+                cohort_hash=f"tl_coh_{i}",
+                filter_id=fid,
+                hotel_id=hid,
+                destination_code="egypt",
+                checkin_date=dep,
+                checkout_date=dep + timedelta(days=7),
+                duration_nights=7,
+                airport_code="WAW",
+                board_basis="All Inclusive",
+                adults=2,
+                children=1,
+            )
+            db.add(coh)
+            await db.flush()
+            # Different hours on the same historical day (45d ago) must merge into ONE daily point
+            db.add(PriceSnapshot(
+                cohort_id=coh.cohort_id,
+                filter_id=fid,
+                total_price_pln=5000.0 + i * 200.0,
+                price_per_night_per_pax=250.0,
+                recorded_at=old_day + timedelta(hours=i * 3),
+            ))
+            # Recent point (1d ago) retains hourly bucket
+            db.add(PriceSnapshot(
+                cohort_id=coh.cohort_id,
+                filter_id=fid,
+                total_price_pln=4600.0 + i * 200.0,
+                price_per_night_per_pax=230.0,
+                recorded_at=now - timedelta(days=1),
+            ))
+        await db.commit()
+
+        res = await TimelineService.get_top10_timeline(db, fid, range_param="all")
+        times = [pt["time"] for pt in res["timeline"]]
+        old_day_prefix = old_day.strftime("%Y-%m-%d")
+        old_pts = [pt for pt in res["timeline"] if pt["time"].startswith(old_day_prefix)]
+        assert len(old_pts) == 1
+        assert old_pts[0]["time"] == f"{old_day_prefix}T12:00:00Z"
+        assert old_pts[0]["avg_price"] == 5300.0
+        assert len(times) == 2
+
+
 

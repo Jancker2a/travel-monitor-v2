@@ -127,7 +127,17 @@ class AnalyticsService:
             dest_codes = ["filter_turkey_7_10_days", "filter_7_10_days"]
 
         is_pg = (db.bind.dialect.name == "postgresql") if db.bind else False
-        date_expr = "TO_CHAR(s.recorded_at, 'YYYY-MM-DD HH24:00')" if is_pg else "strftime('%Y-%m-%d %H:00', s.recorded_at)"
+        daily_cutoff_dt = datetime.now(timezone.utc) - timedelta(days=14)
+        daily_cutoff_val = daily_cutoff_dt if is_pg else daily_cutoff_dt.strftime("%Y-%m-%d %H:%M:%S")
+        date_expr = (
+            "CASE WHEN s.recorded_at < :daily_cutoff "
+            "THEN TO_CHAR(s.recorded_at AT TIME ZONE 'UTC', 'YYYY-MM-DD 12:00') "
+            "ELSE TO_CHAR(s.recorded_at AT TIME ZONE 'UTC', 'YYYY-MM-DD HH24:00') END"
+            if is_pg
+            else "CASE WHEN datetime(s.recorded_at) < datetime(:daily_cutoff) "
+            "THEN strftime('%Y-%m-%d 12:00', s.recorded_at) "
+            "ELSE strftime('%Y-%m-%d %H:00', s.recorded_at) END"
+        )
 
         if is_user_mon:
             query = text(f"""
@@ -158,7 +168,7 @@ class AnalyticsService:
                 GROUP BY snap_bucket
                 ORDER BY snap_bucket ASC
             """)
-            res = await db.execute(query, {"fid": filter_id})
+            res = await db.execute(query, {"fid": filter_id, "daily_cutoff": daily_cutoff_val})
         else:
             query = text(f"""
                 WITH hotel_hourly_min AS (
@@ -188,7 +198,7 @@ class AnalyticsService:
                 GROUP BY snap_bucket
                 ORDER BY snap_bucket ASC
             """).bindparams(bindparam("dest_codes", expanding=True))
-            res = await db.execute(query, {"dest_codes": dest_codes})
+            res = await db.execute(query, {"dest_codes": dest_codes, "daily_cutoff": daily_cutoff_val})
         rows = res.mappings().all()
 
         results = []

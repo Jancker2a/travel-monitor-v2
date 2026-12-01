@@ -131,10 +131,34 @@ class TimelineService:
             cutoff_dt = datetime.now(timezone.utc) - timedelta(days=7)
             time_clause = "AND ps.recorded_at >= :cutoff"
             params["cutoff"] = cutoff_dt if is_pg else cutoff_dt.isoformat()
+            bucket_expr = (
+                "to_char(ps.recorded_at AT TIME ZONE 'UTC', 'YYYY-MM-DD\"T\"HH24:00:00\"Z\"')"
+                if is_pg
+                else "substr(ps.recorded_at, 1, 13) || ':00:00Z'"
+            )
         elif range_param == "30d":
             cutoff_dt = datetime.now(timezone.utc) - timedelta(days=30)
             time_clause = "AND ps.recorded_at >= :cutoff"
             params["cutoff"] = cutoff_dt if is_pg else cutoff_dt.isoformat()
+            bucket_expr = (
+                "to_char(ps.recorded_at AT TIME ZONE 'UTC', 'YYYY-MM-DD\"T\"HH24:00:00\"Z\"')"
+                if is_pg
+                else "substr(ps.recorded_at, 1, 13) || ':00:00Z'"
+            )
+        else:
+            # Long-term ('all'): daily buckets beyond 14d to avoid fragmented intraday spikes
+            # after >30d cohort downsampling, while preserving hourly resolution for the recent 14d window.
+            daily_cutoff_dt = datetime.now(timezone.utc) - timedelta(days=14)
+            params["daily_cutoff"] = daily_cutoff_dt if is_pg else daily_cutoff_dt.strftime("%Y-%m-%d %H:%M:%S")
+            bucket_expr = (
+                "CASE WHEN ps.recorded_at < :daily_cutoff "
+                "THEN to_char(ps.recorded_at AT TIME ZONE 'UTC', 'YYYY-MM-DD\"T\"12:00:00\"Z\"') "
+                "ELSE to_char(ps.recorded_at AT TIME ZONE 'UTC', 'YYYY-MM-DD\"T\"HH24:00:00\"Z\"') END"
+                if is_pg
+                else "CASE WHEN datetime(ps.recorded_at) < datetime(:daily_cutoff) "
+                "THEN substr(ps.recorded_at, 1, 10) || 'T12:00:00Z' "
+                "ELSE substr(ps.recorded_at, 1, 13) || ':00:00Z' END"
+            )
 
         ceiling_clause = ""
         if ceiling_pln and ceiling_pln > 0:
@@ -151,12 +175,6 @@ class TimelineService:
             cutoff_dt = datetime.fromisoformat(archive_cutoff.replace("Z", "+00:00"))
             archive_clause = "AND ps.recorded_at <= :archive_cutoff"
             params["archive_cutoff"] = cutoff_dt if is_pg else archive_cutoff
-
-        bucket_expr = (
-            "to_char(ps.recorded_at, 'YYYY-MM-DD\"T\"HH24:00:00\"Z\"')"
-            if is_pg
-            else "substr(ps.recorded_at, 1, 13) || ':00:00Z'"
-        )
 
         join_col = "cohort_id"
         if not is_pg:
