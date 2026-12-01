@@ -1,3 +1,4 @@
+import hmac
 import logging
 from datetime import datetime, timezone
 from typing import Optional
@@ -60,7 +61,7 @@ class AuthService:
 
         if admin_status["has_admin"] and not is_owner and not is_same_admin:
             # If an admin already exists and user is not owner, allow second admin only with SECRET_KEY
-            if not admin_key or admin_key != settings.SECRET_KEY:
+            if not admin_key or not hmac.compare_digest(admin_key, settings.SECRET_KEY):
                 raise HTTPException(
                     status_code=status.HTTP_403_FORBIDDEN,
                     detail="Администратор системы уже назначен. Для добавления требуется секретный ключ.",
@@ -215,4 +216,16 @@ async def get_optional_current_user(
     if not user_id:
         return None
     return await AuthService.get_user_by_id(db, user_id)
+
+
+async def require_admin(
+    current_user: User = Depends(get_current_user),
+) -> User:
+    """Strict dependency requiring authenticated ADMIN role."""
+    if (current_user.role or "").upper() != "ADMIN":
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Недостаточно прав. Требуются права администратора.",
+        )
+    return current_user
 

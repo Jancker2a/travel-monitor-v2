@@ -193,6 +193,11 @@ async def main():
     logger.info("==================================================================")
 
     if monitor_results and monitor_success_count == 0:
+        from app.services.telegram_service import TelegramService
+        await TelegramService.send_ops_alert(
+            f"🚨 <b>Travel Monitor 2.0 Watchdog</b>\n"
+            f"Все {len(monitor_results)} фильтров завершились с ошибкой или NO_OFFERS в {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}."
+        )
         raise RuntimeError(
             f"All {len(monitor_results)} filter monitors failed or returned NO_OFFERS!"
         )

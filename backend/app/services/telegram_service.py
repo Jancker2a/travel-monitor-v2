@@ -577,4 +577,28 @@ class TelegramService:
                 "chat_id": chat_id,
             }
 
+    @classmethod
+    async def send_ops_alert(cls, message_html: str, chat_id: Optional[str] = None) -> bool:
+        """Dispatches an urgent operational watchdog alert to the configured admin Telegram chat."""
+        token = cls.get_bot_token()
+        target_chat = (chat_id or os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+        if not token or not target_chat:
+            logger.warning("Ops alert skipped (TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID missing).")
+            return False
+        try:
+            async with httpx.AsyncClient(timeout=10.0) as client:
+                resp = await client.post(
+                    f"https://api.telegram.org/bot{token}/sendMessage",
+                    json={
+                        "chat_id": target_chat,
+                        "text": message_html,
+                        "parse_mode": "HTML",
+                        "disable_web_page_preview": True,
+                    },
+                )
+                return resp.status_code == 200
+        except Exception as e:
+            logger.warning(f"Failed sending ops alert: {e}")
+            return False
+
 

@@ -1,10 +1,13 @@
 from pathlib import Path
 from pydantic_settings import BaseSettings, SettingsConfigDict
 from pydantic import field_validator
-from typing import Optional
+from typing import List, Optional
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 ENV_FILE = ROOT_DIR / ".env"
+
+_DEV_SECRET_FALLBACK = "development-secret-key-change-in-production-2026"
+_DEV_JWT_FALLBACK = "development-jwt-secret-key-super-entropy-change-in-prod-2026"
 
 
 class Settings(BaseSettings):
@@ -12,18 +15,41 @@ class Settings(BaseSettings):
     APP_ENV: str = "development"
     DATABASE_URL: str = f"sqlite+aiosqlite:///{ROOT_DIR / 'travel_monitor_v2.db'}"
     REDIS_URL: Optional[str] = "redis://localhost:6379/0"
-    SECRET_KEY: str = "development-secret-key-change-in-production-2026"
-    JWT_SECRET_KEY: str = "development-jwt-secret-key-super-entropy-change-in-prod-2026"
+    SECRET_KEY: str = _DEV_SECRET_FALLBACK
+    JWT_SECRET_KEY: str = _DEV_JWT_FALLBACK
     JWT_ALGORITHM: str = "HS256"
     ACCESS_TOKEN_EXPIRE_MINUTES: int = 60 * 24  # 24 hours access token
     REFRESH_TOKEN_EXPIRE_DAYS: int = 30
     TELEGRAM_BOT_TOKEN: Optional[str] = None
     ADMIN_EMAIL: Optional[str] = None
-    
+    CORS_ORIGINS: str = (
+        "https://travel-monitor-v2-production.up.railway.app,"
+        "http://localhost:5173,"
+        "http://localhost:8000,"
+        "http://localhost:8080"
+    )
+    STALE_DATA_ALERT_HOURS: int = 4
+
     # Live Crawler settings
     SCRAPER_TIMEOUT_SECONDS: float = 12.0
     CACHE_SEARCH_TTL_SECONDS: int = 7200  # 2 hours
     ENABLE_BACKGROUND_SCHEDULER: bool = False  # Disabled on web servers; scraping is handled by GitHub Actions cron
+
+    @property
+    def is_production(self) -> bool:
+        return self.APP_ENV.strip().lower() == "production"
+
+    @property
+    def cors_origins_list(self) -> List[str]:
+        return [o.strip() for o in self.CORS_ORIGINS.split(",") if o.strip()]
+
+    def validate_production_secrets(self) -> None:
+        if not self.is_production:
+            return
+        if self.JWT_SECRET_KEY == _DEV_JWT_FALLBACK or len(self.JWT_SECRET_KEY.strip()) < 24:
+            raise RuntimeError("Insecure JWT_SECRET_KEY configured for production environment.")
+        if self.SECRET_KEY == _DEV_SECRET_FALLBACK or len(self.SECRET_KEY.strip()) < 24:
+            raise RuntimeError("Insecure SECRET_KEY configured for production environment.")
 
     @field_validator("DATABASE_URL", mode="before")
     @classmethod

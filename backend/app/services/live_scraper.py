@@ -93,12 +93,33 @@ class LiveScraperService:
         "_crflytest": "newfly2:new",
         "newpath": "1",
     }
+    _loop_semaphores: Dict[int, asyncio.Semaphore] = {}
+
+    @classmethod
+    def _get_scrape_semaphore(cls) -> asyncio.Semaphore:
+        """Returns a per-event-loop semaphore capping concurrent outbound Fly.pl scrapes."""
+        loop = asyncio.get_running_loop()
+        lid = id(loop)
+        sem = cls._loop_semaphores.get(lid)
+        if sem is None:
+            if len(cls._loop_semaphores) > 16:
+                cls._loop_semaphores.clear()
+            sem = asyncio.Semaphore(3)
+            cls._loop_semaphores[lid] = sem
+        return sem
 
     @classmethod
     async def fetch_offers_via_api(
         cls, url: str, max_offers: int = 200, return_meta: bool = False
     ) -> Any:
         """Parses Fly.pl search URL and directly queries Fly.pl JSON search API with multi-page support."""
+        async with cls._get_scrape_semaphore():
+            return await cls._fetch_offers_via_api_impl(url, max_offers=max_offers, return_meta=return_meta)
+
+    @classmethod
+    async def _fetch_offers_via_api_impl(
+        cls, url: str, max_offers: int = 200, return_meta: bool = False
+    ) -> Any:
         try:
             parsed = urlparse(url)
             qs = parse_qs(parsed.query)
@@ -357,20 +378,21 @@ class LiveScraperService:
     @classmethod
     async def fetch_page_html(cls, url: str, timeout_seconds: float = 12.0) -> Optional[str]:
         """Performs async HTTP GET request to Fly.pl with retry and browser simulation."""
-        async with httpx.AsyncClient(
-            headers=cls.DEFAULT_HEADERS,
-            cookies=cls.DEFAULT_COOKIES,
-            timeout=httpx.Timeout(timeout_seconds),
-            follow_redirects=True,
-        ) as client:
-            try:
-                resp = await client.get(url)
-                if resp.status_code == 200:
-                    return resp.text
-                logger.warning(f"Fly.pl responded with HTTP {resp.status_code} for URL: {url}")
-            except Exception as e:
-                logger.error(f"HTTP request failed for {url}: {e}")
-        return None
+        async with cls._get_scrape_semaphore():
+            async with httpx.AsyncClient(
+                headers=cls.DEFAULT_HEADERS,
+                cookies=cls.DEFAULT_COOKIES,
+                timeout=httpx.Timeout(timeout_seconds),
+                follow_redirects=True,
+            ) as client:
+                try:
+                    resp = await client.get(url)
+                    if resp.status_code == 200:
+                        return resp.text
+                    logger.warning(f"Fly.pl responded with HTTP {resp.status_code} for URL: {url}")
+                except Exception as e:
+                    logger.error(f"HTTP request failed for {url}: {e}")
+            return None
 
     @classmethod
     def parse_offers_html(cls, page_html: str, max_offers: int = 50) -> List[Dict[str, Any]]:

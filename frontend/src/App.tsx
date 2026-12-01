@@ -193,6 +193,7 @@ function formatRelativeTime(dateInput?: string | Date | null): string {
 export const App: React.FC = () => {
   const isMobile = useIsMobile();
   const hasManualViewModeRef = useRef(false);
+  const pendingHashFilterRef = useRef<string | null>(null);
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<"filter" | "search" | "arbitrage" | "my_monitors">("filter");
   const [activeFilterId, setActiveFilterId] = useState<string>("turkey_7_10");
@@ -405,8 +406,12 @@ export const App: React.FC = () => {
         }
         const rawId = hash.replace("#/radar/", "").replace("#/filter/", "").split("?")[0];
         if (rawId && FILTER_PRESETS[rawId]) {
-          setActiveFilterId(rawId);
-          loadFilterResults(rawId);
+          if (pendingHashFilterRef.current === rawId) {
+            pendingHashFilterRef.current = null;
+          } else {
+            setActiveFilterId(rawId);
+            loadFilterResults(rawId);
+          }
         }
         setActiveTab("filter");
         setViewMode((prev) => (prev === "arbitrage" ? getDefaultResultsViewMode() : prev));
@@ -602,6 +607,7 @@ export const App: React.FC = () => {
     setDashboardLastUpdated(null);
     setTableFilters(INITIAL_FILTERS);
     loadFilterResults(filterId);
+    pendingHashFilterRef.current = filterId;
     window.location.hash = `#/radar/${filterId}`;
     setIsSidebarOpen(false);
   };

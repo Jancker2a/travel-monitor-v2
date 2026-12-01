@@ -10,7 +10,11 @@ from sqlalchemy import text, select
 
 import uuid
 from app.config import settings
+from app.core.rate_limit import rate_limit
 from app.database import engine, Base, get_db, AsyncSessionLocal
+from app.models.watchlist import WatchlistItem
+from app.models.user import User
+from app.services.auth_service import get_optional_current_user, require_admin
 from app.schemas.search import SearchRequest, SearchResponse
 from app.schemas.watchlist import (
     WatchlistCreateRequest,
@@ -187,6 +191,7 @@ async def _async_background_db_maintenance():
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    settings.validate_production_secrets()
     logger.info("Initializing database tables for Travel Monitor 2.0...")
     try:
         async with engine.begin() as conn:
@@ -247,20 +252,37 @@ from fastapi.responses import JSONResponse
 @app.exception_handler(Exception)
 async def global_exception_handler(request: Request, exc: Exception):
     import traceback
+    err_id = uuid.uuid4().hex[:10]
     tb = traceback.format_exc()
-    logger.error(f"500 ERROR on {request.url}: {exc}\n{tb}")
+    logger.error(f"500 ERROR [{err_id}] on {request.url}: {exc}\n{tb}")
+    if settings.is_production:
+        return JSONResponse(
+            status_code=500,
+            content={"detail": "Внутренняя ошибка сервера", "error_id": err_id},
+        )
     return JSONResponse(
         status_code=500,
-        content={"error": str(exc), "type": type(exc).__name__, "traceback": tb.splitlines()[-10:]},
+        content={"error": str(exc), "type": type(exc).__name__, "traceback": tb.splitlines()[-10:], "error_id": err_id},
     )
+
+
+@app.middleware("http")
+async def security_headers_middleware(request: Request, call_next):
+    response = await call_next(request)
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+    response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    response.headers.setdefault("Permissions-Policy", "geolocation=(), microphone=(), camera=()")
+    return response
+
 
 # Enable GZip compression for JSON/HTML payloads (cuts 200-400KB payloads by ~85-90%)
 app.add_middleware(GZipMiddleware, minimum_size=500, compresslevel=5)
 
-# Enable CORS for Next.js / SvelteKit / mobile frontend
+# Enable CORS with explicit allowed origins
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=settings.cors_origins_list,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -277,7 +299,7 @@ app.include_router(user_monitors.router)
 
 @app.get("/healthz")
 async def healthcheck(db: AsyncSession = Depends(get_db)):
-    """Healthcheck probe for Kubernetes, Fly.io, or Render."""
+    """Healthcheck probe for Kubernetes, Railway, Fly.io, or Render."""
     try:
         await db.execute(text("SELECT 1"))
         return {"status": "ok", "service": settings.APP_NAME, "version": "2.0.0"}
@@ -286,7 +308,59 @@ async def healthcheck(db: AsyncSession = Depends(get_db)):
         raise HTTPException(status_code=503, detail="Database connectivity failure")
 
 
-@app.post("/api/v2/search", response_model=SearchResponse)
+@app.get("/healthz/data")
+async def data_freshness_healthcheck(db: AsyncSession = Depends(get_db)):
+    """Checks DB freshness and fails with 503 if price snapshots are older than configured threshold."""
+    from datetime import datetime, timezone
+
+    latest_ts = (await db.execute(text("SELECT MAX(recorded_at) FROM price_snapshots"))).scalar()
+    if not latest_ts:
+        raise HTTPException(status_code=503, detail="No price snapshots found in database")
+
+    if isinstance(latest_ts, str):
+        latest_dt = datetime.fromisoformat(latest_ts.replace("Z", "+00:00"))
+    else:
+        latest_dt = latest_ts
+    if latest_dt.tzinfo is None:
+        latest_dt = latest_dt.replace(tzinfo=timezone.utc)
+
+    age_minutes = round((datetime.now(timezone.utc) - latest_dt).total_seconds() / 60.0, 1)
+    max_age_minutes = settings.STALE_DATA_ALERT_HOURS * 60.0
+    is_stale = age_minutes > max_age_minutes
+    payload = {
+        "status": "stale" if is_stale else "ok",
+        "latest_snapshot_at": latest_dt.isoformat(),
+        "data_age_minutes": age_minutes,
+        "max_age_minutes": max_age_minutes,
+    }
+    if is_stale and settings.is_production:
+        raise HTTPException(status_code=503, detail=payload)
+    return payload
+
+
+async def _verify_watchlist_access(
+    db: AsyncSession, target_chat_id: str, current_user: Optional[User]
+) -> None:
+    """Enforces ownership for registered users' watchlists while preserving anonymous demo flows."""
+    if current_user is not None:
+        if (current_user.role or "").upper() == "ADMIN":
+            return
+        allowed_ids = {current_user.id}
+        if current_user.telegram_chat_id:
+            allowed_ids.add(current_user.telegram_chat_id)
+        if target_chat_id not in allowed_ids:
+            raise HTTPException(status_code=403, detail="Нет доступа к чужому списку отслеживания")
+        return
+
+    # Unauthenticated caller: block if target_chat_id belongs to an actual registered account
+    res = await db.execute(
+        select(User.id).where((User.id == target_chat_id) | (User.telegram_chat_id == target_chat_id)).limit(1)
+    )
+    if res.scalar_one_or_none():
+        raise HTTPException(status_code=401, detail="Требуется авторизация для доступа к списку отслеживания")
+
+
+@app.post("/api/v2/search", response_model=SearchResponse, dependencies=[Depends(rate_limit(30, 60, "search"))])
 async def universal_search(req: SearchRequest, db: AsyncSession = Depends(get_db)):
     """Universal search across all destinations, dates, and pax combinations
     powered by Dual-Engine architecture (DB cache + on-demand live scraper).
@@ -296,21 +370,38 @@ async def universal_search(req: SearchRequest, db: AsyncSession = Depends(get_db
 
 @app.post("/api/v2/watchlist", response_model=WatchlistItemResponse)
 async def create_or_update_watchlist(
-    req: WatchlistCreateRequest, db: AsyncSession = Depends(get_db)
+    req: WatchlistCreateRequest,
+    db: AsyncSession = Depends(get_db),
+    current_user: Optional[User] = Depends(get_optional_current_user),
 ):
     """Subscribes user to price drops on a specific tour cohort."""
+    await _verify_watchlist_access(db, req.user_chat_id, current_user)
     return await WatchlistService.add_to_watchlist(db, req)
 
 
 @app.get("/api/v2/watchlist/{user_chat_id}", response_model=WatchlistListResponse)
-async def get_user_watchlist(user_chat_id: str, db: AsyncSession = Depends(get_db)):
+async def get_user_watchlist(
+    user_chat_id: str,
+    db: AsyncSession = Depends(get_db),
+    current_user: Optional[User] = Depends(get_optional_current_user),
+):
     """Retrieves all active alerts for a user/chat ID."""
+    await _verify_watchlist_access(db, user_chat_id, current_user)
     return await WatchlistService.get_user_watchlist(db, user_chat_id)
 
 
 @app.delete("/api/v2/watchlist/{watch_id}")
-async def delete_watchlist_item(watch_id: str, db: AsyncSession = Depends(get_db)):
+async def delete_watchlist_item(
+    watch_id: str,
+    db: AsyncSession = Depends(get_db),
+    current_user: Optional[User] = Depends(get_optional_current_user),
+):
     """Unsubscribes / removes a tour cohort from user watchlist."""
+    wl_res = await db.execute(select(WatchlistItem.user_chat_id).where(WatchlistItem.watch_id == watch_id))
+    owner_chat_id = wl_res.scalar_one_or_none()
+    if owner_chat_id is None:
+        raise HTTPException(status_code=404, detail="Watchlist item not found")
+    await _verify_watchlist_access(db, owner_chat_id, current_user)
     deleted = await WatchlistService.delete_watchlist_item(db, watch_id)
     if not deleted:
         raise HTTPException(status_code=404, detail="Watchlist item not found")
@@ -322,14 +413,20 @@ async def update_watchlist_item(
     watch_id: str,
     req: WatchlistUpdateRequest,
     db: AsyncSession = Depends(get_db),
+    current_user: Optional[User] = Depends(get_optional_current_user),
 ):
     """Updates target price and notification threshold settings for a watched hotel."""
+    wl_res = await db.execute(select(WatchlistItem.user_chat_id).where(WatchlistItem.watch_id == watch_id))
+    owner_chat_id = wl_res.scalar_one_or_none()
+    if owner_chat_id is None:
+        raise HTTPException(status_code=404, detail="Watchlist item not found")
+    await _verify_watchlist_access(db, owner_chat_id, current_user)
     return await WatchlistService.update_watchlist_item(db, watch_id, req)
 
 
-@app.post("/api/v2/watchlist/trigger-check")
+@app.post("/api/v2/watchlist/trigger-check", dependencies=[Depends(require_admin)])
 async def trigger_watchlist_check():
-    """Manual / webhook trigger for the background alert worker."""
+    """Manual / webhook trigger for the background alert worker (ADMIN only)."""
     alerts_count = await scheduler.run_check_cycle()
     return {"status": "ok", "alerts_dispatched": alerts_count}
 
@@ -664,34 +761,34 @@ async def get_filter_hotels_catalog(
     )
 
 
-@app.get("/api/v2/monitors")
+@app.get("/api/v2/monitors", dependencies=[Depends(require_admin)])
 async def list_monitors(db: AsyncSession = Depends(get_db)):
     """Returns all 24/7 filter monitors with live status, offer counts, and last scrape time."""
     return await FilterMonitorService.get_all_monitors(db)
 
 
-@app.post("/api/v2/monitors/{monitor_id}/run-now")
+@app.post("/api/v2/monitors/{monitor_id}/run-now", dependencies=[Depends(require_admin)])
 async def run_single_monitor_now(monitor_id: str, db: AsyncSession = Depends(get_db)):
-    """Manually triggers an immediate scrape for a given filter monitor."""
+    """Manually triggers an immediate scrape for a given filter monitor (ADMIN only)."""
     return await FilterMonitorService.run_single_monitor(db, monitor_id)
 
 
-@app.post("/api/v2/monitors/run-all-now")
+@app.post("/api/v2/monitors/run-all-now", dependencies=[Depends(require_admin)])
 async def run_all_monitors_now(db: AsyncSession = Depends(get_db)):
-    """Triggers an immediate hourly pass across all 22 active canonical monitors."""
+    """Triggers an immediate hourly pass across all active canonical monitors (ADMIN only)."""
     return await FilterMonitorService.run_all_hourly_monitors()
 
 
-@app.post("/api/v2/monitors/rebuild-dashboards")
+@app.post("/api/v2/monitors/rebuild-dashboards", dependencies=[Depends(require_admin)])
 async def rebuild_dashboards_on_server(db: AsyncSession = Depends(get_db)):
-    """Rebuilds HTML dashboards, hotel series, and catalog on the server from DB snapshots."""
+    """Rebuilds HTML dashboards, hotel series, and catalog on the server from DB snapshots (ADMIN only)."""
     from app.services.site_rebuilder import SiteRebuilderService
     return await SiteRebuilderService.rebuild_all(db)
 
 
-@app.post("/api/v2/monitors")
+@app.post("/api/v2/monitors", dependencies=[Depends(require_admin)])
 async def create_custom_monitor(data: dict, db: AsyncSession = Depends(get_db)):
-    """Registers a new user-defined filter for hourly monitoring."""
+    """Registers a new user-defined filter for hourly monitoring (ADMIN only)."""
     m = await FilterMonitorService.create_custom_monitor(
         db,
         monitor_id=data.get("id") or f"custom_{uuid.uuid4().hex[:8]}",

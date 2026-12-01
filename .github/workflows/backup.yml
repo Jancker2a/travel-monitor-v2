@@ -1,0 +1,69 @@
+name: Daily PostgreSQL Backup
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: travel-monitor-daily-backup
+  cancel-in-progress: false
+
+jobs:
+  pg-backup:
+    name: Dump, Verify & Archive PostgreSQL
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Install PostgreSQL 18 client tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y curl ca-certificates gnupg lsb-release
+          sudo install -d /usr/share/postgresql-common/pgdg
+          sudo curl -o /usr/share/postgresql-common/pgdg/apt.postgresql.org.asc --fail https://www.postgresql.org/media/keys/ACCC4CF8.asc
+          echo "deb [signed-by=/usr/share/postgresql-common/pgdg/apt.postgresql.org.asc] https://apt.postgresql.org/pub/repos/apt $(lsb_release -cs)-pgdg main" | sudo tee /etc/apt/sources.list.d/pgdg.list
+          sudo apt-get update
+          sudo apt-get install -y postgresql-client-18
+
+      - name: Dump & verify PostgreSQL archive
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+        run: |
+          set -euo pipefail
+          DUMP_FILE="travel-monitor-$(date -u +%Y-%m-%d_%H%M).dump"
+          LIBPQ_URL=$(python3 -c '
+          import os, urllib.parse
+          u = os.environ["DATABASE_URL"].replace("postgresql+asyncpg://", "postgresql://")
+          p = urllib.parse.urlsplit(u)
+          q = urllib.parse.parse_qs(p.query)
+          if "ssl" in q and "sslmode" not in q:
+              q["sslmode"] = q.pop("ssl")
+          q.pop("channel_binding", None)
+          q.setdefault("sslmode", ["require"])
+          print(urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, urllib.parse.urlencode(q, doseq=True), p.fragment)))
+          ')
+          pg_dump -Fc -Z 6 --no-owner --no-privileges -f "$DUMP_FILE" "$LIBPQ_URL"
+          pg_restore --list "$DUMP_FILE" | head -n 30
+          ls -lh "$DUMP_FILE"
+          echo "DUMP_FILE=$DUMP_FILE" >> "$GITHUB_ENV"
+
+      - name: Upload 14-day GitHub backup artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: travel-monitor-pg-backup-${{ github.run_number }}
+          path: ${{ env.DUMP_FILE }}
+          retention-days: 14
+
+      - name: Sync backup to Railway S3 Bucket (if configured)
+        if: ${{ secrets.RAILWAY_BUCKET_ENDPOINT != '' && secrets.RAILWAY_BUCKET_NAME != '' }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.RAILWAY_BUCKET_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.RAILWAY_BUCKET_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: ${{ secrets.RAILWAY_BUCKET_REGION || 'iad' }}
+          ENDPOINT: ${{ secrets.RAILWAY_BUCKET_ENDPOINT }}
+          BUCKET: ${{ secrets.RAILWAY_BUCKET_NAME }}
+        run: |
+          set -euo pipefail
+          aws s3 cp "$DUMP_FILE" "s3://${BUCKET}/backups/${DUMP_FILE}" --endpoint-url "$ENDPOINT"
+          echo "✅ Uploaded backup to s3://${BUCKET}/backups/${DUMP_FILE}"

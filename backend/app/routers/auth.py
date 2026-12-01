@@ -15,6 +15,7 @@ from app.schemas.auth import (
     TestTelegramRequest,
     TestTelegramResponse,
 )
+from app.core.rate_limit import rate_limit
 from app.services.auth_service import (
     AuthService,
     get_current_user,
@@ -26,11 +27,12 @@ router = APIRouter(prefix="/api/v2/auth", tags=["Authentication & Security"])
 
 @router.get("/admin-status", response_model=AdminStatusResponse)
 async def get_admin_status(db: AsyncSession = Depends(get_db)):
-    """Checks whether the system has an onboarded administrator."""
-    return await AuthService.get_admin_status(db)
+    """Checks whether the system has an onboarded administrator (without exposing PII email)."""
+    st = await AuthService.get_admin_status(db)
+    return AdminStatusResponse(has_admin=bool(st.get("has_admin")), admin_email=None)
 
 
-@router.post("/claim-admin", response_model=UserProfileResponse)
+@router.post("/claim-admin", response_model=UserProfileResponse, dependencies=[Depends(rate_limit(10, 300, "auth_claim_admin"))])
 async def claim_admin(
     req: Optional[ClaimAdminRequest] = None,
     current_user: User = Depends(get_current_user),
@@ -41,13 +43,13 @@ async def claim_admin(
     return await AuthService.claim_admin(db, current_user, admin_key=admin_key)
 
 
-@router.post("/register", response_model=TokenResponse, status_code=status.HTTP_201_CREATED)
+@router.post("/register", response_model=TokenResponse, status_code=status.HTTP_201_CREATED, dependencies=[Depends(rate_limit(10, 300, "auth_register"))])
 async def register(req: UserRegisterRequest, db: AsyncSession = Depends(get_db)):
     """Registers a new user account and returns JWT credentials."""
     return await AuthService.register(db, req)
 
 
-@router.post("/login", response_model=TokenResponse)
+@router.post("/login", response_model=TokenResponse, dependencies=[Depends(rate_limit(15, 300, "auth_login"))])
 async def login(req: UserLoginRequest, db: AsyncSession = Depends(get_db)):
     """Authenticates user with email & password, returning JWT access & refresh tokens."""
     return await AuthService.login(db, req)
@@ -115,7 +117,7 @@ async def update_me(
     return UserProfileResponse.model_validate(current_user)
 
 
-@router.post("/test-digest")
+@router.post("/test-digest", dependencies=[Depends(rate_limit(10, 300, "auth_test_tg"))])
 async def test_daily_digest(
     current_user: User = Depends(get_current_user),
     db: AsyncSession = Depends(get_db),
@@ -126,7 +128,7 @@ async def test_daily_digest(
 
 
 
-@router.post("/test-telegram", response_model=TestTelegramResponse)
+@router.post("/test-telegram", response_model=TestTelegramResponse, dependencies=[Depends(rate_limit(10, 300, "auth_test_tg"))])
 async def test_telegram_connection(
     req: TestTelegramRequest,
     current_user: User = Depends(get_current_user),

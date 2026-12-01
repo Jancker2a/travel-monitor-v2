@@ -301,7 +301,7 @@ export async function addToWatchlist(data: {
 }): Promise<WatchlistItem> {
   const resp = await fetch(`${API_BASE}/api/v2/watchlist`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", ...getAuthHeaders() },
     body: JSON.stringify(data),
   });
   if (!resp.ok) {
@@ -311,7 +311,9 @@ export async function addToWatchlist(data: {
 }
 
 export async function getWatchlist(userId: string): Promise<{ total: number; items: WatchlistItem[] }> {
-  const resp = await fetch(`${API_BASE}/api/v2/watchlist/${userId}`);
+  const resp = await fetch(`${API_BASE}/api/v2/watchlist/${userId}`, {
+    headers: getAuthHeaders(),
+  });
   if (!resp.ok) {
     throw new Error(`Ошибка загрузки Watchlist (${resp.status})`);
   }
@@ -513,7 +515,9 @@ export async function getHotelNormalizedHistory(hotelId: string): Promise<any> {
 }
 
 export async function getFilterMonitors(): Promise<any[]> {
-  const resp = await fetch(`${API_BASE}/api/v2/monitors`);
+  const resp = await fetch(`${API_BASE}/api/v2/monitors`, {
+    headers: getAuthHeaders(),
+  });
   if (!resp.ok) {
     throw new Error(`Ошибка загрузки мониторов фильтров (${resp.status})`);
   }
@@ -523,6 +527,7 @@ export async function getFilterMonitors(): Promise<any[]> {
 export async function runMonitorNow(monitorId: string): Promise<any> {
   const resp = await fetch(`${API_BASE}/api/v2/monitors/${encodeURIComponent(monitorId)}/run-now`, {
     method: "POST",
+    headers: getAuthHeaders(),
   });
   if (!resp.ok) {
     throw new Error(`Ошибка запуска монитора (${resp.status})`);
@@ -533,7 +538,7 @@ export async function runMonitorNow(monitorId: string): Promise<any> {
 export async function createCustomMonitor(data: any): Promise<any> {
   const resp = await fetch(`${API_BASE}/api/v2/monitors`, {
     method: "POST",
-    headers: { "Content-Type": "application/json" },
+    headers: { "Content-Type": "application/json", ...getAuthHeaders() },
     body: JSON.stringify(data),
   });
   if (!resp.ok) {
