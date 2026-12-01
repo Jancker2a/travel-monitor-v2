@@ -545,28 +545,46 @@ class TelegramService:
             }
 
         tg_url = f"https://api.telegram.org/bot{token}/sendMessage"
-        payload = {
-            "chat_id": str(chat_id).strip(),
-            "text": full_text,
-            "parse_mode": "HTML",
-            "disable_web_page_preview": True,
-        }
+
+        # Split sections into <= 3600-char chunks on block boundaries so HTML tags are never broken
+        chunks: list[str] = []
+        current_chunk: list[str] = []
+        current_len = 0
+        max_chunk_len = 3600
+        for block in sections:
+            block_len = len(block) + 1
+            if current_chunk and current_len + block_len > max_chunk_len:
+                chunks.append("\n".join(current_chunk))
+                current_chunk = [block]
+                current_len = block_len
+            else:
+                current_chunk.append(block)
+                current_len += block_len
+        if current_chunk:
+            chunks.append("\n".join(current_chunk))
 
         try:
             async with httpx.AsyncClient(timeout=15.0) as client:
-                resp = await client.post(tg_url, json=payload)
-                if resp.status_code == 200:
-                    return {
-                        "success": True,
-                        "simulated": False,
-                        "message": "Ежедневный дайджест успешно доставлен в ваш Telegram!",
-                        "chat_id": chat_id,
+                for idx, chunk_text in enumerate(chunks):
+                    payload = {
+                        "chat_id": str(chat_id).strip(),
+                        "text": chunk_text,
+                        "parse_mode": "HTML",
+                        "disable_web_page_preview": True,
                     }
-                err_desc = resp.json().get("description", resp.text)
+                    resp = await client.post(tg_url, json=payload)
+                    if resp.status_code != 200:
+                        err_desc = resp.json().get("description", resp.text)
+                        return {
+                            "success": False,
+                            "simulated": False,
+                            "message": f"Ошибка Telegram (часть {idx + 1}/{len(chunks)}): {err_desc}",
+                            "chat_id": chat_id,
+                        }
                 return {
-                    "success": False,
+                    "success": True,
                     "simulated": False,
-                    "message": f"Ошибка Telegram: {err_desc}",
+                    "message": f"Ежедневный дайджест успешно доставлен в ваш Telegram ({len(chunks)} сообщ.)!",
                     "chat_id": chat_id,
                 }
         except Exception as e:

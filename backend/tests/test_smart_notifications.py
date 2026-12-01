@@ -88,3 +88,62 @@ async def test_sniper_digest_scope_last_minute_opt_in_and_antirepeat(setup_test_
         assert payload["success"] is True
         assert payload["last_minute_deals"] == []
         assert all(d.get("filter_id") in ("turkey_7_10", "filter_turkey_7_10", "turkey_7_10_days") for d in payload["top_drops"])
+
+
+@pytest.mark.asyncio
+async def test_telegram_daily_digest_splits_long_messages(monkeypatch):
+    from app.services.telegram_service import TelegramService
+
+    sent_chunks = []
+
+    class _FakeResp:
+        status_code = 200
+        def json(self):
+            return {"ok": True}
+
+    class _FakeClient:
+        def __init__(self, *args, **kwargs):
+            pass
+        async def __aenter__(self):
+            return self
+        async def __aexit__(self, *args):
+            pass
+        async def post(self, url, json=None):
+            sent_chunks.append(json["text"])
+            return _FakeResp()
+
+    monkeypatch.setattr(TelegramService, "get_bot_token", classmethod(lambda cls: "123456:TESTTOKEN"))
+    monkeypatch.setattr("app.services.telegram_service.httpx.AsyncClient", _FakeClient)
+
+    long_cards = [
+        {
+            "hotel_name": f"Grand Resort & Spa {i}",
+            "country": "Турция",
+            "region": "Анталия",
+            "stars": 5,
+            "current_price_pln": 4500.0,
+            "previous_price_pln": 5200.0,
+            "drop_pln": 700.0,
+            "drop_pct": 13.5,
+            "checkin_date": "2027-06-15",
+            "duration_nights": 7,
+            "airport_code": "WAW",
+            "offer_url": "https://fly.pl/wycieczka/very-long-url-" + ("x" * 280),
+            "filter_title": "Турция 7-10 ночей",
+        }
+        for i in range(15)
+    ]
+
+    res = await TelegramService.send_daily_digest(
+        chat_id="999",
+        user_name="Test",
+        watchlist_items=[],
+        top_drops=long_cards[:10],
+        hot_deals=long_cards[5:15],
+        historic_lows=[],
+        max_offers=10,
+        is_test=True,
+    )
+    assert res["success"] is True
+    assert len(sent_chunks) >= 2
+    assert all(len(c) <= 4096 for c in sent_chunks)
