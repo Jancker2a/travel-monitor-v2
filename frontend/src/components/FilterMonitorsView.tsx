@@ -27,6 +27,7 @@ interface Props {
 export const FilterMonitorsView: React.FC<Props> = ({ onSelectMonitor }) => {
   const [monitors, setMonitors] = useState<MonitorItem[]>([]);
   const [isLoading, setIsLoading] = useState(false);
+  const [loadError, setLoadError] = useState<string | null>(null);
   const [activeGroup, setActiveGroup] = useState<string>("all");
   const [runningId, setRunningId] = useState<string | null>(null);
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
@@ -39,11 +40,13 @@ export const FilterMonitorsView: React.FC<Props> = ({ onSelectMonitor }) => {
 
   const loadMonitors = async () => {
     setIsLoading(true);
+    setLoadError(null);
     try {
       const data = await getFilterMonitors();
       setMonitors(data);
-    } catch (err) {
+    } catch (err: any) {
       console.error("Failed to load monitors:", err);
+      setLoadError(err?.message || "Не удалось загрузить список радаров");
     } finally {
       setIsLoading(false);
     }
@@ -169,7 +172,21 @@ export const FilterMonitorsView: React.FC<Props> = ({ onSelectMonitor }) => {
       </div>
 
       {/* Monitors Grid */}
-      {isLoading && monitors.length === 0 ? (
+      {loadError ? (
+        <div className="bg-rose-50 border border-rose-200 rounded-2xl p-5 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-2.5 text-rose-700 text-xs font-bold">
+            <AlertCircle className="w-4 h-4 shrink-0" />
+            <span>{loadError}</span>
+          </div>
+          <button
+            type="button"
+            onClick={loadMonitors}
+            className="px-3 py-1.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer shrink-0"
+          >
+            Повторить
+          </button>
+        </div>
+      ) : isLoading && monitors.length === 0 ? (
         <LoadingSpinner
           variant="card"
           size="lg"
