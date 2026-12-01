@@ -376,9 +376,46 @@ class LiveScraperService:
         return []
 
     @classmethod
+    async def _fetch_page_html_via_playwright(cls, url: str, timeout_seconds: float = 25.0) -> Optional[str]:
+        """Fallback using real Chromium TLS & browser cookies when httpx receives 403/503."""
+        try:
+            from playwright.async_api import async_playwright
+        except ImportError:
+            return None
+
+        try:
+            async with async_playwright() as p:
+                browser = await p.chromium.launch(
+                    headless=True,
+                    args=["--no-sandbox", "--disable-blink-features=AutomationControlled"],
+                )
+                try:
+                    context = await browser.new_context(
+                        user_agent=cls.DEFAULT_HEADERS["User-Agent"],
+                        locale="pl-PL",
+                        viewport={"width": 1366, "height": 900},
+                    )
+                    page = await context.new_page()
+                    resp = await page.goto(url, wait_until="domcontentloaded", timeout=int(timeout_seconds * 1000))
+                    if resp and resp.status >= 400:
+                        logger.warning(f"Playwright fallback got HTTP {resp.status} for {url}")
+                        return None
+                    try:
+                        await page.wait_for_selector(".card-offer-search", timeout=7000)
+                    except Exception:
+                        pass
+                    return await page.content()
+                finally:
+                    await browser.close()
+        except Exception as pw_err:
+            logger.warning(f"Playwright fallback failed for {url}: {pw_err}")
+            return None
+
+    @classmethod
     async def fetch_page_html(cls, url: str, timeout_seconds: float = 12.0) -> Optional[str]:
-        """Performs async HTTP GET request to Fly.pl with retry and browser simulation."""
+        """Performs async HTTP GET request to Fly.pl with Playwright fallback on 403/503."""
         async with cls._get_scrape_semaphore():
+            should_try_pw = False
             async with httpx.AsyncClient(
                 headers=cls.DEFAULT_HEADERS,
                 cookies=cls.DEFAULT_COOKIES,
@@ -390,8 +427,14 @@ class LiveScraperService:
                     if resp.status_code == 200:
                         return resp.text
                     logger.warning(f"Fly.pl responded with HTTP {resp.status_code} for URL: {url}")
+                    if resp.status_code in (403, 503):
+                        should_try_pw = True
                 except Exception as e:
                     logger.error(f"HTTP request failed for {url}: {e}")
+
+            if should_try_pw:
+                logger.info(f"🛡️ Retrying {url} via Playwright Chromium fallback...")
+                return await cls._fetch_page_html_via_playwright(url)
             return None
 
     @classmethod

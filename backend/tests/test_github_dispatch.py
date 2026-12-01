@@ -61,3 +61,35 @@ async def test_trigger_monitoring_workflow_success(monkeypatch):
     assert len(calls) == 1
     assert calls[0][0].endswith("/actions/workflows/monitoring.yml/dispatches")
     assert calls[0][2] == {"ref": "main"}
+
+
+@pytest.mark.asyncio
+async def test_fetch_page_html_falls_back_to_playwright_on_403(monkeypatch):
+    from app.services.live_scraper import LiveScraperService
+
+    class _Fake403Resp:
+        status_code = 403
+        text = "<html><title>403 Forbidden</title></html>"
+
+    class _FakeClient:
+        def __init__(self, *args, **kwargs):
+            pass
+        async def __aenter__(self):
+            return self
+        async def __aexit__(self, *args):
+            pass
+        async def get(self, url):
+            return _Fake403Resp()
+
+    pw_calls = []
+
+    async def _fake_pw(cls, url, timeout_seconds=25.0):
+        pw_calls.append(url)
+        return "<html><div class='card-offer-search'>ok</div></html>"
+
+    monkeypatch.setattr("app.services.live_scraper.httpx.AsyncClient", _FakeClient)
+    monkeypatch.setattr(LiveScraperService, "_fetch_page_html_via_playwright", classmethod(_fake_pw))
+
+    html = await LiveScraperService.fetch_page_html("https://fly.pl/szukaj-wycieczek/?test=1")
+    assert pw_calls == ["https://fly.pl/szukaj-wycieczek/?test=1"]
+    assert "card-offer-search" in html
