@@ -97,6 +97,12 @@ async def update_me(
         current_user.digest_include_hot_deals = req.digest_include_hot_deals
     if req.digest_include_historic_lows is not None:
         current_user.digest_include_historic_lows = req.digest_include_historic_lows
+    if req.digest_include_last_minute is not None:
+        current_user.digest_include_last_minute = req.digest_include_last_minute
+    if req.digest_filter_ids is not None:
+        import json
+        cleaned_fids = [str(f).strip() for f in req.digest_filter_ids if str(f).strip()]
+        current_user.digest_filter_ids_json = json.dumps(cleaned_fids)
     if req.digest_min_deal_score is not None:
         current_user.digest_min_deal_score = req.digest_min_deal_score
     if req.digest_max_offers is not None:

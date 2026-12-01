@@ -1,4 +1,4 @@
-from typing import Optional
+from typing import List, Optional
 from datetime import datetime
 from pydantic import BaseModel, EmailStr, Field, ConfigDict
 
@@ -35,6 +35,8 @@ class UserProfileResponse(BaseModel):
     digest_include_top_drops: bool = True
     digest_include_hot_deals: bool = True
     digest_include_historic_lows: bool = True
+    digest_include_last_minute: bool = False
+    digest_filter_ids: List[str] = Field(default_factory=list)
     digest_min_deal_score: int = 80
     digest_max_offers: int = 5
     digest_only_if_changes: bool = True
@@ -58,6 +60,8 @@ class UserUpdateRequest(BaseModel):
     digest_include_top_drops: Optional[bool] = None
     digest_include_hot_deals: Optional[bool] = None
     digest_include_historic_lows: Optional[bool] = None
+    digest_include_last_minute: Optional[bool] = None
+    digest_filter_ids: Optional[List[str]] = None
     digest_min_deal_score: Optional[int] = None
     digest_max_offers: Optional[int] = None
     digest_only_if_changes: Optional[bool] = None

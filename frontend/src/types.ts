@@ -16,6 +16,8 @@ export interface UserProfile {
   digest_include_top_drops?: boolean;
   digest_include_hot_deals?: boolean;
   digest_include_historic_lows?: boolean;
+  digest_include_last_minute?: boolean;
+  digest_filter_ids?: string[];
   digest_min_deal_score?: number;
   digest_max_offers?: number;
   digest_only_if_changes?: boolean;

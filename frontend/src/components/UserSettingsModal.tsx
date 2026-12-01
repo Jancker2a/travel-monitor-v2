@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { UserProfile } from "../types";
 import { updateUserProfile, sendTestTelegram, sendTestDailyDigest } from "../services/api";
+import { FILTER_PRESETS } from "../constants/presets";
 import { ResponsiveModal } from "./common/ResponsiveModal";
 
 interface Props {
@@ -44,6 +45,8 @@ export const UserSettingsModal: React.FC<Props> = ({
   const [includeTopDrops, setIncludeTopDrops] = useState(currentUser.digest_include_top_drops !== false);
   const [includeHotDeals, setIncludeHotDeals] = useState(currentUser.digest_include_hot_deals !== false);
   const [includeHistoricLows, setIncludeHistoricLows] = useState(currentUser.digest_include_historic_lows !== false);
+  const [includeLastMinute, setIncludeLastMinute] = useState(currentUser.digest_include_last_minute === true);
+  const [selectedFilterIds, setSelectedFilterIds] = useState<string[]>(currentUser.digest_filter_ids || []);
   const [minDealScore, setMinDealScore] = useState<number>(currentUser.digest_min_deal_score || 80);
   const [maxOffers, setMaxOffers] = useState<number>(currentUser.digest_max_offers || 5);
   const [onlyIfChanges, setOnlyIfChanges] = useState(currentUser.digest_only_if_changes !== false);
@@ -81,6 +84,8 @@ export const UserSettingsModal: React.FC<Props> = ({
         digest_include_top_drops: includeTopDrops,
         digest_include_hot_deals: includeHotDeals,
         digest_include_historic_lows: includeHistoricLows,
+        digest_include_last_minute: includeLastMinute,
+        digest_filter_ids: selectedFilterIds,
         digest_min_deal_score: minDealScore,
         digest_max_offers: maxOffers,
         digest_only_if_changes: onlyIfChanges,
@@ -161,6 +166,8 @@ export const UserSettingsModal: React.FC<Props> = ({
         digest_include_top_drops: includeTopDrops,
         digest_include_hot_deals: includeHotDeals,
         digest_include_historic_lows: includeHistoricLows,
+        digest_include_last_minute: includeLastMinute,
+        digest_filter_ids: selectedFilterIds,
         digest_min_deal_score: minDealScore,
         digest_max_offers: maxOffers,
         digest_only_if_changes: onlyIfChanges,
@@ -554,6 +561,61 @@ export const UserSettingsModal: React.FC<Props> = ({
                     🏆 Рекордные минимумы
                   </span>
                 </label>
+
+                <label className="min-h-[44px] sm:col-span-2 flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/40 cursor-pointer hover:bg-slate-100/60 dark:hover:bg-slate-800">
+                  <input
+                    type="checkbox"
+                    checked={includeLastMinute}
+                    onChange={(e) => setIncludeLastMinute(e.target.checked)}
+                    className="rounded text-amber-500 focus:ring-amber-500 w-5 h-5 shrink-0"
+                  />
+                  <span className="text-xs font-bold text-slate-700 dark:text-slate-300">
+                    ⚡ Горящие вылеты (0–4 дня, только без наценки)
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            {/* Filter Scope */}
+            <div className="space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <label className="block text-xs font-bold text-slate-700 dark:text-slate-300">
+                  Фильтры для дайджеста ({selectedFilterIds.length === 0 ? "все активные" : `выбрано: ${selectedFilterIds.length}`})
+                </label>
+                {selectedFilterIds.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => setSelectedFilterIds([])}
+                    className="text-[11px] font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+                  >
+                    Сбросить (все)
+                  </button>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto p-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-800/30">
+                {Object.entries(FILTER_PRESETS).map(([presetId, preset]) => {
+                  const active = selectedFilterIds.includes(presetId);
+                  return (
+                    <button
+                      key={presetId}
+                      type="button"
+                      onClick={() =>
+                        setSelectedFilterIds((prev) =>
+                          prev.includes(presetId)
+                            ? prev.filter((id) => id !== presetId)
+                            : [...prev, presetId]
+                        )
+                      }
+                      className={`px-2.5 py-1.5 rounded-lg text-[11px] font-bold transition-all cursor-pointer border ${
+                        active
+                          ? "bg-blue-600 text-white border-blue-600 shadow-xs"
+                          : "bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-blue-400"
+                      }`}
+                    >
+                      {preset.title}
+                    </button>
+                  );
+                })}
               </div>
             </div>
 

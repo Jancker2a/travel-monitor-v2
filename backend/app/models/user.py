@@ -1,5 +1,5 @@
 import uuid
-from sqlalchemy import Column, String, Integer, Boolean, DateTime, func
+from sqlalchemy import Column, String, Integer, Boolean, DateTime, Text, func
 from sqlalchemy.orm import relationship
 from app.database import Base
 
@@ -25,6 +25,9 @@ class User(Base):
     digest_include_top_drops = Column(Boolean, default=True, nullable=False)
     digest_include_hot_deals = Column(Boolean, default=True, nullable=False)
     digest_include_historic_lows = Column(Boolean, default=True, nullable=False)
+    digest_include_last_minute = Column(Boolean, default=False, nullable=False)
+    digest_filter_ids_json = Column(Text, nullable=True)
+    digest_recent_hotels_json = Column(Text, nullable=True)
     digest_min_deal_score = Column(Integer, default=80, nullable=False)
     digest_max_offers = Column(Integer, default=5, nullable=False)
     digest_only_if_changes = Column(Boolean, default=True, nullable=False)
@@ -41,6 +44,17 @@ class User(Base):
     # Relationships
     monitors = relationship("UserMonitor", back_populates="user", cascade="all, delete-orphan")
     dashboard_subscriptions = relationship("DashboardAlertSubscription", back_populates="user", cascade="all, delete-orphan")
+
+    @property
+    def digest_filter_ids(self) -> list:
+        if not self.digest_filter_ids_json:
+            return []
+        try:
+            import json
+            val = json.loads(self.digest_filter_ids_json)
+            return val if isinstance(val, list) else []
+        except Exception:
+            return []
 
     def __repr__(self) -> str:
         return f"<User {self.email} ({self.role})>"

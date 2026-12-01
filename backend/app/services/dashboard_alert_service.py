@@ -2,7 +2,7 @@ import logging
 import uuid
 from typing import Dict, Any, List, Optional
 from datetime import datetime, timezone, timedelta
-from sqlalchemy import select, text, and_, desc
+from sqlalchemy import select, text, and_, desc, bindparam
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.models.user import User
@@ -346,6 +346,57 @@ class DashboardAlertService:
         cutoff_dt = datetime.now(timezone.utc) - timedelta(hours=48)
         seen_hotel_ids = set()
 
+        is_pg = (db.bind.dialect.name == "postgresql") if db.bind else False
+        from app.services.timeline_service import get_all_filter_id_variants
+
+        selected_fids = getattr(user, "digest_filter_ids", None) or []
+        allowed_fids: Optional[List[str]] = None
+        if selected_fids:
+            expanded = set()
+            for sf in selected_fids:
+                expanded.update(get_all_filter_id_variants(str(sf)))
+            if expanded:
+                allowed_fids = sorted(expanded)
+
+        filter_clause = (
+            ("AND oc.filter_id = ANY(:allowed_fids)" if is_pg else "AND oc.filter_id IN :allowed_fids")
+            if allowed_fids
+            else ""
+        )
+
+        # 72h anti-repeat map: {hotel_id: {"price": float, "sent_at": iso}}
+        recent_hotels: Dict[str, Dict[str, Any]] = {}
+        raw_recent = getattr(user, "digest_recent_hotels_json", None)
+        if raw_recent:
+            try:
+                import json
+                parsed_recent = json.loads(raw_recent)
+                if isinstance(parsed_recent, dict):
+                    now_utc_cmp = datetime.now(timezone.utc)
+                    for hid, info in parsed_recent.items():
+                        if not isinstance(info, dict):
+                            continue
+                        sent_str = info.get("sent_at")
+                        if not sent_str:
+                            continue
+                        sent_dt = datetime.fromisoformat(str(sent_str).replace("Z", "+00:00"))
+                        if sent_dt.tzinfo is None:
+                            sent_dt = sent_dt.replace(tzinfo=timezone.utc)
+                        if (now_utc_cmp - sent_dt).total_seconds() <= 72 * 3600:
+                            recent_hotels[str(hid)] = info
+            except Exception:
+                recent_hotels = {}
+
+        def _is_recent_repeat(h_id: str, curr_price: float) -> bool:
+            prev_info = recent_hotels.get(str(h_id))
+            if not prev_info:
+                return False
+            prev_p = float(prev_info.get("price") or 0.0)
+            if prev_p <= 0 or curr_price <= 0:
+                return True
+            # Allow repeat only if price dropped at least 4% further
+            return curr_price > prev_p * 0.96
+
         # 1. Watchlist items
         watchlist_items = []
         if user.digest_include_watchlist and user.telegram_chat_id:
@@ -381,7 +432,7 @@ class DashboardAlertService:
         # 2. Top drops in database (Deduplicated by hotel, min drop >= 150 zł, min pct >= 5%)
         top_drops = []
         if user.digest_include_top_drops:
-            drops_query = text("""
+            drops_query = text(f"""
                 WITH ranked_snaps AS (
                     SELECT 
                         ps.cohort_id,
@@ -421,6 +472,8 @@ class DashboardAlertService:
                       AND prev.total_price_pln > curr.total_price_pln
                       AND ((prev.total_price_pln - curr.total_price_pln) / prev.total_price_pln) >= 0.05
                       AND (prev.total_price_pln - curr.total_price_pln) >= 150.0
+                      AND COALESCE(h.ta_rating, 4.0) >= 3.8
+                      {filter_clause}
                 )
                 SELECT 
                     hotel_id, display_name, country, region, stars, ta_rating,
@@ -432,11 +485,17 @@ class DashboardAlertService:
                 ORDER BY drop_pct DESC
                 LIMIT :limit
             """)
+            if allowed_fids and not is_pg:
+                drops_query = drops_query.bindparams(bindparam("allowed_fids", expanding=True))
             try:
-                drops_res = await db.execute(drops_query, {"cutoff_dt": cutoff_dt, "limit": max_offers * 2})
+                drops_params: Dict[str, Any] = {"cutoff_dt": cutoff_dt, "limit": max_offers * 3}
+                if allowed_fids:
+                    drops_params["allowed_fids"] = allowed_fids
+                drops_res = await db.execute(drops_query, drops_params)
                 for r in drops_res.fetchall():
                     h_id = r[0]
-                    if h_id in seen_hotel_ids:
+                    curr_p = float(r[6])
+                    if h_id in seen_hotel_ids or _is_recent_repeat(h_id, curr_p):
                         continue
                     seen_hotel_ids.add(h_id)
                     f_id = str(r[15] or "")
@@ -468,82 +527,64 @@ class DashboardAlertService:
             except Exception as e:
                 logger.warning(f"Could not compute top drops for digest: {e}")
 
-        # 3. Hot Deals (Distinct hotels across destinations with ta_rating >= 4 or stars >= 4)
+        # 3. Hot Deals (Real Deal Score >= user.digest_min_deal_score via precomputed CatalogService)
         hot_deals = []
         if user.digest_include_hot_deals:
-            hot_query = text("""
-                WITH recent_offers AS (
-                    SELECT 
-                        h.hotel_id,
-                        h.display_name,
-                        h.country,
-                        h.region,
-                        h.stars,
-                        h.ta_rating,
-                        ps.total_price_pln,
-                        oc.destination_code,
-                        oc.checkin_date,
-                        oc.duration_nights,
-                        oc.airport_code,
-                        oc.adults,
-                        oc.children,
-                        oc.filter_id,
-                        oc.offer_url,
-                        COALESCE(fm.title, oc.filter_id, '') as filter_title,
-                        ROW_NUMBER() OVER(PARTITION BY oc.hotel_id ORDER BY ps.total_price_pln ASC) as hotel_rn
-                    FROM price_snapshots ps
-                    JOIN offer_cohorts oc ON ps.cohort_id = oc.cohort_id
-                    JOIN hotels h ON oc.hotel_id = h.hotel_id
-                    LEFT JOIN filter_monitors fm ON oc.filter_id = fm.id
-                    WHERE ps.recorded_at >= :cutoff_dt
-                      AND (h.stars >= 4 OR COALESCE(h.ta_rating, 0) >= 4.0)
-                )
-                SELECT 
-                    hotel_id, display_name, country, region, stars, ta_rating,
-                    total_price_pln, destination_code, checkin_date, duration_nights,
-                    airport_code, adults, children, filter_id, offer_url, filter_title
-                FROM recent_offers
-                WHERE hotel_rn = 1
-                ORDER BY destination_code ASC, total_price_pln ASC
-                LIMIT :limit
-            """)
             try:
-                hot_res = await db.execute(hot_query, {"cutoff_dt": cutoff_dt, "limit": max_offers * 3})
-                dest_counts = {}
-                for r in hot_res.fetchall():
-                    h_id = r[0]
-                    dest = r[7] or "other"
-                    if h_id in seen_hotel_ids:
+                from app.services.catalog_service import CatalogService
+                min_score = max(0, int(getattr(user, "digest_min_deal_score", 80) or 80))
+                target_hot_filters = selected_fids or [
+                    "turkey_7_10",
+                    "egypt_7_10",
+                    "greece_7_10",
+                    "cyprus_7_10",
+                    "spain_7_10",
+                    "uae_7_10",
+                ]
+                candidates = []
+                for fid in target_hot_filters:
+                    try:
+                        cat_res = await CatalogService.get_filter_hotels(
+                            db, filter_id=fid, sort_by="deal_score", order="desc"
+                        )
+                        for c in (cat_res.get("hotels") or [])[:15]:
+                            score_val = int(c.get("deal_score") or 0)
+                            ta_val = c.get("ta_rating")
+                            curr_p = float(c.get("current_min_price") or 0.0)
+                            if score_val < min_score:
+                                continue
+                            if ta_val is not None and float(ta_val) < 3.8:
+                                continue
+                            if curr_p <= 0:
+                                continue
+                            candidates.append((score_val, fid, cat_res.get("filter_title") or fid, c))
+                    except Exception:
                         continue
-                    if dest_counts.get(dest, 0) >= 2:
+
+                candidates.sort(key=lambda x: x[0], reverse=True)
+                for score_val, fid, f_title, c in candidates:
+                    h_id = c.get("hotel_id")
+                    curr_p = float(c.get("current_min_price") or 0.0)
+                    if not h_id or h_id in seen_hotel_ids or _is_recent_repeat(h_id, curr_p):
                         continue
                     seen_hotel_ids.add(h_id)
-                    dest_counts[dest] = dest_counts.get(dest, 0) + 1
-                    
-                    stars = int(r[4] or 4)
-                    ta = float(r[5]) if r[5] else None
-                    score = 92 if ta and ta >= 4.5 else (88 if stars >= 5 else 85)
-                    f_id = str(r[13] or "")
-                    f_url = str(r[14] or "")
-                    f_title = str(r[15] or "")
-                    ad, ch = normalize_pax(int(r[11] or 2), int(r[12] or 0), filter_id=f_id, filter_title=f_title, offer_url=f_url)
                     hot_deals.append({
                         "hotel_id": h_id,
-                        "hotel_name": r[1],
-                        "country": r[2] or "",
-                        "region": r[3] or "",
-                        "stars": stars,
-                        "ta_rating": ta,
-                        "price_pln": float(r[6]),
-                        "deal_score": score,
-                        "destination_code": dest,
-                        "checkin_date": str(r[8]),
-                        "duration_nights": int(r[9] or 7),
-                        "airport_code": str(r[10] or ""),
-                        "adults": ad,
-                        "children": ch,
-                        "filter_id": f_id,
-                        "offer_url": f_url,
+                        "hotel_name": c.get("display_name") or "Отель",
+                        "country": c.get("country") or "",
+                        "region": c.get("region") or "",
+                        "stars": int(c.get("stars") or 4),
+                        "ta_rating": c.get("ta_rating"),
+                        "price_pln": curr_p,
+                        "deal_score": score_val,
+                        "destination_code": c.get("country") or "",
+                        "checkin_date": str(c.get("cheapest_checkin_date") or ""),
+                        "duration_nights": int(c.get("cheapest_duration_nights") or 7),
+                        "airport_code": str(c.get("cheapest_airport_code") or ""),
+                        "adults": 1 if "1p" in fid or "cyprus_7_10" in fid else 2,
+                        "children": 1 if "2p_1c" in fid else 0,
+                        "filter_id": fid,
+                        "offer_url": c.get("cheapest_offer_url") or "",
                         "filter_title": f_title,
                     })
                     if len(hot_deals) >= max_offers:
@@ -554,7 +595,7 @@ class DashboardAlertService:
         # 4. Historic Lows (True all-time records in last 48h, min 2 historical snaps, distinct hotels)
         historic_lows = []
         if user.digest_include_historic_lows:
-            low_query = text("""
+            low_query = text(f"""
                 WITH cohort_min AS (
                     SELECT 
                         ps.cohort_id,
@@ -596,6 +637,8 @@ class DashboardAlertService:
                     JOIN hotels h ON oc.hotel_id = h.hotel_id
                     LEFT JOIN filter_monitors fm ON oc.filter_id = fm.id
                     WHERE ls.rn = 1
+                      AND COALESCE(h.ta_rating, 4.0) >= 3.8
+                      {filter_clause}
                 )
                 SELECT 
                     hotel_id, display_name, country, region, stars, ta_rating,
@@ -606,11 +649,17 @@ class DashboardAlertService:
                 ORDER BY total_price_pln ASC
                 LIMIT :limit
             """)
+            if allowed_fids and not is_pg:
+                low_query = low_query.bindparams(bindparam("allowed_fids", expanding=True))
             try:
-                low_res = await db.execute(low_query, {"cutoff_dt": cutoff_dt, "limit": max_offers * 2})
+                low_params: Dict[str, Any] = {"cutoff_dt": cutoff_dt, "limit": max_offers * 3}
+                if allowed_fids:
+                    low_params["allowed_fids"] = allowed_fids
+                low_res = await db.execute(low_query, low_params)
                 for r in low_res.fetchall():
                     h_id = r[0]
-                    if h_id in seen_hotel_ids:
+                    curr_p = float(r[6])
+                    if h_id in seen_hotel_ids or _is_recent_repeat(h_id, curr_p):
                         continue
                     seen_hotel_ids.add(h_id)
                     f_id = str(r[12] or "")
@@ -639,110 +688,123 @@ class DashboardAlertService:
             except Exception as e:
                 logger.warning(f"Could not compute historic lows for digest: {e}")
 
-        # 5. Last Minute Flash Section (Urgent departures in the next 0..4 days, isolated from standard horizon)
+        # 5. Last Minute Flash Section (Opt-in only, excludes markups, respects user filter scope)
         last_minute_deals = []
-        try:
-            today_d = datetime.now(timezone.utc).date()
-            max_lm_d = today_d + timedelta(days=5)
-            lm_query = text("""
-                WITH urgent_candidates AS (
-                    SELECT 
-                        h.hotel_id,
-                        h.display_name,
-                        h.country,
-                        h.region,
-                        h.stars,
-                        h.ta_rating,
-                        ps.total_price_pln,
-                        oc.destination_code,
-                        oc.checkin_date,
-                        oc.duration_nights,
-                        oc.airport_code,
-                        oc.adults,
-                        oc.children,
-                        oc.filter_id,
-                        oc.offer_url,
-                        COALESCE(fm.title, oc.filter_id, '') as filter_title,
-                        ROW_NUMBER() OVER(PARTITION BY oc.hotel_id ORDER BY ps.total_price_pln ASC) as hotel_rn
-                    FROM price_snapshots ps
-                    JOIN offer_cohorts oc ON ps.cohort_id = oc.cohort_id
-                    JOIN hotels h ON oc.hotel_id = h.hotel_id
-                    LEFT JOIN filter_monitors fm ON oc.filter_id = fm.id
-                    WHERE ps.recorded_at >= :cutoff_dt
-                      AND oc.checkin_date >= :today_d
-                      AND oc.checkin_date <= :max_lm_d
-                      AND (h.stars >= 4 OR COALESCE(h.ta_rating, 0) >= 4.0)
-                )
-                SELECT 
-                    hotel_id, display_name, country, region, stars, ta_rating,
-                    total_price_pln, destination_code, checkin_date, duration_nights,
-                    airport_code, adults, children, filter_id, offer_url, filter_title
-                FROM urgent_candidates
-                WHERE hotel_rn = 1
-                ORDER BY destination_code ASC, total_price_pln ASC
-                LIMIT :limit
-            """)
-            lm_res = await db.execute(lm_query, {
-                "cutoff_dt": cutoff_dt,
-                "today_d": today_d,
-                "max_lm_d": max_lm_d,
-                "limit": max_offers * 2
-            })
-            for r in lm_res.fetchall():
-                h_id = r[0]
-                dest = r[7] or "other"
-                stars = int(r[4] or 4)
-                ta = float(r[5]) if r[5] else None
-                score = 95 if ta and ta >= 4.5 else (90 if stars >= 5 else 86)
-                f_id = str(r[13] or "")
-                f_url = str(r[14] or "")
-                f_title = str(r[15] or "")
-                curr_price = float(r[6])
-                ad, ch = normalize_pax(int(r[11] or 2), int(r[12] or 0), filter_id=f_id, filter_title=f_title, offer_url=f_url)
-                
-                # Compute horizon arbitrage for this urgent deal
-                h_verdict = None
-                try:
-                    from app.services.horizon_arbitrage_service import HorizonArbitrageService
-                    from datetime import date
-                    chk_d = date.fromisoformat(str(r[8])) if r[8] else None
-                    ha = await HorizonArbitrageService.get_hotel_horizon_arbitrage(
-                        db=db,
-                        hotel_id=h_id,
-                        adults=ad,
-                        children=ch,
-                        duration_nights=int(r[9] or 7),
-                        checkin_date=chk_d,
-                        current_price=curr_price,
+        if getattr(user, "digest_include_last_minute", False):
+            try:
+                today_d = datetime.now(timezone.utc).date()
+                max_lm_d = today_d + timedelta(days=5)
+                lm_query = text(f"""
+                    WITH urgent_candidates AS (
+                        SELECT 
+                            h.hotel_id,
+                            h.display_name,
+                            h.country,
+                            h.region,
+                            h.stars,
+                            h.ta_rating,
+                            ps.total_price_pln,
+                            oc.destination_code,
+                            oc.checkin_date,
+                            oc.duration_nights,
+                            oc.airport_code,
+                            oc.adults,
+                            oc.children,
+                            oc.filter_id,
+                            oc.offer_url,
+                            COALESCE(fm.title, oc.filter_id, '') as filter_title,
+                            ROW_NUMBER() OVER(PARTITION BY oc.hotel_id ORDER BY ps.total_price_pln ASC) as hotel_rn
+                        FROM price_snapshots ps
+                        JOIN offer_cohorts oc ON ps.cohort_id = oc.cohort_id
+                        JOIN hotels h ON oc.hotel_id = h.hotel_id
+                        LEFT JOIN filter_monitors fm ON oc.filter_id = fm.id
+                        WHERE ps.recorded_at >= :cutoff_dt
+                          AND oc.checkin_date >= :today_d
+                          AND oc.checkin_date <= :max_lm_d
+                          AND (h.stars >= 4 OR COALESCE(h.ta_rating, 0) >= 4.0)
+                          AND COALESCE(h.ta_rating, 4.0) >= 3.8
+                          {filter_clause}
                     )
-                    h_verdict = ha.get("verdict")
-                except Exception:
-                    pass
+                    SELECT 
+                        hotel_id, display_name, country, region, stars, ta_rating,
+                        total_price_pln, destination_code, checkin_date, duration_nights,
+                        airport_code, adults, children, filter_id, offer_url, filter_title
+                    FROM urgent_candidates
+                    WHERE hotel_rn = 1
+                    ORDER BY destination_code ASC, total_price_pln ASC
+                    LIMIT :limit
+                """)
+                if allowed_fids and not is_pg:
+                    lm_query = lm_query.bindparams(bindparam("allowed_fids", expanding=True))
+                lm_params: Dict[str, Any] = {
+                    "cutoff_dt": cutoff_dt,
+                    "today_d": today_d,
+                    "max_lm_d": max_lm_d,
+                    "limit": max_offers * 3,
+                }
+                if allowed_fids:
+                    lm_params["allowed_fids"] = allowed_fids
+                lm_res = await db.execute(lm_query, lm_params)
+                for r in lm_res.fetchall():
+                    h_id = r[0]
+                    curr_price = float(r[6])
+                    if h_id in seen_hotel_ids or _is_recent_repeat(h_id, curr_price):
+                        continue
+                    dest = r[7] or "other"
+                    stars = int(r[4] or 4)
+                    ta = float(r[5]) if r[5] else None
+                    score = 95 if ta and ta >= 4.5 else (90 if stars >= 5 else 86)
+                    f_id = str(r[13] or "")
+                    f_url = str(r[14] or "")
+                    f_title = str(r[15] or "")
+                    ad, ch = normalize_pax(int(r[11] or 2), int(r[12] or 0), filter_id=f_id, filter_title=f_title, offer_url=f_url)
 
-                last_minute_deals.append({
-                    "hotel_id": h_id,
-                    "hotel_name": r[1],
-                    "country": r[2] or "",
-                    "region": r[3] or "",
-                    "stars": stars,
-                    "ta_rating": ta,
-                    "price_pln": curr_price,
-                    "deal_score": score,
-                    "destination_code": dest,
-                    "checkin_date": str(r[8]),
-                    "duration_nights": int(r[9] or 7),
-                    "airport_code": str(r[10] or ""),
-                    "adults": ad,
-                    "children": ch,
-                    "filter_id": f_id,
-                    "offer_url": f_url,
-                    "filter_title": f_title,
-                    "horizon_verdict": h_verdict,
-                })
-                if len(last_minute_deals) >= max_offers:
-                    break
-        except Exception as e:
-            logger.warning(f"Could not compute last-minute flash deals for digest: {e}")
+                    h_verdict = None
+                    try:
+                        from app.services.horizon_arbitrage_service import HorizonArbitrageService
+                        from datetime import date
+                        chk_d = date.fromisoformat(str(r[8])) if r[8] else None
+                        ha = await HorizonArbitrageService.get_hotel_horizon_arbitrage(
+                            db=db,
+                            hotel_id=h_id,
+                            adults=ad,
+                            children=ch,
+                            duration_nights=int(r[9] or 7),
+                            checkin_date=chk_d,
+                            current_price=curr_price,
+                        )
+                        h_verdict = ha.get("verdict")
+                    except Exception:
+                        pass
+
+                    if h_verdict and any(bad in str(h_verdict).lower() for bad in ("наценка", "markup", "дороже")):
+                        continue
+
+                    seen_hotel_ids.add(h_id)
+                    last_minute_deals.append({
+                        "hotel_id": h_id,
+                        "hotel_name": r[1],
+                        "country": r[2] or "",
+                        "region": r[3] or "",
+                        "stars": stars,
+                        "ta_rating": ta,
+                        "price_pln": curr_price,
+                        "deal_score": score,
+                        "destination_code": dest,
+                        "checkin_date": str(r[8]),
+                        "duration_nights": int(r[9] or 7),
+                        "airport_code": str(r[10] or ""),
+                        "adults": ad,
+                        "children": ch,
+                        "filter_id": f_id,
+                        "offer_url": f_url,
+                        "filter_title": f_title,
+                        "horizon_verdict": h_verdict,
+                    })
+                    if len(last_minute_deals) >= max_offers:
+                        break
+            except Exception as e:
+                logger.warning(f"Could not compute last-minute flash deals for digest: {e}")
 
         return {
             "success": True,
@@ -823,6 +885,23 @@ class DashboardAlertService:
                     logger.info(f"ℹ️ User {user.email} already received digest today ({today_date}). Skipping.")
                     continue
 
+            # Respect user's digest_days (ALL, WEEKDAYS, WEEKENDS)
+            if not force:
+                days_pref = (getattr(user, "digest_days", "ALL") or "ALL").upper()
+                weekday = now_warsaw.weekday()
+                if days_pref == "WEEKDAYS" and weekday >= 5:
+                    continue
+                if days_pref == "WEEKENDS" and weekday < 5:
+                    continue
+
+                # Respect user's preferred digest_time (e.g. "09:00")
+                try:
+                    target_hour = int(str(getattr(user, "digest_time", "09:00") or "09:00").split(":")[0])
+                except (ValueError, TypeError):
+                    target_hour = 9
+                if warsaw_hour < target_hour:
+                    continue
+
             # Check quiet hours if enabled (unless forced)
             if not force and user.quiet_hours_enabled:
                 q_start = getattr(user, "quiet_hours_start", 23)
@@ -842,6 +921,18 @@ class DashboardAlertService:
                 results.append({"email": user.email, "success": False, "reason": payload.get("message")})
                 continue
 
+            # Respect digest_only_if_changes: skip sending an empty/noise-free digest
+            total_items = (
+                len(payload["watchlist_items"])
+                + len(payload["top_drops"])
+                + len(payload["hot_deals"])
+                + len(payload["historic_lows"])
+                + len(payload.get("last_minute_deals", []))
+            )
+            if not force and getattr(user, "digest_only_if_changes", True) and total_items == 0:
+                logger.info(f"⏭️ Skipping digest for {user.email}: 0 matching deals today.")
+                continue
+
             resp = await TelegramService.send_daily_digest(
                 chat_id=user.telegram_chat_id,
                 user_name=user.full_name or user.email.split("@")[0],
@@ -856,6 +947,34 @@ class DashboardAlertService:
 
             if resp.get("success", False) and not resp.get("simulated", False):
                 user.last_digest_sent_at = now_utc
+                # Persist 72h anti-repeat history
+                try:
+                    import json
+                    existing = json.loads(user.digest_recent_hotels_json) if user.digest_recent_hotels_json else {}
+                    if not isinstance(existing, dict):
+                        existing = {}
+                    pruned: Dict[str, Any] = {}
+                    for k, v in existing.items():
+                        if isinstance(v, dict) and v.get("sent_at"):
+                            dt = datetime.fromisoformat(str(v["sent_at"]).replace("Z", "+00:00"))
+                            if dt.tzinfo is None:
+                                dt = dt.replace(tzinfo=timezone.utc)
+                            if (now_utc - dt).total_seconds() <= 72 * 3600:
+                                pruned[k] = v
+                    for grp in (
+                        payload["top_drops"],
+                        payload["hot_deals"],
+                        payload["historic_lows"],
+                        payload.get("last_minute_deals", []),
+                    ):
+                        for item in grp:
+                            hid = str(item.get("hotel_id") or "")
+                            p = float(item.get("current_price_pln") or item.get("price_pln") or 0.0)
+                            if hid and p > 0:
+                                pruned[hid] = {"price": p, "sent_at": now_utc.isoformat()}
+                    user.digest_recent_hotels_json = json.dumps(pruned)
+                except Exception:
+                    pass
                 await db.commit()
                 results.append({"email": user.email, "success": True, "chat_id": user.telegram_chat_id})
                 logger.info(f"✅ Daily digest successfully dispatched to {user.email}.")

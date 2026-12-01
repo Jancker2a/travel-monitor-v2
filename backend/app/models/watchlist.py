@@ -25,6 +25,7 @@ class WatchlistItem(Base):
     min_days_to_dep = Column(Integer, nullable=True, default=0)
     is_active = Column(Boolean, default=True, nullable=False)
     created_at = Column(DateTime(timezone=True), server_default=func.now())
+    last_notified_price = Column(Float, nullable=True)
     last_notified_at = Column(DateTime(timezone=True), nullable=True)
 
     # Relationships

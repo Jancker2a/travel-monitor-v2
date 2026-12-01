@@ -5,7 +5,7 @@ import re
 import hashlib
 import urllib.parse
 from collections import defaultdict
-from datetime import datetime, date, timedelta
+from datetime import datetime, date, timedelta, timezone
 from typing import List, Optional, Tuple, Dict, Any
 from fastapi import HTTPException
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -496,7 +496,23 @@ class WatchlistService:
 
             should_alert = target_reached or meets_drop_rule
 
+            # 24h anti-spam cooldown: skip repeat alert unless price dropped an extra >=3% (>=50 PLN)
+            if should_alert and watch_item.last_notified_at is not None:
+                last_at = watch_item.last_notified_at
+                if getattr(last_at, "tzinfo", None) is not None:
+                    last_at_naive = last_at.replace(tzinfo=None)
+                else:
+                    last_at_naive = last_at
+                hours_since = (now_dt - last_at_naive).total_seconds() / 3600.0
+                last_p = watch_item.last_notified_price
+                extra_drop = (last_p - curr_price) if last_p else 0.0
+                extra_drop_pct = (extra_drop / last_p * 100.0) if last_p and last_p > 0 else 0.0
+                if hours_since < 24.0 and not (extra_drop >= 50.0 and extra_drop_pct >= 3.0):
+                    should_alert = False
+
             if should_alert:
+                watch_item.last_notified_at = datetime.now(timezone.utc)
+                watch_item.last_notified_price = float(curr_price)
                 msg = (
                     f"🔔 <b>Снижение цены по вашему Watchlist!</b>\n\n"
                     f"🏨 <b>{hotel.display_name}</b> ({hotel.country})\n"
@@ -525,8 +541,6 @@ class WatchlistService:
                         message_text=msg,
                     )
                 )
-
-                watch_item.last_notified_at = now_dt
 
         await db.commit()
         return alerts
