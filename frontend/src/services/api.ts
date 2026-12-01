@@ -515,7 +515,7 @@ export async function getHotelNormalizedHistory(hotelId: string): Promise<any> {
 }
 
 export async function getFilterMonitors(): Promise<any[]> {
-  const resp = await fetch(`${API_BASE}/api/v2/monitors`, {
+  const resp = await fetch(`${API_BASE}/api/v2/filter-monitors`, {
     headers: getAuthHeaders(),
   });
   if (!resp.ok) {
@@ -525,7 +525,7 @@ export async function getFilterMonitors(): Promise<any[]> {
 }
 
 export async function runMonitorNow(monitorId: string): Promise<any> {
-  const resp = await fetch(`${API_BASE}/api/v2/monitors/${encodeURIComponent(monitorId)}/run-now`, {
+  const resp = await fetch(`${API_BASE}/api/v2/filter-monitors/${encodeURIComponent(monitorId)}/run-now`, {
     method: "POST",
     headers: getAuthHeaders(),
   });
@@ -536,7 +536,7 @@ export async function runMonitorNow(monitorId: string): Promise<any> {
 }
 
 export async function createCustomMonitor(data: any): Promise<any> {
-  const resp = await fetch(`${API_BASE}/api/v2/monitors`, {
+  const resp = await fetch(`${API_BASE}/api/v2/filter-monitors`, {
     method: "POST",
     headers: { "Content-Type": "application/json", ...getAuthHeaders() },
     body: JSON.stringify(data),

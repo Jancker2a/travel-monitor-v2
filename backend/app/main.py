@@ -774,12 +774,14 @@ async def get_filter_hotels_catalog(
     )
 
 
+@app.get("/api/v2/filter-monitors", dependencies=[Depends(require_admin)])
 @app.get("/api/v2/monitors", dependencies=[Depends(require_admin)])
 async def list_monitors(db: AsyncSession = Depends(get_db)):
     """Returns all 24/7 filter monitors with live status, offer counts, and last scrape time."""
     return await FilterMonitorService.get_all_monitors(db)
 
 
+@app.post("/api/v2/filter-monitors/{monitor_id}/run-now", dependencies=[Depends(require_admin)])
 @app.post("/api/v2/monitors/{monitor_id}/run-now", dependencies=[Depends(require_admin)])
 async def run_single_monitor_now(monitor_id: str, db: AsyncSession = Depends(get_db)):
     """Manually triggers an immediate scrape for a given filter monitor (ADMIN only)."""
@@ -806,6 +808,7 @@ async def rebuild_dashboards_on_server(db: AsyncSession = Depends(get_db)):
     return await SiteRebuilderService.rebuild_all(db)
 
 
+@app.post("/api/v2/filter-monitors", dependencies=[Depends(require_admin)])
 @app.post("/api/v2/monitors", dependencies=[Depends(require_admin)])
 async def create_custom_monitor(data: dict, db: AsyncSession = Depends(get_db)):
     """Registers a new user-defined filter for hourly monitoring (ADMIN only)."""
