@@ -56,7 +56,6 @@ jobs:
           retention-days: 14
 
       - name: Sync backup to Railway S3 Bucket (if configured)
-        if: ${{ secrets.RAILWAY_BUCKET_ENDPOINT != '' && secrets.RAILWAY_BUCKET_NAME != '' }}
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.RAILWAY_BUCKET_ACCESS_KEY_ID }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.RAILWAY_BUCKET_SECRET_ACCESS_KEY }}
@@ -65,5 +64,9 @@ jobs:
           BUCKET: ${{ secrets.RAILWAY_BUCKET_NAME }}
         run: |
           set -euo pipefail
-          aws s3 cp "$DUMP_FILE" "s3://${BUCKET}/backups/${DUMP_FILE}" --endpoint-url "$ENDPOINT"
-          echo "✅ Uploaded backup to s3://${BUCKET}/backups/${DUMP_FILE}"
+          if [ -n "${ENDPOINT:-}" ] && [ -n "${BUCKET:-}" ] && [ -n "${AWS_ACCESS_KEY_ID:-}" ]; then
+            aws s3 cp "$DUMP_FILE" "s3://${BUCKET}/backups/${DUMP_FILE}" --endpoint-url "$ENDPOINT"
+            echo "✅ Uploaded backup to s3://${BUCKET}/backups/${DUMP_FILE}"
+          else
+            echo "ℹ️ Railway S3 Bucket secrets not configured; skipping S3 mirror."
+          fi
