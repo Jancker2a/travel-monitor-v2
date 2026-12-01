@@ -14,7 +14,7 @@ from app.services import ai_market_oracle
 logger = logging.getLogger("travel_monitor_2.oracle")
 
 _ORACLE_CACHE: Dict[str, Tuple[float, Dict[str, Any]]] = {}
-_ORACLE_CACHE_TTL = 300.0  # 5 minutes
+_ORACLE_CACHE_TTL = 900.0  # 15 minutes cache (invalidated explicitly on live monitor runs)
 
 
 class OracleService:

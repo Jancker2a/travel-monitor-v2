@@ -20,9 +20,12 @@ import json
 import logging
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 from typing import Any, Dict, List, Optional
+
+_OPENAI_QUOTA_BACKOFF_UNTIL: float = 0.0
 
 try:
     from market_feature_extractor import extract_filter_features
@@ -1047,6 +1050,9 @@ def call_openai_oracle(
     """
     Invokes OpenAI Chat Completions API with dynamic model discovery and JSON mode.
     """
+    global _OPENAI_QUOTA_BACKOFF_UNTIL
+    if time.time() < _OPENAI_QUOTA_BACKOFF_UNTIL:
+        return None
     target_models = []
     explicit_model = model or os.getenv("OPENAI_MODEL")
     if explicit_model:
@@ -1155,6 +1161,13 @@ def call_openai_oracle(
         except urllib.error.HTTPError as he:
             err_body = he.read().decode("utf-8", errors="replace")[:180]
             logger.warning(f"OpenAI call with {target_model} failed: HTTP {he.code} - {err_body}.")
+            low_err = err_body.lower()
+            if he.code in (401, 402) or (
+                he.code == 429 and ("no credits" in low_err or "insufficient_quota" in low_err or "billing" in low_err)
+            ):
+                _OPENAI_QUOTA_BACKOFF_UNTIL = time.time() + 1800.0
+                logger.warning("Disabling OpenAI oracle calls for 30m due to billing/quota exhaustion.")
+                break
         except Exception as e:
             logger.warning(f"OpenAI call with {target_model} failed: {e}.")
 

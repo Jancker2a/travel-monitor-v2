@@ -4,6 +4,7 @@ from pathlib import Path
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, Depends, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text, select
 
@@ -148,19 +149,37 @@ async def _async_background_db_maintenance():
     async with AsyncSessionLocal() as db:
         try:
             from app.services.analytics_service import AnalyticsService
+            from app.services.arbitrage_service import ArbitrageService
             from app.services.catalog_service import CatalogService
             from app.services.oracle_service import OracleService
             from app.services.timeline_service import TimelineService
+
             await AnalyticsService.get_top_price_drops(db, limit=10)
             await AnalyticsService.get_offers_count_timeline(db)
             await AnalyticsService.get_airport_comparison(db, "turkey")
             await AnalyticsService.get_market_overview(db)
-            await TimelineService.get_top10_timeline(db, "turkey_7_10")
-            await CatalogService.get_filter_hotels(db, "turkey_7_10")
-            await OracleService.get_filter_oracle(db, "turkey_7_10")
-            await TimelineService.get_top10_timeline(db, "egypt_sharm_dec20_29_1p")
-            await CatalogService.get_filter_hotels(db, "egypt_sharm_dec20_29_1p")
-            await OracleService.get_filter_oracle(db, "egypt_sharm_dec20_29_1p")
+
+            for fid in (
+                "turkey_7_10",
+                "egypt_7_10",
+                "lastminute_egypt_0_4",
+                "lastminute_turkey_0_4",
+                "egypt_sharm_dec20_29_1p",
+                "greece_7_10",
+                "cyprus_7_10",
+            ):
+                try:
+                    await TimelineService.get_top10_timeline(db, fid)
+                    await CatalogService.get_filter_hotels(db, fid)
+                    await AnalyticsService.get_filter_analytics(db, fid)
+                    await AnalyticsService.get_filter_departures(db, fid)
+                    await OracleService.get_filter_oracle(db, fid)
+                except Exception as f_err:
+                    logger.debug(f"Prewarm skipped for filter {fid}: {f_err}")
+
+            await ArbitrageService.get_arbitrage_deals(db)
+            await ArbitrageService.get_arbitrage_deals(db, filter_id="turkey_7_10", country="Турция")
+            await ArbitrageService.get_arbitrage_deals(db, filter_id="lastminute_egypt_0_4", country="Египет")
             logger.info("✅ Cache prewarming completed successfully.")
         except Exception as e:
             logger.warning(f"Note on cache prewarming: {e}")
@@ -234,6 +253,9 @@ async def global_exception_handler(request: Request, exc: Exception):
         status_code=500,
         content={"error": str(exc), "type": type(exc).__name__, "traceback": tb.splitlines()[-10:]},
     )
+
+# Enable GZip compression for JSON/HTML payloads (cuts 200-400KB payloads by ~85-90%)
+app.add_middleware(GZipMiddleware, minimum_size=500, compresslevel=5)
 
 # Enable CORS for Next.js / SvelteKit / mobile frontend
 app.add_middleware(

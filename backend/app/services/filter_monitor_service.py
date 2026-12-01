@@ -183,6 +183,27 @@ class FilterMonitorService:
             monitor.last_min_price_pln = min(prices) if prices else None
             await db.commit()
 
+            # Invalidate in-memory API caches so manual/live scrapes reflect immediately
+            try:
+                from app.services.catalog_service import _CATALOG_CACHE
+                from app.services.timeline_service import _TIMELINE_CACHE
+                from app.services.oracle_service import _ORACLE_CACHE
+                from app.services.arbitrage_service import _ARBITRAGE_CACHE
+                from app.services import analytics_service as _as
+                _CATALOG_CACHE.clear()
+                _TIMELINE_CACHE.clear()
+                _ORACLE_CACHE.clear()
+                _ARBITRAGE_CACHE.clear()
+                _as._TOP_DROPS_CACHE.clear()
+                _as._AIRPORT_CACHE.clear()
+                _as._TOP10_ANALYTICS_CACHE.clear()
+                _as._FILTER_ANALYTICS_CACHE.clear()
+                _as._FILTER_DEPARTURES_CACHE.clear()
+                _as._OFFERS_COUNT_CACHE = None
+                _as._MARKET_OVERVIEW_CACHE = None
+            except Exception:
+                pass
+
             # Synchronize HTML dashboard, Plotly charts, and hotel series
             try:
                 SiteRebuilderService.record_monitor_scrape_run(monitor.id, raw_offers, monitor.last_scraped_at)

@@ -23,6 +23,7 @@ import logging
 import os
 import re
 import unicodedata
+from functools import lru_cache
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional, Set, Tuple
 
@@ -44,6 +45,7 @@ _CHAR_MAP = str.maketrans({
 })
 
 
+@lru_cache(maxsize=32768)
 def fold_unicode(text: str) -> str:
     """Normalizes diacritics across German, Turkish, Polish, French, Spanish, and Greek transliterations."""
     if not text:
@@ -318,10 +320,11 @@ def extract_check24_hotel_id(url: Optional[str]) -> Optional[str]:
 # ---------------------------------------------------------------------------
 
 
+@lru_cache(maxsize=32768)
 def _scan_zones(text: str) -> Optional[Tuple[str, str]]:
     if not text:
         return None
-    tokens = re.findall(r"[a-zа-я0-9]+", fold_unicode(text))
+    tokens = _RE_WORD_TOKENS.findall(fold_unicode(text))
     found = [GEO_ZONES[tok] for tok in tokens if tok in GEO_ZONES]
     if not found:
         return None
@@ -335,6 +338,7 @@ def _scan_zones(text: str) -> Optional[Tuple[str, str]]:
     return found[-1]
 
 
+@lru_cache(maxsize=32768)
 def extract_geo_zones(
     raw_name: str,
     country: Optional[str] = None,
@@ -402,6 +406,42 @@ def geo_zones_conflict(z1: Tuple[Optional[str], Optional[str]], z2: Tuple[Option
     return False
 
 
+_RE_WORD_TOKENS = re.compile(r"[a-zа-я0-9]+")
+_RE_COUNTRY_TAIL = re.compile(
+    r"\s+(?:egipt|turcja|grecja|cypr|hiszpania|bulgaria)(?:\s*,.*|\s+.*)?$",
+    re.IGNORECASE,
+)
+_RE_LOL_TAIL = re.compile(r"\s*[-–—]?\s*the\s+land\s+of\s+legends(?:\s+free)?\s+access\b.*$", re.I)
+_RE_POWERED_BY = re.compile(r"\s+powered\s+by\s+.*$", re.I)
+_RE_ROSS_PARK = re.compile(r"\s+ross\s+park\s+collection\b", re.I)
+_RE_COLLECTION = re.compile(r"\s+(?:curio|autograph|tapest?ry)\s+collection(?:\s+by\s+hilton|\s+by\s+marriott)?\b", re.I)
+_RE_ADULTS_ONLY = re.compile(r"\s*\(?\badults?\s*only(?:\s*\d+\+?)?\)?", re.I)
+_RE_AGE_TAG = re.compile(r"\b(?:only\s*)?1[68]\+\b", re.I)
+_RE_ALLSUN = re.compile(r"^allsun\s+(?:hotel\s+)?", re.I)
+_RE_EX_PAREN = re.compile(r"\((?:ex\.?|dawniej|former|fka|previously|ehem\.?|ehemals)\b[^)]*(?:\)|$)", re.I)
+_RE_EX_TAIL = re.compile(r"\s+ex\.?\s+.*$", re.I)
+_RE_OP_PAREN = re.compile(r"\((?:\b[a-z]{2,4}\d*\b|ssh|hrg|ayt|rmf)\s*[^)]*(?:\)|$)", re.I)
+_RE_OP_DASH = re.compile(r"\s*[-–]\s*(?:ssh|hrg|ayt|rmf)\b\s*$", re.I)
+_RE_BRACKETS = re.compile(r"\[[^\]]*\]")
+_RE_UNCLOSED_PAREN = re.compile(r"\([^)]*$")
+_RE_BY_CHAIN = re.compile(
+    r"\s+by\s+(?:jaz|wyndham|atlantica|mp\s+hotels|sunrise|hilton|marriott|radisson|mitsis)\b",
+    re.I,
+)
+_RE_SYN_SRNTY = re.compile(r"\bsrnty\b")
+_RE_SYN_AQUA = re.compile(r"\baqua\s+park\b|\bwater\s+park\b|\bwaterpark\b")
+_RE_SYN_SEAGULL = re.compile(r"\bsea\s+gull\b")
+_RE_SYN_ALDAU = re.compile(r"\bal\s+dau\b")
+_RE_SYN_LUXME = re.compile(r"\blux\s*[®]?\s*me\b")
+_RE_SYN_BLUEMARINE = re.compile(r"\bblue\s+marine\b")
+_RE_SYN_MIRETTE = re.compile(r"\bmerete\b")
+_RE_SPACES = re.compile(r"\s+")
+_RE_PUNCT = re.compile(r"[-_/,+&.`'’®™]")
+_RE_NON_ALNUM = re.compile(r"[^a-z0-9\s]")
+_RE_RENAME_X = re.compile(r"^(.+?)\s+[xX×]\s+(.+)$")
+
+
+@lru_cache(maxsize=32768)
 def _strip_rename_and_promo_noise(raw_name: str, fold_synonyms: bool = True) -> str:
     """Strips promo tails, operator suffixes, Polish geo suffixes, and brackets cleanly."""
     text = fold_unicode(raw_name or "").strip()
@@ -409,75 +449,60 @@ def _strip_rename_and_promo_noise(raw_name: str, fold_synonyms: bool = True) -> 
         return ""
 
     # 1. Strip Polish/OTA geo tails: "Egipt, Hurghada, Makadi Bay", "Turcja, Side, Colakli", "Grecja, Rodos, Ialyssos"
-    text = re.sub(
-        r"\s+(?:egipt|turcja|grecja|cypr|hiszpania|bulgaria)(?:\s*,.*|\s+.*)?$",
-        "",
-        text,
-        flags=re.IGNORECASE,
-    )
+    text = _RE_COUNTRY_TAIL.sub("", text)
 
     # 2. Strip promo/concept tails (must keep "The Land of Legends Kingdom Hotel" intact!)
-    text = re.sub(r"\s*[-–—]?\s*the\s+land\s+of\s+legends(?:\s+free)?\s+access\b.*$", "", text, flags=re.I)
-    text = re.sub(r"\s+powered\s+by\s+.*$", "", text, flags=re.I)
-    text = re.sub(r"\s+ross\s+park\s+collection\b", "", text, flags=re.I)
-    text = re.sub(r"\s+(?:curio|autograph|tapest?ry)\s+collection(?:\s+by\s+hilton|\s+by\s+marriott)?\b", "", text, flags=re.I)
-    text = re.sub(r"\s*\(?\badults?\s*only(?:\s*\d+\+?)?\)?", " ", text, flags=re.I)
-    text = re.sub(r"\b(?:only\s*)?1[68]\+\b", " ", text, flags=re.I)
-    text = re.sub(r"^allsun\s+(?:hotel\s+)?", "", text, flags=re.I)
+    text = _RE_LOL_TAIL.sub("", text)
+    text = _RE_POWERED_BY.sub("", text)
+    text = _RE_ROSS_PARK.sub("", text)
+    text = _RE_COLLECTION.sub("", text)
+    text = _RE_ADULTS_ONLY.sub(" ", text)
+    text = _RE_AGE_TAG.sub(" ", text)
+    text = _RE_ALLSUN.sub("", text)
 
     # 3. Strip (ex. ...), (dawniej ...), including TRUNCATED unclosed "(ex. Serenity Sky Ar" at end of V1 strings
-    text = re.sub(r"\((?:ex\.?|dawniej|former|fka|previously|ehem\.?|ehemals)\b[^)]*(?:\)|$)", " ", text, flags=re.I)
+    text = _RE_EX_PAREN.sub(" ", text)
     # Also strip unbracketed trailing "ex. Old Name" or " X Old Name" when computing PRIMARY name
-    text = re.sub(r"\s+ex\.?\s+.*$", "", text, flags=re.I)
+    text = _RE_EX_TAIL.sub("", text)
 
     # 4. Strip operator/airport bracketed codes & trailing -SSH / -HRG / -AYT (preserve explicit resort city parens for branch guard)
-    text = re.sub(r"\((?:\b[a-z]{2,4}\d*\b|ssh|hrg|ayt|rmf)\s*[^)]*(?:\)|$)", " ", text, flags=re.I)
-    text = re.sub(r"\s*[-–]\s*(?:ssh|hrg|ayt|rmf)\b\s*$", "", text, flags=re.I)
-    text = re.sub(r"\[[^\]]*\]", " ", text)
+    text = _RE_OP_PAREN.sub(" ", text)
+    text = _RE_OP_DASH.sub("", text)
+    text = _RE_BRACKETS.sub(" ", text)
 
     # Strip trailing unclosed parens caused by 40-char truncation like "(Naa" or "(Sharm El Sh"
-    text = re.sub(r"\([^)]*$", " ", text)
+    text = _RE_UNCLOSED_PAREN.sub(" ", text)
 
     # 5. Strip trailing "by JAZ" / "by Wyndham" / "by Atlantica" / "by MP Hotels" / "by Sunrise"
     # Note: keep "Canvas by Mitsis", only strip short chain suffix when preceded by >=2 tokens
     tokens_tmp = text.split()
     if len(tokens_tmp) >= 3:
-        text = re.sub(
-            r"\s+by\s+(?:jaz|wyndham|atlantica|mp\s+hotels|sunrise|hilton|marriott|radisson|mitsis)\b",
-            "",
-            text,
-            flags=re.I,
-        )
+        text = _RE_BY_CHAIN.sub("", text)
 
     # 6. Synonym & Compound Token Folding
     if fold_synonyms:
-        text = re.sub(r"\bsrnty\b", "serenity", text)
-        text = re.sub(r"\baqua\s+park\b|\bwater\s+park\b|\bwaterpark\b", "aquapark", text)
-        text = re.sub(r"\bsea\s+gull\b", "seagull", text)
-        text = re.sub(r"\bal\s+dau\b", "aldau", text)
-        text = re.sub(r"\blux\s*[®]?\s*me\b", "luxme", text)
-        text = re.sub(r"\bblue\s+marine\b", "bluemarine", text)
-        text = re.sub(r"\bmerete\b", "mirette", text)
+        text = _RE_SYN_SRNTY.sub("serenity", text)
+        text = _RE_SYN_AQUA.sub("aquapark", text)
+        text = _RE_SYN_SEAGULL.sub("seagull", text)
+        text = _RE_SYN_ALDAU.sub("aldau", text)
+        text = _RE_SYN_LUXME.sub("luxme", text)
+        text = _RE_SYN_BLUEMARINE.sub("bluemarine", text)
+        text = _RE_SYN_MIRETTE.sub("mirette", text)
 
-    return re.sub(r"\s+", " ", text).strip()
+    return _RE_SPACES.sub(" ", text).strip()
 
 
-def extract_hotel_aliases(raw_name: str) -> List[str]:
-    """
-    Extracts all candidate name variants from a raw hotel title including:
-    - primary cleaned name
-    - bracketed or truncated former names: '(ex. ...)', '(Ex. Serenity Sky Ar', '(dawniej ...)', '(former ...)'
-    - unbracketed rename pairs: 'SRNTY Sun Ray X Serenity Alma Heights', 'SERENITY ALPHA EX. MAKADI BEACH'
-    - slash-separated dual names with >=2 tokens on each side
-    """
+@lru_cache(maxsize=32768)
+def _extract_hotel_aliases_cached(raw_name: str) -> Tuple[str, ...]:
+    """Cached implementation returning immutable alias tuple."""
     if not raw_name or not isinstance(raw_name, str):
-        return []
+        return ()
 
     raw_s = raw_name.strip()
     variants: List[str] = [raw_s]
 
     def _add(v: str) -> None:
-        vv = re.sub(r"\s+", " ", (v or "").strip(" -–—/,"))
+        vv = _RE_SPACES.sub(" ", (v or "").strip(" -–—/,"))
         if vv and vv not in variants and len(vv) >= 3:
             variants.append(vv)
 
@@ -502,7 +527,7 @@ def extract_hotel_aliases(raw_name: str) -> List[str]:
                 _add(f"{first_word} {right}")
 
     # 3. Rebranding cross separator " X " (e.g. "SRNTY Sun Ray X Serenity Alma Heights")
-    m_x = re.match(r"^(.+?)\s+[xX×]\s+(.+)$", raw_s)
+    m_x = _RE_RENAME_X.match(raw_s)
     if m_x:
         left, right = m_x.group(1).strip(), m_x.group(2).strip()
         if len(left.split()) >= 2 and len(right.split()) >= 2:
@@ -524,19 +549,31 @@ def extract_hotel_aliases(raw_name: str) -> List[str]:
     clean_no_paren = re.sub(r"\((?:ex\.?|dawniej|former|fka|previously|ehem\.?|ehemals|\b[a-z]{2,4}\d*\b)[^)]*(?:\)|$)", " ", raw_s, flags=re.I).strip()
     _add(clean_no_paren)
 
-    return variants
+    return tuple(variants)
 
 
+def extract_hotel_aliases(raw_name: str) -> List[str]:
+    """
+    Extracts all candidate name variants from a raw hotel title including:
+    - primary cleaned name
+    - bracketed or truncated former names: '(ex. ...)', '(Ex. Serenity Sky Ar', '(dawniej ...)', '(former ...)'
+    - unbracketed rename pairs: 'SRNTY Sun Ray X Serenity Alma Heights', 'SERENITY ALPHA EX. MAKADI BEACH'
+    - slash-separated dual names with >=2 tokens on each side
+    """
+    return list(_extract_hotel_aliases_cached(raw_name))
+
+
+@lru_cache(maxsize=32768)
 def clean_hotel_name(raw_name: str) -> str:
     """Cleans raw hotel name into sorted canonical search tokens (diacritic-folded, synonyms unified)."""
     base = _strip_rename_and_promo_noise(raw_name, fold_synonyms=True)
     # If rename separator ' X ' survived, keep left half for single-name cleaning
-    m_x = re.match(r"^(.+?)\s+[xX×]\s+(.+)$", base)
+    m_x = _RE_RENAME_X.match(base)
     if m_x and len(m_x.group(1).split()) >= 2 and len(m_x.group(2).split()) >= 2:
         base = m_x.group(1)
 
-    text = re.sub(r"[-_/,+&.`'’®™]", " ", base)
-    text = re.sub(r"[^a-z0-9\s]", " ", text)
+    text = _RE_PUNCT.sub(" ", base)
+    text = _RE_NON_ALNUM.sub(" ", text)
     tokens = [t.strip() for t in text.split() if t.strip()]
     meaningful = [t for t in tokens if t not in STOP_WORDS]
     if not meaningful:
@@ -544,10 +581,11 @@ def clean_hotel_name(raw_name: str) -> str:
     return " ".join(sorted(meaningful))
 
 
+@lru_cache(maxsize=32768)
 def _canonicalize_for_key(raw_name: str) -> str:
     """Order-preserving normalized key for O(1) dictionary / alias graph lookups."""
     base = _strip_rename_and_promo_noise(raw_name, fold_synonyms=True)
-    text = re.sub(r"[^a-z0-9\s]", " ", base)
+    text = _RE_NON_ALNUM.sub(" ", base)
     tokens = [t for t in text.split() if t and t not in {"the", "hotel", "hotels", "resort", "resorts", "spa", "all", "inclusive"}]
     return " ".join(tokens)
 

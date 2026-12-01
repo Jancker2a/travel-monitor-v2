@@ -33,7 +33,7 @@ from app.services.timeline_service import get_all_filter_id_variants
 logger = logging.getLogger("travel_monitor_2.arbitrage")
 
 _ARBITRAGE_CACHE: Dict[Tuple[str, str, float], Tuple[float, List[Dict[str, Any]]]] = {}
-_CACHE_TTL_SECONDS = 600  # 10 minutes cache
+_CACHE_TTL_SECONDS = 900  # 15 minutes cache (invalidated explicitly on live monitor runs)
 _CHECK24_KB: Optional[Dict[str, Any]] = None
 _ENTITY_MATCHER: Optional[HotelEntityMatcher] = None
 

@@ -1,9 +1,10 @@
 import logging
+import os
 import re
 import statistics
 import time
 from typing import Dict, Any, List, Optional, Tuple, Set
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone, date
 import pandas as pd
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import text, select
@@ -21,8 +22,9 @@ from app.services.normalization import normalize_airport_code, normalize_board_b
 from app.services.search_intelligence import get_destination_season_info
 from app.services.hotel_knowledge_service import HotelKnowledgeService
 
-_CATALOG_CACHE: Dict[str, Tuple[float, List[Dict[str, Any]], Any]] = {}
-_CACHE_TTL_SECONDS = 180  # 3 minutes in-memory cache so CI/cron updates surface promptly
+_CATALOG_CACHE: Dict[str, Tuple[float, date, List[Dict[str, Any]], Any]] = {}
+_CACHE_TTL_SECONDS = 900  # 15 minutes in-memory cache; latest_db_ts guard keeps updates fresh
+_FAST_CACHE_GRACE_SECONDS = 30.0  # Skip DB timestamp check within 30s burst window in production
 
 
 def _clamp(v: float, lo: float, hi: float) -> float:
@@ -68,27 +70,37 @@ class CatalogService:
             archive_clause = "AND ps.recorded_at <= :archive_cutoff"
             ts_params["archive_cutoff"] = cutoff_dt if is_pg else archive_cutoff
 
-        ts_stmt = text(f"SELECT ps.recorded_at FROM price_snapshots ps WHERE {filter_expr} {archive_clause} ORDER BY ps.recorded_at DESC LIMIT 1")
-        if not is_pg:
-            from sqlalchemy import bindparam
-            ts_stmt = ts_stmt.bindparams(bindparam("fids", expanding=True))
-        latest_db_ts = (await db.execute(ts_stmt, ts_params)).scalar()
-
-        # Check in-memory cache ONLY if DB latest_db_ts has NOT advanced (prevents multi-worker drift)
         now_ts = time.time()
+        today_d = date.today()
         cards: Optional[List[Dict[str, Any]]] = None
         max_ts_val = None
-        if canonical_fid in _CATALOG_CACHE:
-            c_time, c_cards, c_max_ts = _CATALOG_CACHE[canonical_fid]
-            if now_ts - c_time < _CACHE_TTL_SECONDS and str(c_max_ts or "") == str(latest_db_ts or ""):
+
+        cached_entry = _CATALOG_CACHE.get(canonical_fid)
+        if cached_entry and not os.environ.get("PYTEST_CURRENT_TEST"):
+            c_time, c_day, c_cards, c_max_ts = cached_entry
+            if c_day == today_d and (now_ts - c_time < _FAST_CACHE_GRACE_SECONDS):
                 cards = c_cards
                 max_ts_val = c_max_ts
 
         if cards is None:
-            cards, max_ts_val = await cls._compute_catalog_cards(
-                db, filter_id, canonical_fid, prefetched_max_ts=latest_db_ts
-            )
-            _CATALOG_CACHE[canonical_fid] = (now_ts, cards, max_ts_val)
+            ts_stmt = text(f"SELECT ps.recorded_at FROM price_snapshots ps WHERE {filter_expr} {archive_clause} ORDER BY ps.recorded_at DESC LIMIT 1")
+            if not is_pg:
+                from sqlalchemy import bindparam
+                ts_stmt = ts_stmt.bindparams(bindparam("fids", expanding=True))
+            latest_db_ts = (await db.execute(ts_stmt, ts_params)).scalar()
+
+            # Check in-memory cache ONLY if DB latest_db_ts has NOT advanced and same calendar day
+            if cached_entry:
+                c_time, c_day, c_cards, c_max_ts = cached_entry
+                if c_day == today_d and now_ts - c_time < _CACHE_TTL_SECONDS and str(c_max_ts or "") == str(latest_db_ts or ""):
+                    cards = c_cards
+                    max_ts_val = c_max_ts
+
+            if cards is None:
+                cards, max_ts_val = await cls._compute_catalog_cards(
+                    db, filter_id, canonical_fid, prefetched_max_ts=latest_db_ts
+                )
+                _CATALOG_CACHE[canonical_fid] = (now_ts, today_d, cards, max_ts_val)
 
         # 5. Apply filters
         # Enforce canonical display ceiling if max_price was not explicitly specified

@@ -31,6 +31,7 @@ class HotelKnowledgeService:
     _galleries_cache: Optional[Dict[str, Any]] = None
     _images_cache: Optional[Dict[str, Any]] = None
     _clean_index_cache: Dict[int, Tuple[Dict[str, str], List[str]]] = {}
+    _match_memo: Dict[Tuple[int, str], Optional[str]] = {}
 
     @classmethod
     def _clean_key(cls, name: str) -> str:
@@ -127,27 +128,41 @@ class HotelKnowledgeService:
         if target_name in cache:
             return cache[target_name]
 
+        cid = id(cache)
+        memo_key = (cid, target_name)
+        if memo_key in cls._match_memo:
+            matched_key = cls._match_memo[memo_key]
+            return cache.get(matched_key) if matched_key is not None else None
+
         matcher = _get_kb_matcher()
         clean_map, keys_list = cls._get_cache_index(cache)
         variants = matcher.get_alias_variants(target_name)
 
+        matched_key: Optional[str] = None
         # 1. Exact / canonical normalized lookup across ALL rename aliases
         for v in variants:
             if v in cache:
-                return cache[v]
+                matched_key = v
+                break
             cv = cls._clean_key(v)
             if cv in clean_map:
-                return cache[clean_map[cv]]
+                matched_key = clean_map[cv]
+                break
             canon_v = _canonicalize_for_key(v)
             if canon_v in clean_map:
-                return cache[clean_map[canon_v]]
+                matched_key = clean_map[canon_v]
+                break
 
         # 2. High-precision entity matcher across aliases (geo & sub-property guarded)
-        res = matcher.match_hotel(target_name, keys_list)
-        if res:
-            return cache.get(res[0])
+        if matched_key is None:
+            res = matcher.match_hotel(target_name, keys_list)
+            if res:
+                matched_key = res[0]
 
-        return None
+        if len(cls._match_memo) > 25000:
+            cls._match_memo.clear()
+        cls._match_memo[memo_key] = matched_key
+        return cache.get(matched_key) if matched_key is not None else None
 
     @classmethod
     def get_hotel_dossier(

@@ -19,7 +19,7 @@ _EB_CACHE: Dict[str, Tuple[float, Dict[str, Any]]] = {}
 _FILTER_ANALYTICS_CACHE: Dict[str, Tuple[float, Dict[str, Any]]] = {}
 _FILTER_DEPARTURES_CACHE: Dict[str, Tuple[float, Dict[str, Any]]] = {}
 _SEASONALITY_CACHE: Dict[str, Tuple[float, Dict[str, Any]]] = {}
-_ANALYTICS_CACHE_TTL = 300.0  # 5 minutes cache
+_ANALYTICS_CACHE_TTL = 600.0  # 10 minutes cache (invalidated explicitly on live monitor runs)
 
 
 class AnalyticsService:
