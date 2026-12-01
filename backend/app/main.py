@@ -230,7 +230,19 @@ async def lifespan(app: FastAPI):
         logger.info("Starting background scheduler...")
         await scheduler.start()
 
+    gh_dispatch_task = None
+    if (settings.GH_DISPATCH_TOKEN or "").strip() and not os.environ.get("PYTEST_CURRENT_TEST"):
+        from app.services.github_dispatch_service import GitHubDispatchService
+        gh_dispatch_task = asyncio.create_task(GitHubDispatchService.run_dispatch_loop())
+
     yield
+
+    if gh_dispatch_task is not None:
+        gh_dispatch_task.cancel()
+        try:
+            await gh_dispatch_task
+        except asyncio.CancelledError:
+            pass
 
     # Stop background scheduler if running
     if settings.ENABLE_BACKGROUND_SCHEDULER:
@@ -777,6 +789,13 @@ async def run_single_monitor_now(monitor_id: str, db: AsyncSession = Depends(get
 async def run_all_monitors_now(db: AsyncSession = Depends(get_db)):
     """Triggers an immediate hourly pass across all active canonical monitors (ADMIN only)."""
     return await FilterMonitorService.run_all_hourly_monitors()
+
+
+@app.post("/api/v2/monitors/dispatch-github", dependencies=[Depends(require_admin)])
+async def dispatch_github_monitoring():
+    """Manually triggers GitHub Actions monitoring.yml via workflow_dispatch (ADMIN only)."""
+    from app.services.github_dispatch_service import GitHubDispatchService
+    return await GitHubDispatchService.trigger_monitoring_workflow(reason="manual_admin")
 
 
 @app.post("/api/v2/monitors/rebuild-dashboards", dependencies=[Depends(require_admin)])

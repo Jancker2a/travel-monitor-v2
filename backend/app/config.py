@@ -29,6 +29,10 @@ class Settings(BaseSettings):
         "http://localhost:8080"
     )
     STALE_DATA_ALERT_HOURS: int = 4
+    GH_DISPATCH_TOKEN: Optional[str] = None
+    GH_DISPATCH_REPO: str = "Jancker2a/travel-monitor-v2"
+    GH_DISPATCH_WORKFLOW: str = "monitoring.yml"
+    GH_DISPATCH_INTERVAL_HOURS: int = 2
 
     # Live Crawler settings
     SCRAPER_TIMEOUT_SECONDS: float = 12.0
