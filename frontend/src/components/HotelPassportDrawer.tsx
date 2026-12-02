@@ -664,6 +664,27 @@ export const HotelPassportDrawer: React.FC<HotelPassportDrawerProps> = ({
                 <span className="hidden sm:inline">{isWatched ? "В избранном" : "В избранное"}</span>
               </button>
             )}
+            {(() => {
+              const headerOfferUrl =
+                hotelItem?.current_offer?.booking_url ||
+                (passport as any)?.best_offer_url ||
+                (passport as any)?.offers?.[0]?.booking_url ||
+                (passport as any)?.offers?.[0]?.url ||
+                "";
+              if (!headerOfferUrl) return null;
+              return (
+                <a
+                  className="inline-flex items-center gap-1 px-2.5 sm:px-3 py-1.5 rounded-lg border border-blue-200 bg-blue-50 hover:bg-blue-100 text-blue-700 text-[12.5px] font-bold transition-all shrink-0"
+                  href={headerOfferUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="drawerHeaderOfferLink"
+                  title="Открыть предложение на Fly.pl"
+                >
+                  🔗 <span className="hidden sm:inline">Предложение</span> ↗
+                </a>
+              );
+            })()}
             {(passport?.tripadvisor_url || hotelItem?.hotel_name) && (
               <a
                 className="btn-drawer-header-ta !hidden sm:!inline-flex"

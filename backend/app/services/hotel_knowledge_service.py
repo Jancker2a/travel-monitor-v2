@@ -211,10 +211,11 @@ class HotelKnowledgeService:
         if not resolved_main_img and gallery_photos:
             resolved_main_img = gallery_photos[0]
 
-        # External Search URLs
+        # External Search URLs (prefer direct TripAdvisor review URL from KB when available)
         enc_name = urllib.parse.quote(f"{hotel_name} hotel review")
         enc_yt = urllib.parse.quote(f"{hotel_name} обзор отеля")
-        tripadvisor_url = f"https://www.tripadvisor.com/Search?q={enc_name}"
+        direct_ta = str(rep.get("tripadvisor_url") or rep.get("ta_url") or passport.get("tripadvisor_url") or "").strip()
+        tripadvisor_url = direct_ta if direct_ta.startswith("http") else f"https://www.tripadvisor.com/Search?q={enc_name}"
         google_reviews_url = f"https://www.google.com/search?q={enc_name}+reviews"
         youtube_search_url = f"https://www.youtube.com/results?search_query={enc_yt}"
 
