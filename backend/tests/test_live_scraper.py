@@ -212,4 +212,62 @@ async def test_fetch_offers_via_api_unbounded_pagination():
     assert results[-1]["hotel_name"] == "Hotel 449"
 
 
+@pytest.mark.asyncio
+async def test_fetch_offers_via_api_retries_transient_page_error():
+    from unittest.mock import patch, MagicMock
+    import httpx
+
+    target_url = "https://fly.pl/szukaj-wycieczek/?destinationLocation=11%3A&adults=2&priceTo=18000"
+    attempts = []
+
+    def make_offer(idx: int) -> dict:
+        return {
+            "name": f"Hotel {idx}",
+            "categoryRating": 40,
+            "total": 3000 + idx,
+            "nights": 7,
+            "departureDate": "2026-12-10",
+            "returnDate": "2026-12-17",
+            "departureLocation": "WAW",
+            "serviceDesc": "All Inclusive",
+            "publicUrl": f"/hotel-{idx}",
+        }
+
+    class FlakyMockClient:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            pass
+
+        async def get(self, url, params=None):
+            page_num = int((params or {}).get("pager[page]", 1))
+            attempts.append(page_num)
+            # Fail once on page 2 with ReadTimeout (empty str(err)), then succeed on retry
+            if page_num == 2 and attempts.count(2) == 1:
+                raise httpx.ReadTimeout("")
+            offers = (
+                [make_offer(i) for i in range(100)]
+                if page_num == 1
+                else [make_offer(100 + i) for i in range(25)]
+            )
+            resp = MagicMock()
+            resp.status_code = 200
+            resp.json.return_value = {"status": "OK", "data": {"count": 125, "offers": offers}}
+            return resp
+
+    async def _fast_sleep(_):
+        return None
+
+    with patch("httpx.AsyncClient", FlakyMockClient), patch("asyncio.sleep", _fast_sleep):
+        results = await LiveScraperService.fetch_offers_via_api(target_url, max_offers=None)
+
+    assert attempts == [1, 2, 2]
+    assert len(results) == 125
+
+
+
 

@@ -279,11 +279,31 @@ class LiveScraperService:
             max_pages = start_page + max_page_count - 1
             total_count_from_api = None
 
-            async with httpx.AsyncClient(headers=headers, timeout=25.0) as client:
+            async with httpx.AsyncClient(headers=headers, timeout=45.0) as client:
                 while page <= max_pages and len(results) < effective_max:
                     api_params["pager[page]"] = page
+                    resp = None
+                    last_err: Optional[Exception] = None
+                    for attempt in range(3):
+                        try:
+                            resp = await client.get("https://fly.pl/api/fqs/v1/offers/search", params=api_params)
+                            if resp.status_code >= 500 and attempt < 2:
+                                await asyncio.sleep(1.0 * (attempt + 1))
+                                continue
+                            break
+                        except Exception as req_err:
+                            last_err = req_err
+                            if attempt < 2:
+                                await asyncio.sleep(1.0 * (attempt + 1))
+                            else:
+                                resp = None
+
+                    if resp is None:
+                        err_desc = f"{type(last_err).__name__}: {last_err}" if last_err else "unknown error"
+                        logger.warning(f"Error fetching page {page} for {url}: {err_desc}")
+                        break
+
                     try:
-                        resp = await client.get("https://fly.pl/api/fqs/v1/offers/search", params=api_params)
                         if resp.status_code != 200:
                             logger.warning(
                                 f"Fly.pl search API returned status {resp.status_code} for {url}: {resp.text[:300]}"
@@ -370,7 +390,7 @@ class LiveScraperService:
                         page += 1
                         await asyncio.sleep(0.2)
                     except Exception as page_err:
-                        logger.warning(f"Error fetching page {page} for {url}: {page_err}")
+                        logger.warning(f"Error parsing page {page} for {url}: {type(page_err).__name__}: {page_err}")
                         break
 
             if return_meta:
