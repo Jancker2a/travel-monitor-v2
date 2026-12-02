@@ -1367,7 +1367,11 @@
     "2026-11-03 19:46:04",
     "2026-11-04 03:29:31",
     "2026-11-04 07:18:05",
+<<<<<<< Updated upstream
     "2026-12-02 10:17:26"
+=======
+    "2026-12-02 10:43:10"
+>>>>>>> Stashed changes
   ],
   "y": [
     12276.0,
@@ -2733,7 +2737,11 @@
     12922.0,
     12993.0,
     12993.0,
+<<<<<<< Updated upstream
     9274.0
+=======
+    10088.0
+>>>>>>> Stashed changes
   ],
   "hover": [
     "Проверка: 30.05.2026 21:10<br>Даты поездки: 18.06.2026 - 25.06.2026",
@@ -4121,5 +4129,9 @@
   "display_price_ceiling": 10000.0,
   "history_price_ceiling": 20000.0,
   "back_href": "index_filter_7_10_days.html",
+<<<<<<< Updated upstream
   "current_price": 9274.0
+=======
+  "current_price": 10088.0
+>>>>>>> Stashed changes
 }

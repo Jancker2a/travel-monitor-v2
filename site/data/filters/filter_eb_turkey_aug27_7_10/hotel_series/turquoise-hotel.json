@@ -5,7 +5,11 @@
   "hotel_name": "Turquoise Hotel",
   "x": [
     "2026-11-03 06:37:51",
+<<<<<<< Updated upstream
     "2026-12-02 10:15:33"
+=======
+    "2026-12-02 10:40:41"
+>>>>>>> Stashed changes
   ],
   "y": [
     11224.0,
