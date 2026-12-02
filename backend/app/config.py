@@ -33,6 +33,7 @@ class Settings(BaseSettings):
     GH_DISPATCH_REPO: str = "Jancker2a/travel-monitor-v2"
     GH_DISPATCH_WORKFLOW: str = "monitoring.yml"
     GH_DISPATCH_INTERVAL_HOURS: int = 2
+    CRON_REFRESH_SECRET: Optional[str] = None
 
     # Live Crawler settings
     SCRAPER_TIMEOUT_SECONDS: float = 12.0

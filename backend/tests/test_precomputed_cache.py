@@ -1,4 +1,3 @@
-import os
 import pytest
 from sqlalchemy import text
 from app.database import AsyncSessionLocal, engine, Base
@@ -44,3 +43,31 @@ async def test_precomputed_cache_roundtrip_and_marker(monkeypatch):
 
         await db.execute(text("DELETE FROM precomputed_cache WHERE cache_key = 'test:catalog:turkey'"))
         await db.commit()
+
+
+async def _noop_async():
+    return None
+
+
+@pytest.mark.asyncio
+async def test_refresh_cache_endpoint_auth_and_cron_secret(setup_test_db, monkeypatch):
+    from httpx import AsyncClient, ASGITransport
+    from app.config import settings
+    from app.main import app
+
+    monkeypatch.setattr(settings, "CRON_REFRESH_SECRET", "cron-secret-test-value-2026")
+    monkeypatch.setattr("app.main._run_precomputed_cache_refresh_bg", lambda: _noop_async())
+
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
+        r_unauth = await client.post("/api/v2/monitors/refresh-cache")
+        assert r_unauth.status_code == 401
+
+        r_bad = await client.post("/api/v2/monitors/refresh-cache", headers={"X-Cron-Secret": "wrong"})
+        assert r_bad.status_code == 401
+
+        r_ok = await client.post(
+            "/api/v2/monitors/refresh-cache",
+            headers={"X-Cron-Secret": "cron-secret-test-value-2026"},
+        )
+        assert r_ok.status_code == 200
+        assert r_ok.json()["status"] == "accepted"

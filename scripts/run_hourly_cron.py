@@ -150,19 +150,23 @@ async def main():
     except Exception as e:
         logger.error(f"❌ Error during dashboard rebuild: {e}", exc_info=True)
 
-    # 2.5 Precompute DB Showcase Caches for Cold-Start & Rare Filter Instant Loads
-    logger.info(">>> STEP 2.5: Precomputing Showcase Caches for All Canonical Filters...")
+    # 2.5 Trigger Railway internal showcase cache refresh (runs over private DB network = 0 GB public egress)
+    logger.info(">>> STEP 2.5: Triggering Railway Internal Showcase Cache Refresh...")
     try:
-        from app.services.precomputed_cache_service import PrecomputedCacheService
-
-        async with AsyncSessionLocal() as db:
-            cache_stats = await PrecomputedCacheService.refresh_all_filter_caches(db)
-            logger.info(
-                f"✅ Precomputed showcase cache refreshed: "
-                f"{cache_stats['filters_refreshed']}/{cache_stats['total_filters']} filters."
-            )
+        cron_secret = (os.environ.get("CRON_REFRESH_SECRET") or "").strip()
+        refresh_url = os.environ.get(
+            "RAILWAY_REFRESH_CACHE_URL",
+            "https://travel-monitor-v2-production.up.railway.app/api/v2/monitors/refresh-cache",
+        )
+        if cron_secret:
+            import httpx
+            async with httpx.AsyncClient(timeout=15.0) as client:
+                r = await client.post(refresh_url, headers={"X-Cron-Secret": cron_secret})
+                logger.info(f"✅ Railway internal cache refresh triggered: HTTP {r.status_code} {r.text[:160]}")
+        else:
+            logger.info("ℹ️ CRON_REFRESH_SECRET not set; skipping remote cache refresh to avoid public DB egress.")
     except Exception as e:
-        logger.warning(f"⚠️ Non-fatal precomputed cache refresh error: {e}")
+        logger.warning(f"⚠️ Non-fatal remote cache refresh trigger error: {e}")
 
     # 3. Run Normalized Benchmark Crawler (1p / 8n, today+20d)
     logger.info(">>> STEP 3: Running Normalized Benchmark Crawler...")

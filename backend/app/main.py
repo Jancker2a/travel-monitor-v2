@@ -3,7 +3,7 @@ import os
 from typing import Optional, List, Dict, Any
 from pathlib import Path
 from contextlib import asynccontextmanager
-from fastapi import FastAPI, Depends, HTTPException
+from fastapi import FastAPI, Depends, HTTPException, Header
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -806,6 +806,41 @@ async def rebuild_dashboards_on_server(db: AsyncSession = Depends(get_db)):
     """Rebuilds HTML dashboards, hotel series, and catalog on the server from DB snapshots (ADMIN only)."""
     from app.services.site_rebuilder import SiteRebuilderService
     return await SiteRebuilderService.rebuild_all(db)
+
+
+async def _run_precomputed_cache_refresh_bg() -> None:
+    try:
+        from app.services.precomputed_cache_service import PrecomputedCacheService
+        async with AsyncSessionLocal() as db:
+            stats = await PrecomputedCacheService.refresh_all_filter_caches(db)
+            logger.info(
+                f"✅ Internal showcase cache refreshed via private DB network: "
+                f"{stats['filters_refreshed']}/{stats['total_filters']} filters."
+            )
+    except Exception as exc:
+        logger.warning(f"⚠️ Background showcase cache refresh failed: {exc}")
+
+
+@app.post("/api/v2/monitors/refresh-cache")
+async def refresh_precomputed_showcase_cache(
+    x_cron_secret: Optional[str] = Header(default=None, alias="X-Cron-Secret"),
+    current_user: Optional[User] = Depends(get_optional_current_user),
+):
+    """
+    Triggers PrecomputedCacheService inside Railway over the private Postgres network (0 GB public egress).
+    Authorized via ADMIN JWT or X-Cron-Secret header.
+    """
+    import asyncio
+    import hmac
+
+    is_admin = bool(current_user and getattr(current_user, "role", "").upper() == "ADMIN")
+    expected = (settings.CRON_REFRESH_SECRET or "").strip()
+    is_cron = bool(expected and x_cron_secret and hmac.compare_digest(x_cron_secret.strip(), expected))
+    if not (is_admin or is_cron):
+        raise HTTPException(status_code=401, detail="Unauthorized cache refresh request.")
+
+    asyncio.create_task(_run_precomputed_cache_refresh_bg())
+    return {"status": "accepted", "message": "Showcase cache refresh started inside Railway private network."}
 
 
 @app.post("/api/v2/filter-monitors", dependencies=[Depends(require_admin)])
