@@ -1017,15 +1017,45 @@ export const App: React.FC = () => {
     return res;
   }, [results, tableFilters, sortField, sortAsc, watchedCohortHashes]);
 
-  const handleSort = (field: string) => {
-    if (sortField === field) {
-      setSortAsc(!sortAsc);
-    } else {
-      setSortField(field);
-      if (field === "deal_score" || field === "ta_rating") {
-        setSortAsc(false);
-      } else {
-        setSortAsc(true);
+  const handleSort = async (field: string) => {
+    const nextAsc =
+      sortField === field
+        ? !sortAsc
+        : field === "deal_score" || field === "ta_rating"
+          ? false
+          : true;
+    setSortField(field);
+    setSortAsc(nextAsc);
+
+    // When sorting by price descending, query Fly.pl globally with order_by=priceDesc
+    // so the user gets the actual most expensive hotels, not just the top of the cheapest slice.
+    if (field === "price" && !nextAsc && lastSearchReq && (activeTab === "search" || activeTab === "filter")) {
+      const descReq: SearchRequest = {
+        ...lastSearchReq,
+        order_by: "priceDesc",
+        page: 1,
+        force_live_refresh: true,
+      };
+      setIsLoading(true);
+      setLastSearchReq(descReq);
+      try {
+        const resp = await searchTours(descReq);
+        if (resp.results && resp.results.length > 0) {
+          setResults(resp.results);
+          setTotalFound(resp.total_found || resp.results.length);
+          setSearchPage(resp.page || 1);
+          setHasMore(Boolean(resp.has_more));
+        }
+      } catch (err) {
+        console.warn("Failed to fetch priceDesc offers from Fly.pl:", err);
+      } finally {
+        setIsLoading(false);
+      }
+    } else if (field === "price" && nextAsc && lastSearchReq?.order_by === "priceDesc") {
+      if (activeTab === "filter" && !activeUserMonitor) {
+        loadFilterResults(activeFilterId);
+      } else if (lastSearchReq) {
+        handleSearch({ ...lastSearchReq, order_by: "price", page: 1, force_live_refresh: true });
       }
     }
   };
