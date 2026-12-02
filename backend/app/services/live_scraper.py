@@ -110,7 +110,7 @@ class LiveScraperService:
 
     @classmethod
     async def fetch_offers_via_api(
-        cls, url: str, max_offers: int = 200, return_meta: bool = False
+        cls, url: str, max_offers: Optional[int] = 200, return_meta: bool = False
     ) -> Any:
         """Parses Fly.pl search URL and directly queries Fly.pl JSON search API with multi-page support."""
         async with cls._get_scrape_semaphore():
@@ -118,7 +118,7 @@ class LiveScraperService:
 
     @classmethod
     async def _fetch_offers_via_api_impl(
-        cls, url: str, max_offers: int = 200, return_meta: bool = False
+        cls, url: str, max_offers: Optional[int] = 200, return_meta: bool = False
     ) -> Any:
         try:
             parsed = urlparse(url)
@@ -274,11 +274,13 @@ class LiveScraperService:
                     pass
 
             page = start_page
-            max_pages = start_page + min(3, max(1, (max_offers + 99) // 100)) - 1
+            effective_max = 2500 if max_offers is None else max(1, int(max_offers))
+            max_page_count = min(25, max(1, (effective_max + 99) // 100))
+            max_pages = start_page + max_page_count - 1
             total_count_from_api = None
 
             async with httpx.AsyncClient(headers=headers, timeout=25.0) as client:
-                while page <= max_pages and len(results) < max_offers:
+                while page <= max_pages and len(results) < effective_max:
                     api_params["pager[page]"] = page
                     try:
                         resp = await client.get("https://fly.pl/api/fqs/v1/offers/search", params=api_params)
@@ -357,8 +359,13 @@ class LiveScraperService:
                                 "ta_reviews": ta_revs,
                                 "operator": o.get("operatorName") or o.get("operator") or "",
                             })
-                            if len(results) >= max_offers:
+                            if len(results) >= effective_max:
                                 break
+
+                        if len(raw_list) < 100:
+                            break
+                        if isinstance(total_count_from_api, int) and (page * 100) >= total_count_from_api:
+                            break
 
                         page += 1
                         await asyncio.sleep(0.2)

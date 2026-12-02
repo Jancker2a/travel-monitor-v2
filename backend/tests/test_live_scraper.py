@@ -152,3 +152,64 @@ async def test_fetch_offers_children_and_catering_mapping():
     assert captured_params.get("destinationLocation[0]") == "11"
 
 
+@pytest.mark.asyncio
+async def test_fetch_offers_via_api_unbounded_pagination():
+    from unittest.mock import patch, MagicMock
+
+    target_url = (
+        "https://fly.pl/szukaj-wycieczek/?destinationLocation=11%3A&adults=2"
+        "&priceTo=18000"
+    )
+    pages_requested = []
+
+    def make_offer(idx: int) -> dict:
+        return {
+            "name": f"Hotel {idx}",
+            "categoryRating": 40,
+            "total": 3000 + idx,
+            "nights": 7,
+            "departureDate": "2026-12-10",
+            "returnDate": "2026-12-17",
+            "departureLocation": "WAW",
+            "serviceDesc": "All Inclusive",
+            "publicUrl": f"/hotel-{idx}",
+        }
+
+    class MockAsyncClient:
+        def __init__(self, *args, **kwargs):
+            pass
+
+        async def __aenter__(self):
+            return self
+
+        async def __aexit__(self, *args):
+            pass
+
+        async def get(self, url, params=None):
+            page_num = int((params or {}).get("pager[page]", 1))
+            pages_requested.append(page_num)
+            if page_num <= 4:
+                offers = [make_offer((page_num - 1) * 100 + i) for i in range(100)]
+            elif page_num == 5:
+                offers = [make_offer(400 + i) for i in range(50)]
+            else:
+                offers = []
+
+            resp = MagicMock()
+            resp.status_code = 200
+            resp.json.return_value = {
+                "status": "OK",
+                "data": {"count": 450, "offers": offers},
+            }
+            return resp
+
+    with patch("httpx.AsyncClient", MockAsyncClient):
+        results = await LiveScraperService.fetch_offers_via_api(target_url, max_offers=None)
+
+    assert pages_requested == [1, 2, 3, 4, 5]
+    assert len(results) == 450
+    assert results[0]["hotel_name"] == "Hotel 0"
+    assert results[-1]["hotel_name"] == "Hotel 449"
+
+
+

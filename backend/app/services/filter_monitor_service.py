@@ -118,13 +118,20 @@ class FilterMonitorService:
                 else:
                     target_url += f"&returnDate={ret_d}"
 
-            # 1. First attempt: Direct JSON API (multi-page, deep coverage up to 150 offers)
-            raw_offers = await LiveScraperService.fetch_offers_via_api(target_url, max_offers=150)
+            # Ensure upper price ceiling (priceTo) is present when configured for the filter
+            from app.services.canonical_filters import get_filter_display_ceiling, resolve_filter_spec
+            ceiling = get_filter_display_ceiling(monitor.id)
+            if ceiling is not None and "priceTo=" not in target_url:
+                sep = "&" if "?" in target_url else "?"
+                target_url += f"{sep}priceTo={int(ceiling)}"
+
+            # 1. First attempt: Direct JSON API (all matching pages up to priceTo ceiling)
+            raw_offers = await LiveScraperService.fetch_offers_via_api(target_url, max_offers=None)
 
             # 2. Second attempt: HTML parsing fallback if API returned 0
             if not raw_offers:
                 html = await LiveScraperService.fetch_page_html(target_url)
-                raw_offers = LiveScraperService.parse_offers_html(html or "", max_offers=150)
+                raw_offers = LiveScraperService.parse_offers_html(html or "", max_offers=2000)
 
             if not raw_offers:
                 logger.warning(f"No offers found for monitor {monitor.id}")
