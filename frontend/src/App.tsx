@@ -552,14 +552,20 @@ export const App: React.FC = () => {
   const filterRequestIdRef = useRef<number>(0);
 
   const buildEffectiveSearchReq = (preset: any): SearchRequest => {
-    if (!preset?.isRolling) return preset.searchReq;
+    const baseReq: SearchRequest = {
+      ...preset.searchReq,
+      ...(preset.searchReq?.price_max_pln == null && preset.displayPriceCeiling
+        ? { price_max_pln: preset.displayPriceCeiling }
+        : {}),
+    };
+    if (!preset?.isRolling) return baseReq;
     const now = new Date();
     const offset = preset.rollingOffsetDays ?? 0;
     const win = preset.rollingWindowDays ?? 20;
     const dMin = new Date(now.getTime() + offset * 86400000).toISOString().slice(0, 10);
     const dMax = new Date(now.getTime() + (offset + win) * 86400000).toISOString().slice(0, 10);
     return {
-      ...preset.searchReq,
+      ...baseReq,
       dates: { start_date_min: dMin, start_date_max: dMax },
     };
   };

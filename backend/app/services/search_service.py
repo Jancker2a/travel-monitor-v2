@@ -19,7 +19,7 @@ from app.schemas.search import (
 from app.services.live_scraper import LiveScraperService
 from app.services.query_builder import UniversalQueryBuilder
 from app.services.cost_decomposer import CostDecomposer
-from app.services.canonical_filters import resolve_filter_spec
+from app.services.canonical_filters import resolve_filter_spec, get_filter_display_ceiling
 
 logger = logging.getLogger("travel_monitor_2.search")
 
@@ -48,6 +48,11 @@ class SearchService:
                 )
 
         # 2. Interactive Search & Force Live Refresh: ALWAYS query fresh results directly from Fly.pl JSON API
+        if req.filter_id and req.price_max_pln is None:
+            ceiling = get_filter_display_ceiling(req.filter_id)
+            if ceiling is not None:
+                req = req.model_copy(update={"price_max_pln": ceiling})
+
         logger.info(f"Search {search_id}: running LIVE scraper query against Fly.pl")
         flypl_url = UniversalQueryBuilder.build_flypl_url(req, page=req.page or 1)
 
