@@ -1,7 +1,7 @@
 [
   {
     "hotel_name": "Anastasia Resort & SPA",
-    "price": 8998.0,
+    "price": 8999.0,
     "dates": "2027-07-24 - 2027-07-31",
     "checkin_date": "2027-07-24",
     "checkout_date": "2027-07-31",
@@ -26,7 +26,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/2499/585247e8ca98a5d52f337949b75c203f54bd52e2aac8187e3ce39b2f6ecea73a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/2499/645c737e8dda2609d09ba6587f934bf5854a10d2d8bd145942fb1f1f058a53fd.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,nea-skioni/anastasia-resort-spa/puBGvvPda2zbhJ9A0qZVXAAAog_-4IB2EHeQGKN-UWw7vWcNJJoRN773CCPDpdxmx_klEqBFJOQlcwyKy_2AZIpkZQQVjnK2ACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcR7AsZjFZMjkAQmTZTqkFSAEvoJWEAHbu_Rg-UAyCtk4wJDQACDGMBAgsbxpAN/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,nea-skioni/anastasia-resort-spa/puBGvvPda2zbhJ9A0qZVXAAAog_-4IB2EHeQGKN-UWw7vWcNJJoRN773CCPDpdxmx_klEqBFJOQlcwg96_2AZIp0ZQQVjlK2ACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcR7AsZjFZMjkAQmTZTqkFSAEvoJWEAHbu_Rg-UAyCtk4wJDQACDGMBAgtXRitg/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 3.9,
     "ta_reviews": 646,
     "operator": "Rainbow Tours",
@@ -59,7 +59,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1027524/7ed6932694b0cda1bfe61b33043ac8f5187b67eee06038d44e1ec9e05faeaab7.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1027524/8f2589e1c12b3ef4745f3881bd40431203624864397a8ed302fbd3a7bb59e8e5.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kolymbia/lydia-maris/plV33rV9jAOCHu2H5Wap_IAAogZYYcB7q_Vo_QnFj32oxpmSjcciyJvg7AZxkb0xzuAJ4qBE5LUkEwyKy_2AZIuUpQAVi_J2ADagJBSWoEV0FXMGoDUkhPch4WDiAKDBG42z4NqcGWCQ8HG_PRhBsBEmMBDGMBAgzEyDHG/?operator=NKRA&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kolymbia/lydia-maris/plV33rV9jAOCHu2H5Wap_IAAogZYYcB7q_Vo_QnFj32oxpmSjcciyJvg7AZxkb0xzuAJ4qBE5LUkEwg96_2AZIuUpQAVi9J2ADagJBSWoEV0FXMGoDUkhPch4WDiAKDBG42z4NqcGWCQ8HG_PRhBsBEmMBDGMBAgwfZS02/?operator=NKRA&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 1350,
     "operator": "Nekera",
@@ -92,7 +92,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/25106/3630c909f2cc56a12d72ba61f8644be149c5a5edbf8d5ed6e3e813506aefb729.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/25106/51a6a89c83e0852bf7c6430646a056b866d026f9f451f1f8c5db7a3c5c471ef6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,fanes/medblue-fanes-ex-nautica-blue/p_EFXrKnWitRhFqR-yNBZ0AAogBoE7Spt6Y_2QGpN3xua9ygAAAABUywQAassEAAcAEgAqBFdFWlkwyKy_2AZI3EpQQVifKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EfFCTJpSTwBL3DBQABuFhAEdx8sPIBYNh4bCCQESYwEOYwECDcNbqcc/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,fanes/medblue-fanes-ex-nautica-blue/p_EFXrKnWitRhFqR-yNBZ0AAogBoE7Spt6Y_2QGpN3xua9ygAAAABUywQAassEAAcAEgAqBFdFWlkwg96_2AZI3EpQQVidKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DQK19EfFCTJpSTwBL3DBQABuFhAEdx8sPIBYNh4bCCQESYwEOYwECDRHeZlw/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 3.7,
     "ta_reviews": 1403,
     "operator": "Coral Travel",
@@ -100,7 +100,7 @@
   },
   {
     "hotel_name": "Ramada Loutraki Poseidon Resort",
-    "price": 10637.0,
+    "price": 10638.0,
     "dates": "2027-07-27 - 2027-08-03",
     "checkin_date": "2027-07-27",
     "checkout_date": "2027-08-03",
@@ -125,15 +125,48 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1223/e2a80d2d105e8307ffda90b1a32a0b8c61660ee6bd52647df75509c8ea53e84f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/1223/0910dbcdb33c90dc80915a65e64f21c1a5cbfc989193704ecd5f0aae6584ef2b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,zatoka-koryncka,loutraki/poseidon-resort/pql_LF0lLwihkmT4i6vBXJAAogNz-Enzs43_sZc9vXFSyGFpTzYmxAxbFXOI_9-W6GEBgqBFJOQlcwyKy_2AZIjVNQQVivLGACagRDQWdRcjifARUHFwBWA1gFChZAsgcR8AEQhSoZpzVTm0BSAEwOS-ydAWEAHf-kRw9bIKWwiwkNAAINYwECDJO_j5E/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,zatoka-koryncka,loutraki/poseidon-resort/pql_LF0lLwihkmT4i6vBXJAAogNz-Enzs43_sZc9vXFSyGFpTzYmxAxbFXOI_9-W6GEBgqBFJOQlcwg96_2AZIjlNQQVitLGACagRDQWdRcjifARUHFwBWA1gFChZAsgcR8AEQhSoZpzVTm0BSAEwOS-ydAWEAHf-kRw9bIKWwiwkNAAINYwECDPO8srw/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 3.6,
     "ta_reviews": 297,
     "operator": "Rainbow Tours",
     "_resolved_hid": "ramada-by-wyndham-loutraki-poseidon-resort"
   },
   {
+    "hotel_name": "Galini Sea View",
+    "price": 10810.0,
+    "dates": "2027-07-05 - 2027-07-12",
+    "checkin_date": "2027-07-05",
+    "checkout_date": "2027-07-12",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/CHQ318/cb4df5eb2a07627774092a90529e7acb72bba98fda206e52ac243378a9540722.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/CHQ318/cb4df5eb2a07627774092a90529e7acb72bba98fda206e52ac243378a9540722.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/cb4df5eb2a07627774092a90529e7acb72bba98fda206e52ac243378a9540722.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/ce3ce43340ab44333826d22831607454ae2ed24198449d89551be6bb76d5e3df.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/abd3059245104495ae0e24cff441cdafd13899aaefa098354b2053d2ce337323.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/1d0a5ce86737085be8f3bd266a11afea883b16262ae7e77ac2e4e3d69a0459a0.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/2c99171c99706790f29192fa06a185633e45331521cf395cb12170657e7cf2d7.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/99cc2b253d10baf1dd2fb073c61a3e070b7674148d1224660acad8f0920c569c.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/290028647e9065a49d10c623524de3e3c3c2a3805dd2ce8d8f5611d53618bcb6.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/4d3504e0cafb3c9d876b18c1d55209248f04f8c90e8626ec2d217b795c0b6b88.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/29e17bb9824b59c30589b4e7cb8bdb2e3f37d69dd6b07a4e27a86d861ce469cc.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/870400a824ebfc92aa07a641accd20e18642bcedb040626558145833004fb3a4.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/573ef0c000bac56d174ecb9c7de942b345e49042fcf59296c0e7a648ed9b5c23.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CHQ318/a4d106d220c3e343142a438a7491ef425f15a4fb2f04e6b0b38bfc4a11468b24.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,agia-marina/galini-sea-view-agia-marina/prtW6BE50Ny14B5AficXdsAAogu8ZRejKImr0185hmeTjPO_sJvdv8jHiTsYySjo9M7pYqBFRPUFQwg96_2AZIulRQQVidKGACcjQdAQ8AFQYXAFwDWAVWAkDKBlPjd1IAW4gPXtV1S-1DYQAg6dXSCQ0AUevIwt4CAg1jAQIMsF4cXA/?operator=TOPT&adults=2&children=2020-08-12",
+    "ta_rating": 3.8,
+    "ta_reviews": 1779,
+    "operator": "TOP Touristik",
+    "_resolved_hid": "galini-sea-view-agia-marina"
+  },
+  {
     "hotel_name": "Kipriotis Maris",
-    "price": 10874.0,
+    "price": 10875.0,
     "dates": "2027-07-27 - 2027-08-03",
     "checkin_date": "2027-07-27",
     "checkout_date": "2027-08-03",
@@ -158,44 +191,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4758/8749d894777291fd54a046fee159679043300e26c94c5dc3823a998071238783.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4758/b5158c3ad4784a042d2d596a86e8bed0c8181246b7864ad2c62ebb91b3b34d70.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/kipriotis-maris-suites-ex-iberostar/pXVJ5Iyy4w4BAUVXmPZ_xXAAogV4EHrLzbxowgCpBqj5OtOlZUXjyCCTpuGH1EDw5neP4qBFJOQlcwyKy_2AZI-lRQQVivLGACcjsVBxcAVgNYBQoPQLkHEb8dENMhGfMiUsBlUwBMoAJhzHVLAF_owiQdueQiD8sBDZOtiwkgAAIOYwECDVH8GsM/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/kipriotis-maris-suites-ex-iberostar/pXVJ5Iyy4w4BAUVXmPZ_xXAAogV4EHrLzbxowgCpBqj5OtOlZUXjyCCTpuGH1EDw5neP4qBFJOQlcwg96_2AZI-1RQQVitLGACcjsVBxcAVgNYBQoPQLkHEb8dENMhGfMiUsBlUwBMoAJhzHVLAF_owiQdueQiD8sBDZOtiwkgAAIOYwECDXg2ftE/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 1341,
     "operator": "Rainbow Tours",
     "_resolved_hid": "kipriotis-maris-suites-ex-iberostar"
-  },
-  {
-    "hotel_name": "Filion Suites Resort & Spa",
-    "price": 10904.0,
-    "dates": "2027-07-08 - 2027-07-15",
-    "checkin_date": "2027-07-08",
-    "checkout_date": "2027-07-15",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/ECCX/IMG/9564/8a628d1a46fea48725534c24015756c1081326b997217d7de83286bd1c1b7d35.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/ECCX/IMG/9564/8a628d1a46fea48725534c24015756c1081326b997217d7de83286bd1c1b7d35.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/8a628d1a46fea48725534c24015756c1081326b997217d7de83286bd1c1b7d35.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/88e6fc7534bbbb296749fb09ef4d2b46cad6ba52682ea6227fbb76e3d70fe262.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/07e25222c030d338764278a267ceec34c1cefabfb622ff5a273724faec2f4926.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/7ca08f5a78ad940dce171e408ec387e421efd0cdb0e30010c0936d56aefd9397.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/5ddc9194d78eb9a8efcc0e65b780fb3b768a906cb4c778b2a26b5ce0cfa875e6.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/9f425c7107dbee575e1dc5623be04bb10cce96a6a5740329dea758296377ed35.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/6b12311436fc2654825184a8eeb61c890f7ee03567d658eb2291540fc86bd7dc.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/9b4d8191fec047f155cd411ec5031df2d067cf9b10ff877ce5e584a96d56210e.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/2284f9e7158817225330942334b757f56b3ebc3386ead5432d8f90e445c62029.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/427cde8b7a2a3903e4fd9619d2e2bed46619e1ffc307f24e7999f3d0946a325c.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/168b9ffcd7853d1375ba340d961890f16e646895776fcc03a536c6e67fa1a07e.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9564/de45ad51db9d7b6befc4040ba1e76b7ad434af9df98454e271550eee6c65ca6d.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,bali/filion-suites-resort/pYqfQG305GVyU3FTrPx7NaAAogezPApmITi2JRlWLDQdoQ9lKUpi_LaiDQi3_ChO6bSo4qBEVDQ1gwyKy_2AZImFVQAVjnKGACagJBSXIgHBHcSrkEveUZqwQXGNyAMBudwD4BiNCklwICEmMBBgugvicX/?operator=ECCX&adults=2&children=2020-08-12",
-    "ta_rating": 4.4,
-    "ta_reviews": 2742,
-    "operator": "Ecco Holiday",
-    "_resolved_hid": "filion-suites-resort"
   },
   {
     "hotel_name": "Hersonissos Palace",
@@ -224,7 +224,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20264/74c55200e28b30366e504d7d481ecf2fefd58f9956f9f4143c789e6ffbcc2c40.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20264/c7a12ca3152701f3a04f3dfb6426b7bb41cd55fedcccb068483eb4b6b961db21.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/hersonissos-palace/pJiCWAFBCndcCkkLOM09XvAAogZjmUnzNLXyeO0VDPQfwK6lFfHOlbRKhP_JtipzyycX8qBEJWQkUwyKy_2AZI6VVQAVjvJ2ACagJBSXIhHBGongEb87FGGI7ZHKsEwP8kuQQPAbKfyugEAhJjAQILefYzEg/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/hersonissos-palace/pJiCWAFBCndcCkkLOM09XvAAogZjmUnzNLXyeO0VDPQfwK6lFfHOlbRKhP_JtipzyycX8qBEJWQkUwg96_2AZI6VVQAVjtJ2ACagJBSXIhHBGongEb87FGGI7ZHKsEwP8kuQQPAbKfyugEAhJjAQIL3hqQng/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 236,
     "operator": "Best Reisen",
@@ -232,7 +232,7 @@
   },
   {
     "hotel_name": "Magique Bleu Suites",
-    "price": 11002.0,
+    "price": 11003.0,
     "dates": "2027-07-02 - 2027-07-09",
     "checkin_date": "2027-07-02",
     "checkout_date": "2027-07-09",
@@ -257,48 +257,15 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/9781/b2e1dfe360ab70ab3048530ac43021e32c23858237b7cda1d26e9b53919c678a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/9781/89d4e5bebfb2cf8b3a55d37d6bfa14be7ed4059ffd079526ecaf7be11c2e9493.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,tragaki/magique-bleu-13/psczlm4rZ9LD-ttKFfy8U-AAogmi0CHOJdVx0xzjHmyorV1LcV9Xx1Zn7_dk89wbh_t1UqBFJOQlcwyKy_2AZI-lVQQVjXJ2ACagRCd2NEcjefARUHFwBWA1gFCgRAxAcR3kQZ9hsQnn1hv2FLAEzGI1IHUwAPy7xGHS0gofWLCQ0AAgxjAQILqenvSQ/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,tragaki/magique-bleu-13/psczlm4rZ9LD-ttKFfy8U-AAogmi0CHOJdVx0xzjHmyorV1LcV9Xx1Zn7_dk89wbh_t1UqBFJOQlcwg96_2AZI-1VQQVjVJ2ACagRCd2NEcjefARUHFwBWA1gFCgRAxAcR3kQZ9hsQnn1hv2FLAEzGI1IHUwAPy7xGHS0gofWLCQ0AAgxjAQILYmBfYQ/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Rainbow Tours",
     "_resolved_hid": "magique-bleu"
   },
   {
-    "hotel_name": "White Olive Elite Rethymno",
-    "price": 11123.0,
-    "dates": "2027-07-18 - 2027-07-25",
-    "checkin_date": "2027-07-18",
-    "checkout_date": "2027-07-25",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/RNBW/IMG/4985/ba8df2ac619604a4b6b9a3399103a95d83ae81474a476e269bbfaa2f76777adf.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/RNBW/IMG/4985/ba8df2ac619604a4b6b9a3399103a95d83ae81474a476e269bbfaa2f76777adf.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/ba8df2ac619604a4b6b9a3399103a95d83ae81474a476e269bbfaa2f76777adf.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/2bbe9f53f5abdc8435efc391abf14ed4532d04a52037009293ae1ba9618b3dc6.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/3999425e1ba31d0adcf3270b5e4a9e1263b9eb649f6fe7d7827c0f0418812448.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/27c4ab28d7e79d392ade7e7b77443ad31e66e8f07d6051221c89fc317d309d7b.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/1d986b38e359d898f2d5cc22d778bcc4b47213392ea809ef2883ec22ef6b55eb.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/d39df4094d415f0c66598ad3f557af080bd9647c56ec14a33e2022916d0ca2bd.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/6a5ca947441be8bd4e5aa106b7984faa7489b5d5e47da0d2e442b8e706e5f585.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/2401baf1808bcfd9d6011879144259219c9b1110be5fba5e69aebf0df16ae704.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/609ee0a2752cf196055200255f90569578984b39530736eda582b310ed2a6c76.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/6962c025c20df74afae4ece0df8848692b4b3ca62a4baf702fbe6baba1bb3916.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/628d2f7985a789ea240be6f09e925284c63d98d597db1620eeb416875164bc37.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/1111970170fd776d8d4cc992e9a6bc8b8b0dd725b53f6294a3d00d9320049985.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,sfakaki/white-olive-elite-rethymno-15/ptiEKXg_32T_vwOBJE-8KtAAogWtPbC0D85xDVt_SJGmT0FqYgNHeeUU-_eDPH4Cp3b1oqBFJOQlcwyKy_2AZI81ZQQVjXKmACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRoh8QuiYZqRlT4hdSAEygVEuqdGEAD8jrRx0vIP_pigkNAAIMYwECC4mvC2Y/?operator=RNBW&adults=2&children=2020-08-12",
-    "ta_rating": null,
-    "ta_reviews": null,
-    "operator": "Rainbow Tours",
-    "_resolved_hid": "white-olive-elite-rethymno"
-  },
-  {
     "hotel_name": "Cabana Rossa Boutique Hotel & Suites",
-    "price": 11151.0,
+    "price": 11152.0,
     "dates": "2027-07-06 - 2027-07-13",
     "checkin_date": "2027-07-06",
     "checkout_date": "2027-07-13",
@@ -323,11 +290,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/9602/7c79e1ecbd01b558bd37c932ded3741fb0e4360d575329029229e8941c89e876.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/9602/38237463615e991fc0d12c57eda31b2d2d1ab7dc5e82541cbf57c1b418fd4e17.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/cabana-blu-lifestyle-boutique-hotel-suites-11/pZ2EKRN0iTxeGN0s6ixuSpAAogOyBm2W_uz4WOheSHF69K8TBOEtQQPNiFmoQIJYjpAVQqBFJOQlcwyKy_2AZIj1dQQVi3KGACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRq0MZ2h5TwGVSAEygAhCNDku_Z2EAHZunRw_LASCErYsJDQACDGMBAgtZnLSr/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/cabana-blu-lifestyle-boutique-hotel-suites-11/pZ2EKRN0iTxeGN0s6ixuSpAAogOyBm2W_uz4WOheSHF69K8TBOEtQQPNiFmoQIJYjpAVQqBFJOQlcwg96_2AZIkFdQQVi1KGACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRq0MZ2h5TwGVSAEygAhCNDku_Z2EAHZunRw_LASCErYsJDQACDGMBAgsSRpbI/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Rainbow Tours",
     "_resolved_hid": "cabana-rossa-boutique-hotel-suites"
+  },
+  {
+    "hotel_name": "White Olive Elite Rethymno",
+    "price": 11187.0,
+    "dates": "2027-07-25 - 2027-08-01",
+    "checkin_date": "2027-07-25",
+    "checkout_date": "2027-08-01",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/RNBW/IMG/4985/ba8df2ac619604a4b6b9a3399103a95d83ae81474a476e269bbfaa2f76777adf.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/RNBW/IMG/4985/ba8df2ac619604a4b6b9a3399103a95d83ae81474a476e269bbfaa2f76777adf.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/ba8df2ac619604a4b6b9a3399103a95d83ae81474a476e269bbfaa2f76777adf.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/2bbe9f53f5abdc8435efc391abf14ed4532d04a52037009293ae1ba9618b3dc6.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/3999425e1ba31d0adcf3270b5e4a9e1263b9eb649f6fe7d7827c0f0418812448.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/27c4ab28d7e79d392ade7e7b77443ad31e66e8f07d6051221c89fc317d309d7b.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/1d986b38e359d898f2d5cc22d778bcc4b47213392ea809ef2883ec22ef6b55eb.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/d39df4094d415f0c66598ad3f557af080bd9647c56ec14a33e2022916d0ca2bd.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/6a5ca947441be8bd4e5aa106b7984faa7489b5d5e47da0d2e442b8e706e5f585.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/2401baf1808bcfd9d6011879144259219c9b1110be5fba5e69aebf0df16ae704.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/609ee0a2752cf196055200255f90569578984b39530736eda582b310ed2a6c76.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/6962c025c20df74afae4ece0df8848692b4b3ca62a4baf702fbe6baba1bb3916.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/628d2f7985a789ea240be6f09e925284c63d98d597db1620eeb416875164bc37.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4985/1111970170fd776d8d4cc992e9a6bc8b8b0dd725b53f6294a3d00d9320049985.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,sfakaki/white-olive-elite-rethymno-15/pkf2Jgb9CpVkcd2SO7dPa6AAogWtPbC0D85xDVt_SJGmT0FgvEo1IAXWO49XtjUy-kYG0qBFJOQlcwg96_2AZIs1dQQVj9K2ACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRoh8QuiYZqRlT4hdSAEygVEuqdGEAD8rrRx0vIITqigkNAAIMYwECCxU909g/?operator=RNBW&adults=2&children=2020-08-12",
+    "ta_rating": null,
+    "ta_reviews": null,
+    "operator": "Rainbow Tours",
+    "_resolved_hid": "white-olive-elite-rethymno"
   },
   {
     "hotel_name": "Azure Resort & Spa",
@@ -356,7 +356,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/ZTHRANE/e41248de51034fc45723f0a26697af53e3521e8f970de3125ef4eb5e1d705f5c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/ZTHRANE/f6b55b1217c93387e9e98b0ed8b4e0aa83334fc87c599482c7f04c63a06b92e1.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,planos/mediterranee-planos/p9pEcLfNbt5SercRa8yOjAAAog-1vONBAofwudcyaic_rnSKGHT4dS-kaYuS-N9ifAhgkqBFZJVFgwyKy_2AZIvVdQQVi3KGACckAaABUHFwBcA1gFQI8DW7-DAV6-fGHtQ0sAUs0jUwBM89ZEDarbjQkgAF2E85LwhQJRtLfDwRxP-KAOAg5jAQIN3Q5-lw/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,planos/mediterranee-planos/p9pEcLfNbt5SercRa8yOjAAAog-1vONBAofwudcyaic_rnSKGHT4dS-kaYuS-N9ifAhgkqBFZJVFgwg96_2AZIvVdQQVi1KGACckAaABUHFwBcA1gFQI8DW7-DAV6-fGHtQ0sAUs0jUwBM89ZEDarbjQkgAF2E85LwhQJRtLfDwRxP-KAOAg5jAQINdFFpiA/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 3.1,
     "ta_reviews": 102,
     "operator": "Itaka",
@@ -389,7 +389,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERALMY/47ed3a20afcb7033f0aec774d3a31094e2d10c00607c9c21b5e8eb5def8ef8eb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERALMY/76c864c8618548c2901189b0f6e21a9fe9b904865f3b50a40e8e8ef9cc60aaab.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,koutsounari/almyra-village/p9a3CGhehMPzficJT5tOPkAAogfwGqbxTsojsxwxnnsYNt1UULQ41QtLQHBd1RDqil2vEqBFZJVFgwyKy_2AZIjVhQQVjPKGACcj8aABUHFwBcA1gFQI8DW810U7g4UgBe-FJL7UNhAEyc-kQNz9uNCSAAUZeBrY2NAU-Y5j1dzNXz4XgCDGMBAgvDEaRo/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,koutsounari/almyra-village/p9a3CGhehMPzficJT5tOPkAAogfwGqbxTsojsxwxnnsYNt1UULQ41QtLQHBd1RDqil2vEqBFZJVFgwg96_2AZIjVhQQVjNKGACcj8aABUHFwBcA1gFQI8DW810U7g4UgBe-FJL7UNhAEyc-kQNz9uNCSAAUZeBrY2NAU-Y5j1dzNXz4XgCDGMBAgsGzVpd/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 699,
     "operator": "Itaka",
@@ -397,7 +397,7 @@
   },
   {
     "hotel_name": "White Olive Elite Laganas",
-    "price": 11580.0,
+    "price": 11582.0,
     "dates": "2027-07-30 - 2027-08-06",
     "checkin_date": "2027-07-30",
     "checkout_date": "2027-08-06",
@@ -422,7 +422,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4366/01d7b66d562e69a8d4accf84c664ca093c582b4994fbedcf74c100aa8dbc5a38.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4366/40b3732798b6efbe985cfd5247a8370139cc2d20af3165f9cfeb8cf44c7d47e3.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,laganas/white-olive-elite/pM5aXDVOAjzjll5e2g9K1OAAogvm-5rGMulmNv2bvTFkIwuf_iExsZSQX8Phqc0Nc63JAqBFJOQlcwyKy_2AZIvFpQQVj3LGACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRtxoQ8BsZrSph3d4BSwBMxiNSB1MAD9O8Rh0tILX1iwkNAAIMYwECCw02H6s/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,laganas/white-olive-elite/pM5aXDVOAjzjll5e2g9K1OAAogvm-5rGMulmNv2bvTFkIwuf_iExsZSQX8Phqc0Nc63JAqBFJOQlcwg96_2AZIvlpQQVj1LGACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRtxoQ8BsZrSph3d4BSwBMxiNSB1MAD9O8Rh0tILX1iwkNAAIMYwECC_khPQ4/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 274,
     "operator": "Rainbow Tours",
@@ -455,7 +455,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/ATHERRE/751a4a5440f29305592fe8ebc3b054260bb930be26d35b513d8a90abc71dc664.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/ATHERRE/50b7c683e6ff7a30a6f48fed8c512aa2525eeee9f581a1550f23a93760dc6d4f.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,evia,eretria/eretria-village/pNc9Ptv0sqmCay5Ak_MKjmAAogrJNaoR74w-MyRBkzvf-ZfMsa4Z7uPvYFiy68t23hHiYqBEdSQ1MwyKy_2AZI-VpQQViHKGADcj0XBxUAXANYBVYCQMoGHWMPFFLzZVMAW7oKXpyLAWHtQ0sAAYTukwEN5Oe-CCAAUZq1kNRXARJjAQJjAQIL8DHgrg/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,evia,eretria/eretria-village/pNc9Ptv0sqmCay5Ak_MKjmAAogrJNaoR74w-MyRBkzvf-ZfMsa4Z7uPvYFiy68t23hHiYqBEdSQ1Mwg96_2AZI-VpQQViFKGADcj0XBxUAXANYBVYCQMoGHWMPFFLzZVMAW7oKXpyLAWHtQ0sAAYTukwEN5Oe-CCAAUZq1kNRXARJjAQJjAQILI2tOTw/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 3.5,
     "ta_reviews": 266,
     "operator": "Grecos Holiday",
@@ -488,15 +488,48 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/ZTHPARK/d7c8943aa504fd5ed7b1b31b3e79ce5355292d0b12bec8c80ecfeb7ba395aa5b.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/ZTHPARK/04d764027f19206495b898217ce62de37902d6a23871179ae7f3aa5fe38645cf.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,laganas/best-western-zante-park/p599TyNzGoR8Yvyjon8npMAAogq6-Nh4f7Zon8ap9zeoQHJ-CXKSz20YxbRXPCffpDuU0qBFZJVFgwyKy_2AZInVtQQVjXJ2ACckAaABUHFwBcA1gFQI8DW7-DAV6-fGHtQ0sAUs0jUwBMq9ZEDe7bjQkgAF2H85LwhQJRy9-9wRxP4fgTAgxjAQILLeKRNw/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,laganas/best-western-zante-park/p599TyNzGoR8Yvyjon8npMAAogq6-Nh4f7Zon8ap9zeoQHJ-CXKSz20YxbRXPCffpDuU0qBFZJVFgwg96_2AZInVtQQVjVJ2ACckAaABUHFwBcA1gFQI8DW7-DAV6-fGHtQ0sAUs0jUwBMq9ZEDe7bjQkgAF2H85LwhQJRy9-9wRxP4fgTAgxjAQILh6gqQg/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 3.7,
     "ta_reviews": 674,
     "operator": "Itaka",
     "_resolved_hid": "zante-park-resort-spa-bw-premier-collection"
   },
   {
+    "hotel_name": "FILION SUITES RESORT & SPA",
+    "price": 12007.0,
+    "dates": "2027-07-07 - 2027-07-14",
+    "checkin_date": "2027-07-07",
+    "checkout_date": "2027-07-14",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/9247/a34a7488335248b39e5ea6f513cd67c8ac776b975f7ff1744e3d11f987f6beca.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/9247/a34a7488335248b39e5ea6f513cd67c8ac776b975f7ff1744e3d11f987f6beca.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/a34a7488335248b39e5ea6f513cd67c8ac776b975f7ff1744e3d11f987f6beca.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/e7458d67037a36e49cc4497fc0f2b0604c359e75197d1f07075de4b719f221a2.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/3f671350f47cc98a3c2da0b50d5bcee7158c493838ac79cc38807a832e48aefc.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/5879090f16fe9ba4f4393f3a2dad424b436b6db5db2b10bc084edddb40c4bd70.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/e43c2942e5354beab862184427a4bbcd17c92891181e3f65cc66e6374da8eea7.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/053a508aae66e41077d0e902d6f56ebc67b9271cb562cbeac19b2b9a2cd17221.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/e5fd4ae26c228b89353ab9838a8624d8bf56df1316a599917809299a93d9bb21.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/7d8cfe44ddb9d577a76f2804bb2a07cfa712dc743f0c12b4ad38623d1b0af81b.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/0236bdf596904d079b2452b0a8a45d4c010e9aa869999c269e6ab8b8edec5bcf.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/fb5f6e03b9be01c7b37ba08798dc2c0492ccec206f1cb9dd03d5e7b012d0d532.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/be7b7779517a33ef1d34c7c07696beec571999df948b4ce0ffbf9958cb63113f.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/9247/819ee9d30e2280f5b6dfa890602e186374b62dd22d7a31b4a0b04671dcad9b64.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,bali/filion-suites-resort/pHCHtWu4s-uuyJPzrWU_eWAAognZKB4p1NiFg1t_eFjLh_gQAAAACmzQQAvc0EAAcAAAAqBFdFWlkwg96_2AZI511QQVjNKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEatEQII5TIIvTwBL5ZYBUAAdntQQIBcb6NwxDc6kkAkBEmMBDGMBBgvwDcUZ/?operator=WEZY&adults=2&children=2020-08-12",
+    "ta_rating": 4.4,
+    "ta_reviews": 2742,
+    "operator": "Coral Travel",
+    "_resolved_hid": "filion-suites-resort"
+  },
+  {
     "hotel_name": "Natura Village Hotel & Spa",
-    "price": 12057.0,
+    "price": 12058.0,
     "dates": "2027-07-13 - 2027-07-20",
     "checkin_date": "2027-07-13",
     "checkout_date": "2027-07-20",
@@ -521,7 +554,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/492/91f3478176d96f97fc018ceae9688df87bb916ed9ef048e45c6a6b769f9d0d97.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/492/7a330ed9924cc0b8388d72332d5102f5d9290ee82752d0af6d0a814046a3c8c6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/natura-park-village/pdb_c0NMQiv8ruYdaHxJKXAAogbkmKxeZuCAltkTLFBDz59ixKn1jRiZCA-PjziH5qlSEqBFJOQlcwyKy_2AZImV5QQVjfKWACagRCd2NUcjmfARUHFwBWA1gFCgkR1ANA6wMZhWIQwUpT_xpSAEygAkvMdWEAHZ2nRw_LASCJrYsJDQACDGMBBQtllpwK/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/natura-park-village/pdb_c0NMQiv8ruYdaHxJKXAAogbkmKxeZuCAltkTLFBDz59ixKn1jRiZCA-PjziH5qlSEqBFJOQlcwg96_2AZIml5QQVjdKWACagRCd2NUcjmfARUHFwBWA1gFCgkR1ANA6wMZhWIQwUpT_xpSAEygAkvMdWEAHZ2nRw_LASCJrYsJDQACDGMBBQvWlbeC/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 1093,
     "operator": "Rainbow Tours",
@@ -529,7 +562,7 @@
   },
   {
     "hotel_name": "Grand Blue Beach Hotel",
-    "price": 12291.0,
+    "price": 12292.0,
     "dates": "2027-07-06 - 2027-07-13",
     "checkin_date": "2027-07-06",
     "checkout_date": "2027-07-13",
@@ -554,7 +587,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/6447/8f1f6bdd62e522c5d74b1299b5ed127d52fc97a05984ab90a77e62e82be1b00f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/6447/a11a24b25a98c41556808d69db2b433cc3036bbee97c9d05fd8bf77c287c5169.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/grand-blue-beach/pzXVlv3zCgpfde0uLQ2ENjAAogCb4zHVAclMK-UB-aXOvsrzBOEtQQPNiFmoQIJYjpAVQqBFJOQlcwyKy_2AZIg2BQQVi3KGACagRCd2NUcjmfARUHFwBWA1gFCglAvwcR2CoZrTcQ311T4QdSAEygAkvMdWEAHZunRw_LASCErYsJDQACDGMBBQu7bb2r/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/grand-blue-beach/pzXVlv3zCgpfde0uLQ2ENjAAogCb4zHVAclMK-UB-aXOvsrzBOEtQQPNiFmoQIJYjpAVQqBFJOQlcwg96_2AZIhGBQQVi1KGACagRCd2NUcjmfARUHFwBWA1gFCglAvwcR2CoZrTcQ311T4QdSAEygAkvMdWEAHZunRw_LASCErYsJDQACDGMBBQvQrMuX/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 1111,
     "operator": "Rainbow Tours",
@@ -562,7 +595,7 @@
   },
   {
     "hotel_name": "Sandy Beach Korfu",
-    "price": 12330.0,
+    "price": 12331.0,
     "dates": "2027-07-17 - 2027-07-24",
     "checkin_date": "2027-07-17",
     "checkout_date": "2027-07-24",
@@ -587,7 +620,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/3742/962f321f98acd1c5804736ed5c3001c58df111f957738906a628b11e4129c3c9.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/3742/e9ff632101c17b55a69ee3313f9be1e65de6c3273d249a617d09b0a2d5158437.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-georgios/aquis-sandy-beach-resort-agios-georgios/pTf16rnXE0kltdhJRaKSMlAAogrRSf0dmo2Osh-dab66mlSng6S9ap0cV0zQZl68SmNJEqBFJOQlcwyKy_2AZIqmBQQVi_KmACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRxxUQ0BYZwzRTyRVSAEyAUUuOeGEAD9q2Rh2dAiD-nIwJDQACDGMBAgtL27Xk/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-georgios/aquis-sandy-beach-resort-agios-georgios/pTf16rnXE0kltdhJRaKSMlAAogrRSf0dmo2Osh-dab66mlSng6S9ap0cV0zQZl68SmNJEqBFJOQlcwg96_2AZIq2BQQVi9KmACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRxxUQ0BYZwzRTyRVSAEyAUUuOeGEAD9q2Rh2dAiD-nIwJDQACDGMBAgtVYGdr/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Rainbow Tours",
@@ -595,7 +628,7 @@
   },
   {
     "hotel_name": "Aldemar Olympian Village",
-    "price": 12388.0,
+    "price": 12389.0,
     "dates": "2027-07-13 - 2027-07-20",
     "checkin_date": "2027-07-13",
     "checkout_date": "2027-07-20",
@@ -620,7 +653,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4724/1622cf71f77c9b1e4872d53bcb84c8b478097cd3d71e3c0863de840c421308ba.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4724/9d5fece4f105b853fb0119e7b3663066aa8b04147659220ed4060178a4b94bcd.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,peloponez,skafidia/aldemar-olympian-village/pZmp-FZ8MkPAXoOoYY7zmvAAogFQ0GMmhtpqPqztMStbEbd76lSF_wg8UsBki9HAKCb3IqBFJOQlcwyKy_2AZI5GBQQVjfKWACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRnR0QgiIZ_SFTm0BSAEwOS-ydAWEAHfukRw9bIJuwiwkNAAIMYwECC290sSQ/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,peloponez,skafidia/aldemar-olympian-village/pZmp-FZ8MkPAXoOoYY7zmvAAogFQ0GMmhtpqPqztMStbEbd76lSF_wg8UsBki9HAKCb3IqBFJOQlcwg96_2AZI5WBQQVjdKWACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRnR0QgiIZ_SFTm0BSAEwOS-ydAWEAHfukRw9bIJuwiwkNAAIMYwECC8DAApU/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 4289,
     "operator": "Rainbow Tours",
@@ -653,7 +686,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQAEVE/8b73b81818248416267bcc92bf75a3ac1d0d8310cc5e00135487d04a3769252f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQAEVE/86171adfe9aef40412447adb0490e06bde7567ffd0d4290edaaeaca1bfbab789.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,pirgos-psilonerou/solimar-aquamarine/p5kVeUApC_1v7yRizrjCqTAAogvdUuofCN00s96viz8duEBDc2J3Yf5d932LHAu43IyrwqBFZJVFgwyKy_2AZI7WBQQVjPKGACcj8aABUHFwBcA1gFQI8DU6B7UgBbnRxewGhL7UNhAEz4-UQN89uNCSAAUdeymJ1lT9eqPl2Y3_nRoAECDGMBAgtX97Eq/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,pirgos-psilonerou/solimar-aquamarine/p5kVeUApC_1v7yRizrjCqTAAogvdUuofCN00s96viz8duEBDc2J3Yf5d932LHAu43IyrwqBFZJVFgwg96_2AZI7WBQQVjNKGACcj8aABUHFwBcA1gFQI8DU6B7UgBbnRxewGhL7UNhAEz4-UQN89uNCSAAUdeymJ1lT9eqPl2Y3_nRoAECDGMBAgv8Gh5E/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 727,
     "operator": "Itaka",
@@ -686,7 +719,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/22899/ab506c799f31521d61a3ebe9f2bb95b020776d0282478673f39c471a95870b6e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/22899/b6040ffb35d62bcef5b1a71dc45cd39cf2320c8af2a7c6ba0461b46f1d0fc5df.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,agios-nikolaos/blue-marine-resort-spa/pCyW8x0Zo1tFoNPxIkHoqEAAogrcIHSavCgGSPBfxp_cEC8VFfHOlbRKhP_JtipzyycX8qBEJWQkUwyKy_2AZIpGFQAVjvJ2ACagJBSXIhHBHzsgEbkrhHGLjNH6sErPAguQQPAdWYjp4FAhJjAQIL1quloQ/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,agios-nikolaos/blue-marine-resort-spa/pCyW8x0Zo1tFoNPxIkHoqEAAogrcIHSavCgGSPBfxp_cEC8VFfHOlbRKhP_JtipzyycX8qBEJWQkUwg96_2AZIpGFQAVjtJ2ACagJBSXIhHBHzsgEbkrhHGLjNH6sErPAguQQPAdWYjp4FAhJjAQILfqEbKw/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 2147,
     "operator": "Best Reisen",
@@ -694,7 +727,7 @@
   },
   {
     "hotel_name": "Kiani Beach",
-    "price": 12519.0,
+    "price": 12520.0,
     "dates": "2027-07-25 - 2027-08-01",
     "checkin_date": "2027-07-25",
     "checkout_date": "2027-08-01",
@@ -719,7 +752,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/479/8c3d5098db8f0e16c21c2f5cab75fe48b3683d2eb3b4a62b91f77c4f17512ba0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/479/112354573c6fc7f833bc8d01d7119802685a67f5265c56f22df313e37d4af501.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kiani-akti/kiani-beach/pWrnq1jEUUFh68zc6lt1SyAAogrDKMDAFN5ONZr4YTHaqyJgvEo1IAXWO49XtjUy-kYG0qBFJOQlcwyKy_2AZI52FQQVj_K2ACagRCd2NEcjifARUHFwBWA1gFCgQRzANA-AMQoT0Z5CFT4hdSAEygVEuqdGEAD8rrRx0vIITqigkNAAIMYwECCzeA8RI/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kiani-akti/kiani-beach/pWrnq1jEUUFh68zc6lt1SyAAogrDKMDAFN5ONZr4YTHaqyJgvEo1IAXWO49XtjUy-kYG0qBFJOQlcwg96_2AZI6GFQQVj9K2ACagRCd2NEcjifARUHFwBWA1gFCgQRzANA-AMQoT0Z5CFT4hdSAEygVEuqdGEAD8rrRx0vIITqigkNAAIMYwECC88NGRA/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Rainbow Tours",
@@ -752,7 +785,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/27110/1578d7c1558010b7ec9b720d34589be5415a696bdfbe17acb8d0520271f75ee8.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/27110/8ef60e3b8dbd2e7174ef1afd68f9c1f31ef1e60513a73547714ffa400c16ba78.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/bella-beach/piPYwPil_e4rgUOXM-bSvZAAog1mgd6HuMFgVy1zvXkcIBxlFfHOlbRKhP_JtipzyycX8qBEJWQkUwyKy_2AZIy2JQAVjvJ2ACagJBSXIhHBHm0wEb7-VHGMyZH6sEyNUguQQPAa-L3qIFAgBjAQYLi3zCrw/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/bella-beach/piPYwPil_e4rgUOXM-bSvZAAog1mgd6HuMFgVy1zvXkcIBxlFfHOlbRKhP_JtipzyycX8qBEJWQkUwg96_2AZIy2JQAVjtJ2ACagJBSXIhHBHm0wEb7-VHGMyZH6sEyNUguQQPAa-L3qIFAgBjAQYLWWmjRQ/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 1746,
     "operator": "Best Reisen",
@@ -760,7 +793,7 @@
   },
   {
     "hotel_name": "Cabana Blu Hotel & Suites",
-    "price": 12732.0,
+    "price": 12734.0,
     "dates": "2027-07-06 - 2027-07-13",
     "checkin_date": "2027-07-06",
     "checkout_date": "2027-07-13",
@@ -785,7 +818,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/6031/4905fa38f588502a31fda898939373bef339f08ec6358a4c49e13b899097a428.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/6031/58ae3a18eca9641ed05afbc7223b1b2ad82563a9524080dbcc4925cd6ddf40bc.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/cabana-beach-11/pjBTkka-GuuiRbggrcUZONAAogm7WEvqjdFW-O-ejKlJp6ajBOEtQQPNiFmoQIJYjpAVQqBFJOQlcwyKy_2AZIvGNQQVi3KGACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRuCcZzTpTwGVSAEygAhDuDUveZ2EAHZunRw_LASCErYsJDQACDGMBAgtqKLbF/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/cabana-beach-11/pjBTkka-GuuiRbggrcUZONAAogm7WEvqjdFW-O-ejKlJp6ajBOEtQQPNiFmoQIJYjpAVQqBFJOQlcwg96_2AZIvmNQQVi1KGACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRuCcZzTpTwGVSAEygAhDuDUveZ2EAHZunRw_LASCErYsJDQACDGMBAgtHva_R/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Rainbow Tours",
@@ -818,7 +851,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/29674/0df67b16170ae55de646648d0a3869e73283a9a87120041485e1cb565275bec3.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/29674/413975191f70ed5a31083320d79f4e2e6e8940a09d9b622d1651b063432f231c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,attyka,vravrona/mare-nostrum-thalasso-vravrona/ptPV9g7bxa2qLoJSuFfc4cAAogIENGN2wW-9vQJm2tvfm3IYXX6iRi1NaDdS_VLYEYLPwqBEJWQkUwyKy_2AZInWRQAVj3LGACagJBSXIhHBHq5wEby9RHGPHaH6sE9ZshuQRDAfacqbcFAhJjAQILFCKXJA/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,attyka,vravrona/mare-nostrum-thalasso-vravrona/ptPV9g7bxa2qLoJSuFfc4cAAogIENGN2wW-9vQJm2tvfm3IYXX6iRi1NaDdS_VLYEYLPwqBEJWQkUwg96_2AZInWRQAVj1LGACagJBSXIhHBHq5wEby9RHGPHaH6sE9ZshuQRDAfacqbcFAhJjAQILv6CMUw/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 251,
     "operator": "Best Reisen",
@@ -851,7 +884,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQSANX/ee2ad3b2fd09b2251428818285f6b846a296b300505ce72e21e7958ab6aa1565.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQSANX/bf20076e927cb2c28fea5a8cd8c85bd750385b0ff9c9fa9416e1fafc93470ed9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,agia-marina/santa-marina-pearl-14/pPlsaoEslh39If5f_hC7gwAAog5h9BYWI0pcKn9FT8EjZNEDc2J3Yf5d932LHAu43IyrwqBFZJVFgwyKy_2AZIzWRQQVjPKGACcj8aABUHFwBcA1gFQI8DU6B7UgBbhwte1nlL7UNhAEzA-kQNq9uNCSAAUYqpy51lT6S0C12Y3_nRoAECDGMBAgu2Q-MK/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,agia-marina/santa-marina-pearl-14/pPlsaoEslh39If5f_hC7gwAAog5h9BYWI0pcKn9FT8EjZNEDc2J3Yf5d932LHAu43IyrwqBFZJVFgwg96_2AZIzWRQQVjNKGACcj8aABUHFwBcA1gFQI8DU6B7UgBbhwte1nlL7UNhAEzA-kQNq9uNCSAAUYqpy51lT6S0C12Y3_nRoAECDGMBAgt5AD1O/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Itaka",
@@ -859,7 +892,7 @@
   },
   {
     "hotel_name": "Akti Coast Club (ex. E Geo Easy Living Resort)",
-    "price": 13000.0,
+    "price": 13001.0,
     "dates": "2027-07-27 - 2027-08-03",
     "checkin_date": "2027-07-27",
     "checkout_date": "2027-08-03",
@@ -884,7 +917,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7365/d447324c78ae4b11a61534404e45c69bf782e7336127e4f40734c86ebd357bd5.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/7365/226b38c02ef1627e12ed2a423496fc303cf627eb1a174ab52c8fa25215afe70e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,marmari/atlantica-holiday-village-kos-15/p_2DCgTFJCvaSldxeNKvf7AAogItf0HDDylvaIf9TA8czWJFZUXjyCCTpuGH1EDw5neP4qBFJOQlcwyKy_2AZIyGVQQVivLGACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcR7jEZlzAQtitTijpSAEygAkvMdWEAHaGnRw_LASCTrYsJDQACDGMBAgs_UlSQ/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,marmari/atlantica-holiday-village-kos-15/p_2DCgTFJCvaSldxeNKvf7AAogItf0HDDylvaIf9TA8czWJFZUXjyCCTpuGH1EDw5neP4qBFJOQlcwg96_2AZIyWVQQVitLGACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcR7jEZlzAQtitTijpSAEygAkvMdWEAHaGnRw_LASCTrYsJDQACDGMBAgs4Y-xl/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 251,
     "operator": "Rainbow Tours",
@@ -917,7 +950,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CFUIBIS/edcc14951a6ae930aa02ceaf6e6d3fea2be7ac7a23dc7dc0034ec7184ac4e70f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CFUIBIS/a0696ae27b1adf3d13b1dadf0cef27a8206393e9ebc01aabdb687b90f5095710.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,roda/ibiscus-grecja-korfu-grecja/pRM1rpEM1e_8lRo8Q_Rbg2AAogKF3uy10o-8go7eb6ghcpw4qK3hzlGMizy9UjykdcptIqBEdSQ1MwyKy_2AZIm2ZQQVjPKGADcj0XBxUAXANYBVYCHZwCDxRAmgRSn3dTAFv3CF6qfGHtQ0sAAeiSkwENg8O_CCAAUeHs8-ZkARJjAQJjAQILr7DZHg/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,roda/ibiscus-grecja-korfu-grecja/pRM1rpEM1e_8lRo8Q_Rbg2AAogKF3uy10o-8go7eb6ghcpw4qK3hzlGMizy9UjykdcptIqBEdSQ1Mwg96_2AZIm2ZQQVjNKGADcj0XBxUAXANYBVYCHZwCDxRAmgRSn3dTAFv3CF6qfGHtQ0sAAeiSkwENg8O_CCAAUeHs8-ZkARJjAQJjAQILdBw2fA/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 320,
     "operator": "Grecos Holiday",
@@ -950,7 +983,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/1091/adc68268c87a5084437b2619f0afe0edaee00a8dbe5356f2c20204467252b241.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/1091/e1372965f68e661b739592a2387c0d64d7544e82ff159ddf46ae427cbe0e69ac.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ixia/akti-imperial-deluxe-resort-ex-capsis-rhodes/pSbqt4cMKtemU487w7t1dVAAogIO509c9djCMrTPusaupPJss7WDHnBxmpRWjh9NXUIwgqBEVDQ1gwyKy_2AZIvGZQAVjnKGACagJBSXIgHBHDCKsEv-4auQQoGJ6aMRuj1TwBmOyvoQICEmMBAguKbpSK/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ixia/akti-imperial-deluxe-resort-ex-capsis-rhodes/pSbqt4cMKtemU487w7t1dVAAogIO509c9djCMrTPusaupPJss7WDHnBxmpRWjh9NXUIwgqBEVDQ1gwg96_2AZIvGZQAVjlKGACagJBSXIgHBHDCKsEv-4auQQoGJ6aMRuj1TwBmOyvoQICEmMBAgutEFUr/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 2728,
     "operator": "Ecco Holiday",
@@ -983,7 +1016,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1027467/668ef935b2d06a7ba8bcf590141e5c14a33063c5fa9f1bedbf3748bf04f6b989.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1027467/a329bbfadbb41082cd86136adedd4ab4473b5ce5b9858dcba839e691f06d910d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/lindos-breeze-beach/plX5jqj3or0bVDSOWqI7pKAAogWDgwZsX3VghlqILYgOUNarlf8DzpYYhRcKYAHblSaGUqBE5LUkEwyKy_2AZI2GZQAVjnKGADagJBSWoEV0FXMGoDUkhPch4WDiAKDBH_2j4N6cGWCQ8HG8fQhBsBEmMBDGMBAgxVxVcc/?operator=NKRA&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/lindos-breeze-beach/plX5jqj3or0bVDSOWqI7pKAAogWDgwZsX3VghlqILYgOUNarlf8DzpYYhRcKYAHblSaGUqBE5LUkEwg96_2AZI2GZQAVjlKGADagJBSWoEV0FXMGoDUkhPch4WDiAKDBH_2j4N6cGWCQ8HG8fQhBsBEmMBDGMBAgy0vFZC/?operator=NKRA&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 280,
     "operator": "Nekera",
@@ -991,7 +1024,7 @@
   },
   {
     "hotel_name": "Kipriotis Panorama Hotel and Suites",
-    "price": 13147.0,
+    "price": 13148.0,
     "dates": "2027-07-13 - 2027-07-20",
     "checkin_date": "2027-07-13",
     "checkout_date": "2027-07-20",
@@ -1016,7 +1049,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4311/760e6e13f06b19f0f945ceac7a9de9a80a9d21aabfb9d3f4300182bd1698f7d2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4311/c57291244825b7aed827790e08c48681d049fa8ad955c7fed823fa816bd67d51.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/kipriotis-panorama-suites/p2DrVSnq6qFj3ReGD8ylwkAAog8aWEA0yirbZ6_1Z4cCv8wCxKn1jRiZCA-PjziH5qlSEqBFJOQlcwyKy_2AZI22ZQQVjfKWACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRgBoQyCMZvSRTwGVSAEygAkvMdWEAHZ2nRw_LASCJrYsJDQACDGMBAgspBbfq/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/kipriotis-panorama-suites/p2DrVSnq6qFj3ReGD8ylwkAAog8aWEA0yirbZ6_1Z4cCv8wCxKn1jRiZCA-PjziH5qlSEqBFJOQlcwg96_2AZI3GZQQVjdKWACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcRgBoQyCMZvSRTwGVSAEygAkvMdWEAHZ2nRw_LASCJrYsJDQACDGMBAgu-gOHw/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 2898,
     "operator": "Rainbow Tours",
@@ -1049,7 +1082,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQCAVO/41eb90777aec465ac0c2ef21735da5931b3ba2ab635b9fde163fefc45c9ae6c7.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQCAVO/78a0db6910ebbd6f54574462845102cd065e967c698c92a4aea0eb6986705b1b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,rapaniana/cavo-spada-luxury-resort/pfNN3b2QV7y_4fiKLAOkwsAAogYFmKPAbX_yY3pPJLqDFhYJmrKwQWQWeuGoYFrkT6lZgqBFZJVFgwyKy_2AZI-WZQQVj3KWACcj8aABUHFwBcA1gFQI8DU6B7UgBbnwhevnxL7UNhAEz4-UQN-tuNCSAAUZrjnZ1lT436OF2Y3_nRoAECDGMBAgtNb9W7/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,rapaniana/cavo-spada-luxury-resort/pfNN3b2QV7y_4fiKLAOkwsAAogYFmKPAbX_yY3pPJLqDFhYJmrKwQWQWeuGoYFrkT6lZgqBFZJVFgwg96_2AZI-WZQQVj1KWACcj8aABUHFwBcA1gFQI8DU6B7UgBbnwhevnxL7UNhAEz4-UQN-tuNCSAAUZrjnZ1lT436OF2Y3_nRoAECDGMBAgsD9TDK/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 1162,
     "operator": "Itaka",
@@ -1082,7 +1115,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQGALI/73aba4d035e189bcc1ebd79f353465cc6b418c0dc048048879677f8dfb1bb76c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQGALI/2327146dfb98d2b97238983962cc3aacfaa460f7860e6a95faa37ccd9a1c2173.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kolymvari/galini-palace-12/pTT4qsF-bQAhiSBxMqInCkAAogHipagmsxQuWOXgCu89ZXmGPTs-dm_1AK97mK2Qf1RDgqBEdSQ1MwyKy_2AZIvGdQQVjPKGADcjwXBxUAXANYBVYCHfoFDxVAO1Ljd1MAW7MIXqp8Ye1DSwAB5deXAQ2G_roIIABRs5KpnWUBEmMBAmMBAg11lkqJ/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kolymvari/galini-palace-12/pTT4qsF-bQAhiSBxMqInCkAAogHipagmsxQuWOXgCu89ZXmGPTs-dm_1AK97mK2Qf1RDgqBEdSQ1Mwg96_2AZIvGdQQVjNKGADcjwXBxUAXANYBVYCHfoFDxVAO1Ljd1MAW7MIXqp8Ye1DSwAB5deXAQ2G_roIIABRs5KpnWUBEmMBAmMBAg3YdgRf/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 3.6,
     "ta_reviews": 64,
     "operator": "Grecos Holiday",
@@ -1115,7 +1148,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10715/008eda233686f10ff64bc98508e1639fc2321578de672799bea256965102ae32.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10715/e4bfc0b00e1c89ff8a3fc4e6ae92c9df5546fbd0bed629801a4b8e1c9d24d034.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/aks-annabelle-beach-resort/pLU6PDOdDS7NDAFXHU2rC1AAogTCVwznchPoTGksVeuezM4hDTplN5fDPrTf-Y1psvjt4qBEVDQ1gwyKy_2AZI7mdQAVjvJ2ACagJBSXIgHBHbU7kEmtwZqwQRGK-tNRuR_kEBsKHVwQICEmMBAgxeUKaW/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/aks-annabelle-beach-resort/pLU6PDOdDS7NDAFXHU2rC1AAogTCVwznchPoTGksVeuezM4hDTplN5fDPrTf-Y1psvjt4qBEVDQ1gwg96_2AZI7mdQAVjtJ2ACagJBSXIgHBHbU7kEmtwZqwQRGK-tNRuR_kEBsKHVwQICEmMBAgx9CpRI/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 2494,
     "operator": "Ecco Holiday",
@@ -1123,7 +1156,7 @@
   },
   {
     "hotel_name": "Oya Beach Resort (ex. Serita Beach Resort)",
-    "price": 13419.0,
+    "price": 13420.0,
     "dates": "2027-07-07 - 2027-07-14",
     "checkin_date": "2027-07-07",
     "checkout_date": "2027-07-14",
@@ -1148,7 +1181,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/8136/298cbfb251dc5e9d1efefa41f8aa2c2696c29ffac2bbab2acd47bab4c3e96ce2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/8136/bcfb3e0738bf38f0efe71799fa06d437302a235c949c4b5549d9c6f1efdb08d6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/mitsis-serita-beach/pqS1NZoUV2kYSR_2wxF4xZAAogiJZtgkoptgvU_fF-xxjNtrSpFvyFSFjkWENzSwx9RkIqBFJOQlcwyKy_2AZI62hQQVjPKGACagRCd2NEcjifARUHFwBWA1gFCgRAxAcR8TcZ0idTiUlSABDVBEy6GkvWd2EAD7TkRx0tIIrxigkNAAIMYwECCw8rzPs/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/mitsis-serita-beach/pqS1NZoUV2kYSR_2wxF4xZAAogiJZtgkoptgvU_fF-xxjNtrSpFvyFSFjkWENzSwx9RkIqBFJOQlcwg96_2AZI7GhQQVjNKGACagRCd2NEcjifARUHFwBWA1gFCgRAxAcR8TcZ0idTiUlSABDVBEy6GkvWd2EAD7TkRx0tIIrxigkNAAIMYwECC232sAA/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 2853,
     "operator": "Rainbow Tours",
@@ -1181,7 +1214,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/SKGAJLU/bfa86af7efd0706b8ff1ddb2611237c7eca2886ba781d022e57afc9274ae80f0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/SKGAJLU/baa9f2e12cef2ad51c9530ac17ee6d6b9bfbb6dc1449cb2dc17b8a7c1c83cba0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,loutra/ajul-luxury-spa-resort-ayios-nikolaos-11/prhkivAveZtQVXogc37nmCAAogCkwXSmADid6xIsgIRrZ9C20YSeoQ0zQZzbda4e6XVSwqBEdSQ1MwyKy_2AZIgGlQQViXKWADagMwNzJqAzA5M3I-nQGPARUHFwBYCFYCXAJAyAZbhIUBXrx3U4UeUgBL6CVhAAGwg5QBIL7SvggNAFHMppvL5wEBEmMBAmMBAgvnTimE/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,loutra/ajul-luxury-spa-resort-ayios-nikolaos-11/prhkivAveZtQVXogc37nmCAAogCkwXSmADid6xIsgIRrZ9C20YSeoQ0zQZzbda4e6XVSwqBEdSQ1Mwg96_2AZIgGlQQViVKWADagMwNzJqAzA5M3I-nQGPARUHFwBYCFYCXAJAyAZbhIUBXrx3U4UeUgBL6CVhAAGwg5QBIL7SvggNAFHMppvL5wEBEmMBAmMBAguqxyTJ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Grecos Holiday",
@@ -1214,7 +1247,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RHOPEGB/de3f031fe7b6d94d971549d9b0e3ee4008dcf0aac72fc18aa6fe91b3feee1205.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RHOPEGB/47941c968ec80e947165df6c9a6b1879127830c7e1427c0d736c63de22050b47.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/pegasos-beach-faliraki/pST9sxd0Vhx-9HXm0CSb_aAAogPhQ1McD-knCe5Gs3e7bM8z5oC8-X5F0xDOl0Kg5VTrcqBFZJVFgwyKy_2AZIuWlQQVjPK2ACckAaABUHFwBcA1gFQI8DW5eFAV7melKRE1MAS9wwYQBMnPpEDd_bjQkgAFHo5b3t3gFPt9MTXZDeqYInAgxjAQILePxvvQ/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/pegasos-beach-faliraki/pST9sxd0Vhx-9HXm0CSb_aAAogPhQ1McD-knCe5Gs3e7bM8z5oC8-X5F0xDOl0Kg5VTrcqBFZJVFgwg96_2AZIuWlQQVjNK2ACckAaABUHFwBcA1gFQI8DW5eFAV7melKRE1MAS9wwYQBMnPpEDd_bjQkgAFHo5b3t3gFPt9MTXZDeqYInAgxjAQIL5bCYiA/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3170,
     "operator": "Itaka",
@@ -1247,7 +1280,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERMBLU/2758230efad82b1e1ce0878987e861f2bc7d996a957598409e3522a370f866e6.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERMBLU/ff0c0d17791dc5ef94782ade29089e158e545855d981684c51d4e017ab1253d0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,koutsounari/sunshine-ierapetra-annex/pqTQSth7VrPaD5B9f5nPdPAAogcdw4reUGY1WtB6lr-0Q4eB2Wvit1Olw4lL3EqF4Y4OMqBFZJVFgwyKy_2AZIvWtQQViHKGACckAaABUHFwBcA1gFQI8DW_OEAVOSKFIAXvhSS-1DYQBM-PlEDfDbjQkgAFHSsc6NjQFP37UcXczV8-F4Ag1jAQIM4XzBHA/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,koutsounari/sunshine-ierapetra-annex/pqTQSth7VrPaD5B9f5nPdPAAogcdw4reUGY1WtB6lr-0Q4eB2Wvit1Olw4lL3EqF4Y4OMqBFZJVFgwg96_2AZIvWtQQViFKGACckAaABUHFwBcA1gFQI8DW_OEAVOSKFIAXvhSS-1DYQBM-PlEDfDbjQkgAFHSsc6NjQFP37UcXczV8-F4Ag1jAQIMlSG7gw/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Itaka",
@@ -1280,7 +1313,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/EFLAPAS/4e812ddc29cd1e65139805cc97f6eaee93c2bf5c4446d061c265e278bb2e7285.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/EFLAPAS/3588bf1e06f0f8e63c4780b0c3e9a2c716b5317ae2dcb68cd823e29274796590.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kefalonia,lixouri/apollonion-asterias-resort-spa-9/pd-Lhcc675K-N0AjjxNUICAAogDW1V74k-xVl3_CZao_UIc-n6HpiqmRxXNPY49W7jvwkqBEdSQ1MwyKy_2AZIum5QQViPKmADcj0VBxcAWAhWAlwCQMgGHSUPFVvNggFSrwhTAF6KcWHtQ0sAAbXYjgENvv3DCCAAUZmCvPt0ARJjAQJjAQILUu7mOg/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kefalonia,lixouri/apollonion-asterias-resort-spa-9/pd-Lhcc675K-N0AjjxNUICAAogDW1V74k-xVl3_CZao_UIc-n6HpiqmRxXNPY49W7jvwkqBEdSQ1Mwg96_2AZIum5QQViNKmADcj0VBxcAWAhWAlwCQMgGHSUPFVvNggFSrwhTAF6KcWHtQ0sAAbXYjgENvv3DCCAAUZmCvPt0ARJjAQJjAQILUuZKsA/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Grecos Holiday",
@@ -1313,7 +1346,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/MJTAEVI/23120941b949f0b68bb93b1edccc63a03da022f2e2a0a7f207b2bbd808b23d9c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/MJTAEVI/35ebab5d03e50dcd545af706c64110a751142cf0bdec50e96819eb0da300c478.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,lesbos,skala-eresou/aeolian-village-beach-resort-9/p4HGdIQW6fYZyr9LWnVvdIAAogUEZf7FG7OL90_FHKn2XCS0ouac1AX_Od3iqwgpOooa4qBEdSQ1MwyKy_2AZI0G5QQViHKGADcj8VBxcAWAhWAlwCHYUDDxRArwNbloABUrhdUwBe8h5h7UNLAAHhiJ0BDYfNtQggAFHeyPvktgEBEmMBAmMBAguaxfl3/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,lesbos,skala-eresou/aeolian-village-beach-resort-9/p4HGdIQW6fYZyr9LWnVvdIAAogUEZf7FG7OL90_FHKn2XCS0ouac1AX_Od3iqwgpOooa4qBEdSQ1Mwg96_2AZI0G5QQViFKGADcj8VBxcAWAhWAlwCHYUDDxRArwNbloABUrhdUwBe8h5h7UNLAAHhiJ0BDYfNtQggAFHeyPvktgEBEmMBAmMBAgsabuw2/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Grecos Holiday",
@@ -1346,7 +1379,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQRETH/6d941f6c85982966fdb13679e07cb50fbc79b85a1f8bff947c00f6862040b04f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQRETH/7a4b84903df160de2ced50f32236fa543a3599c275384468e0092e9623ddcea6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,adelianos-kampos/rethymno-palace/plX15hIpziSKIukUyG3bCdAAogQVbAAkEPELyYOa6i3gOxMGPTs-dm_1AK97mK2Qf1RDgqBEdSQ1MwyKy_2AZI6W5QQVjPKGADcj0XBxUAXANYBVYCHfoFDxVAO1Ljd1MAW_OBAV7qAmHtQ0sAAebalwENhfu6CCAAUdLmyJ1lARJjAQJjAQILVxnNLw/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,adelianos-kampos/rethymno-palace/plX15hIpziSKIukUyG3bCdAAogQVbAAkEPELyYOa6i3gOxMGPTs-dm_1AK97mK2Qf1RDgqBEdSQ1Mwg96_2AZI6W5QQVjNKGADcj0XBxUAXANYBVYCHfoFDxVAO1Ljd1MAW_OBAV7qAmHtQ0sAAebalwENhfu6CCAAUdLmyJ1lARJjAQJjAQILFRYCrA/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 558,
     "operator": "Grecos Holiday",
@@ -1379,7 +1412,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/KGSKOUR/d249b8adab48260a25078d348434aa179a0662d0b39faac0623fec040525e14c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/KGSKOUR/67b7069cdb99e71b3bdb54a8f2c321fdc35c9acfd7f310216738ca7787020144.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,mastichari/kouros-palace/pDN9XOl1uQPGPAU2339zBBAAog89M0rMH73FRBiRf7mvxV60b24D-f3QX2btJnshP-xowqBFZJVFgwyKy_2AZI9W5QQVjvJ2ACckAaABUHFwBcA1gFQI8DW6eGAVPXRVIAXv8zS-1DYQBM-PlEDe_bjQkgAFHkkPrxpQFPzoghXdD9y_1fAgxjAQUL8sZO3Q/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,mastichari/kouros-palace/pDN9XOl1uQPGPAU2339zBBAAog89M0rMH73FRBiRf7mvxV60b24D-f3QX2btJnshP-xowqBFZJVFgwg96_2AZI9W5QQVjtJ2ACckAaABUHFwBcA1gFQI8DW6eGAVPXRVIAXv8zS-1DYQBM-PlEDe_bjQkgAFHkkPrxpQFPzoghXdD9y_1fAgxjAQUL19O2hQ/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 1027,
     "operator": "Itaka",
@@ -1412,15 +1445,48 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOCOLI/d5fadf093f8346a9c06774981b21940a4e32ca4fab969aeaf8f33559396ac545.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOCOLI/cb374e6273deeda58379b0c9f9a8885c8c537a65dbfd4531b7273e0659fdc95c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lardos/costa-lindia-blue-star-11/pD5q-MDQZL8FOxLQlmXFv1AAog5kjvVeHiOMoSkPX73hPv1D0BdzrV59GI8AoPp7MvXjUqBEdSQ1MwyKy_2AZI_W5QQVjHKWACcjwVBxcAWAhWAlwCHaMBDxpAiwVewPwBUpETUwBb5Q1h9yJLAAHc9pUBDZTfvAggAFGOypnt3gEBEmMCAmMItrXp/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lardos/costa-lindia-blue-star-11/pD5q-MDQZL8FOxLQlmXFv1AAog5kjvVeHiOMoSkPX73hPv1D0BdzrV59GI8AoPp7MvXjUqBEdSQ1Mwg96_2AZI_W5QQVjFKWACcjwVBxcAWAhWAlwCHaMBDxpAiwVewPwBUpETUwBb5Q1h9yJLAAHc9pUBDZTfvAggAFGOypnt3gEBEmMCAmP9nygk/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 30,
     "operator": "Grecos Holiday",
     "_resolved_hid": "costa-lindia-blue-star"
   },
   {
+    "hotel_name": "Annabelle Beach Resort",
+    "price": 14457.0,
+    "dates": "2027-07-08 - 2027-07-15",
+    "checkin_date": "2027-07-08",
+    "checkout_date": "2027-07-15",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/HER345/1c6277ffd977033497877bb9151006b59ab18b87d242944d20147346e420964d.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/HER345/1c6277ffd977033497877bb9151006b59ab18b87d242944d20147346e420964d.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/1c6277ffd977033497877bb9151006b59ab18b87d242944d20147346e420964d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/8364f457539ffac879f68aeda90f223aab320f27d948cc83a7f1ff8946a42f6a.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/5ddf54d0e132ce96a6a535a6e8a42628b59ed0d8f3e6a3646b688a5d9334c95c.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/a800dee6ef7eef227131295fb0b8add0f91525da3b55444c5a2f0ac15ed17e8d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/722a1126774a5dcc7b2869d7b03b1e11ab7088fa1fabdae38fff0585bb9fe7f3.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/439ce8640576cb992a1e570ff4741281c0abd941fd1c6ec6e3ddb2c7cf9b9b83.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/761f62c98912e3ff702da2c06749ad0a198584c3e042fb969f75bf879dc9850c.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/1e9af84003ff39b986a110985ee4f6a79e05a5f3f5bc9b7c2052813d7cf2fca3.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/3117e8a91e0404e542f3e486d71e40e9c8931ec2f4a4a96129b33db71ed7b0d3.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/0dfbcdd9f4ae516e75448a0e044d65aff71f2374d6a9b5bc8d02b6b97ec2c9e9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/b1ed67f5c53cbbc2c32995261f95f50e6d4fb3723514c126b2e3f978bc798bd2.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER345/357d80589a761158601b3703a491c2a15af3b7f81240b55d521abccb002557ac.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/annabelle-beach-resort/pk6k30QTMywQg6WKhgGGqPAAogveurQzLEKN9GAYNZ3FvI7APvxaCCwnHspsbmJWAWbegqBFRPUFQwg96_2AZI-XBQQVjlKGACcjQdAQ8AFQYXAFwDWAVWAkDKBlvUclL0NlMAXvhSS-1DYQAN7NXSCSAAUZHYpuwDAg5jAQIM7ARmhg/?operator=TOPT&adults=2&children=2020-08-12",
+    "ta_rating": null,
+    "ta_reviews": null,
+    "operator": "TOP Touristik",
+    "_resolved_hid": "annabelle-beach-resort-ex-aks-annabelle-beach-resort"
+  },
+  {
     "hotel_name": "Costa Lindia",
-    "price": 14537.0,
+    "price": 14539.0,
     "dates": "2027-07-16 - 2027-07-23",
     "checkin_date": "2027-07-16",
     "checkout_date": "2027-07-23",
@@ -1445,7 +1511,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4308/e7d9992a81a39eb20b237b9cd32405251cab8b299e98d934f2df415c3e2a5ec0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4308/ecb4cfce82cfc999cf9bb2c82ca2af571cbd4e124fdc5f1a8cffd1c475cd0ff8.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lardos/costa-lindia-beach/p-ZcdZmcrSCB59y3NiV8MyAAogFG0A01jw6ojycyBNB96GW8g6RjDiq1_JdBdIc6D4ceUqBFJOQlcwyKy_2AZIyXFQQVinKmACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcR_RkZnUYQhYgBTKolU4wBUgBL3DBhAA-ozUYdWSDzh4wJDQACDGMBAgsUzhIk/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lardos/costa-lindia-beach/p-ZcdZmcrSCB59y3NiV8MyAAogFG0A01jw6ojycyBNB96GW8g6RjDiq1_JdBdIc6D4ceUqBFJOQlcwg96_2AZIy3FQQVilKmACagRCd2NEcjmfARUHFwBWA1gFCgRAxAcR_RkZnUYQhYgBTKolU4wBUgBL3DBhAA-ozUYdWSDzh4wJDQACDGMBAgtn7mef/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": 3.9,
     "ta_reviews": 1539,
     "operator": "Rainbow Tours",
@@ -1476,7 +1542,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/122878/70e63f14fe5e3c96ecf30e2a01d3da8f8edc4b4ed589310213e3352855ed292a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/122878/cf40798244a01b27b7a1f6d02932206f2802ade89b5266f3087111d055d8ae94.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,attyka,mati/aquis-aquamarina-mati/pt3--s1fUrMleiBMz1rZ4cAAogqkBmR9Hizvs_v3JM3QGEZqNiEz1XYDmKnSGxsw13iN8qBEVYSU0wyKy_2AZIinJQAVi_J2ACagJBSXIiHBH-vwerBPijTLkE0gIbn95JGOz2TAHBpKnTDgISYwECC9TP_3k/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,attyka,mati/aquis-aquamarina-mati/pt3--s1fUrMleiBMz1rZ4cAAogqkBmR9Hizvs_v3JM3QGEZqNiEz1XYDmKnSGxsw13iN8qBEVYSU0wg96_2AZIinJQAVi9J2ACagJBSXIiHBH-vwerBPijTLkE0gIbn95JGOz2TAHBpKnTDgISYwECC6EKqJ8/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 318,
     "operator": "Exim Tours",
@@ -1509,7 +1575,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/ZTHWEST/b9e69bf7586f07e413a411f26bd75beb04c656d684788c85ccbb30fc7eeb76d2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/ZTHWEST/b77027999f9a02b2b5b52568006eece7d71d477dddac46b8be04db424274c324.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,laganas/best-western-galaxy-laganas/pk2NdOkNmY2kaldjEWW4mrAAogM1rsnZ9AjIHWbylcedg85VWefesc0JBmJ1w_q__-SkUqBFZJVFgwyKy_2AZIuXNQQVj_KGACcj8aABUHFwBcA1gFQI8DW7-DAV6-fGHtQ0sAUs0jUwBMq9ZEDfXbjQkgAF2A85LwhQJPrNjRwRxRzCcCDGMBAgslJMb_/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,zakynthos,laganas/best-western-galaxy-laganas/pk2NdOkNmY2kaldjEWW4mrAAogM1rsnZ9AjIHWbylcedg85VWefesc0JBmJ1w_q__-SkUqBFZJVFgwg96_2AZIuXNQQVj9KGACcj8aABUHFwBcA1gFQI8DW7-DAV6-fGHtQ0sAUs0jUwBMq9ZEDfXbjQkgAF2A85LwhQJPrNjRwRxRzCcCDGMBAgvXl2mC/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 3.9,
     "ta_reviews": 706,
     "operator": "Itaka",
@@ -1542,7 +1608,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOPOAN/2b6d55682c273724986ff29410d543833f9073e0ffe1d3a789ed2758aa70f905.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOPOAN/d534edbd5ed4ced2bd1f731baad66467e0524f06a8fcf5176f47ba8fdb5139af.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,archangelos/porto-angeli/pIXBQOgWRojssFde1nOHqgAAogu1jAQTBdUVoPbXcedzOiuAvvS6gonWPnqhYPNB9iQIEqBEdSQ1MwyKy_2AZI7nNQQVj_KGADcj8XBxUAXANYBVYCHYcCDx1ApgRbloABXqp8UpETUwBh3DBLAAH4gpYBDfXSvAggAFHKyb7t3gEBEmMBAmMBAg18UFl3/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,archangelos/porto-angeli/pIXBQOgWRojssFde1nOHqgAAogu1jAQTBdUVoPbXcedzOiuAvvS6gonWPnqhYPNB9iQIEqBEdSQ1Mwg96_2AZI7nNQQVj9KGADcj8XBxUAXANYBVYCHYcCDx1ApgRbloABXqp8UpETUwBh3DBLAAH4gpYBDfXSvAggAFHKyb7t3gEBEmMBAmMBAg13GMOH/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 711,
     "operator": "Grecos Holiday",
@@ -1575,7 +1641,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERBAPA/6b5091a8ce01a90b8ccb7ac0a0356609e8826dbdada5233f71fd909e995d519a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERBAPA/8b078b7fa3c0d22354cb2946c25237293c9767e6035b0d3eb9bf0c3d8951cf93.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,bali/bali-paradise-15/p3PFiDd8rthUhT2SI3JYeCAAogiGBRn7LLIjCIyPBux_rKvp79zvCfuwDvsVSh00BYQL4qBEdSQ1MwyKy_2AZIqXRQQVjPKGADcj4XBxUAXANYBVYCHWYPGUDLBVLIqQFTAF74UlurH2HCJEsAAdDNmwENm4i3CCAAUfv-ro2NAQESYwECYwECC6aM0Fc/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,bali/bali-paradise-15/p3PFiDd8rthUhT2SI3JYeCAAogiGBRn7LLIjCIyPBux_rKvp79zvCfuwDvsVSh00BYQL4qBEdSQ1Mwg96_2AZIqXRQQVjNKGADcj4XBxUAXANYBVYCHWYPGUDLBVLIqQFTAF74UlurH2HCJEsAAdDNmwENm4i3CCAAUfv-ro2NAQESYwECYwECC1YjcFU/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 883,
     "operator": "Grecos Holiday",
@@ -1608,7 +1674,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20693/e270f8eb4f39fe713d03e666823059b688e65c25797242f790c422c972a608d4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20693/475e50e668c38bdf228531c0ec98f9dec37bfa6a59fb14b801179d3207f37eb7.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,milatos/minos-imperial/pHpri_xBOyoiMe0TOg9Jz7AAogv5cskQCBeE_DkfEXyo6GlFFfHOlbRKhP_JtipzyycX8qBEJWQkUwyKy_2AZIr3RQAVjvJ2ACagJBSXIhHBHVoQEbod5DGJmWJasE2pIfuQQPAdXJgMkFAhJjAQILt02OwQ/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,milatos/minos-imperial/pHpri_xBOyoiMe0TOg9Jz7AAogv5cskQCBeE_DkfEXyo6GlFFfHOlbRKhP_JtipzyycX8qBEJWQkUwg96_2AZIr3RQAVjtJ2ACagJBSXIhHBHVoQEbod5DGJmWJasE2pIfuQQPAdXJgMkFAhJjAQILqecNfg/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 3.9,
     "ta_reviews": 688,
     "operator": "Best Reisen",
@@ -1641,44 +1707,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4246/2aa72bcd3dd224a1c47940e4a65735c486681024b17b929c972b87adff414664.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/4246/d82114930e10d880d774cc1a94ea6486239d80574e1d553c815dbd9c5300d503.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lindos/lindos-royal/pad37AqWThkoaHNJlGjOYrAAogu_W5SwExoqy51lR3wmairwAAAABUywQAassEAAcAEgAqBFdFWlkwyKy_2AZIvnVQQVifKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEaIdQItgTIuVAU8AS9wwUAAdzM8QIBYbkKQxDffhkAkBEmMBDGMBAgusOscq/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lindos/lindos-royal/pad37AqWThkoaHNJlGjOYrAAogu_W5SwExoqy51lR3wmairwAAAABUywQAassEAAcAEgAqBFdFWlkwg96_2AZIvnVQQVidKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEaIdQItgTIuVAU8AS9wwUAAdzM8QIBYbkKQxDffhkAkBEmMBDGMBAguCfclJ/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 3.9,
     "ta_reviews": 3200,
     "operator": "Coral Travel",
     "_resolved_hid": "lindos-royal-ex-cooee"
-  },
-  {
-    "hotel_name": "Blue Sea Beach Affiliated by Melia",
-    "price": 15059.0,
-    "dates": "2027-07-03 - 2027-07-10",
-    "checkin_date": "2027-07-03",
-    "checkout_date": "2027-07-10",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/NKRA/IMG/1015069/9ccd664efb6fa8a8b879c4aac856ceb41b26de0f9447f6e150926be5f6da4560.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/NKRA/IMG/1015069/9ccd664efb6fa8a8b879c4aac856ceb41b26de0f9447f6e150926be5f6da4560.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/9ccd664efb6fa8a8b879c4aac856ceb41b26de0f9447f6e150926be5f6da4560.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/39153e6f8512f8328858e2d713289969d77d6ae4d0acb1844733a18e0e043502.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/d395bbf8d35a494e2c8c8c026365ae811af2645047881d374a2742dadfcc6103.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/b67159dc3f1581e2b392379c0393c5e84ab2bf4327d9d2620eacdbe85f5900fd.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/8ee9046faa9d20a5ab5a9d5670fc6ce54a234188cf9ee067f936c16a20e6de3d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/c7870eaa8ef0433f5e8ffca4f82eb38dc782f955095ed5dcb749122dea50a23d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/55d34b753bfc90545d50e9ca1d8948168c261632363e2cf4427b8126e0966bf6.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/386a97d9238471bf51347bcf3e2d3cd82a95790a57c5268a3bd999b809c6c34b.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/c41ad8b2494467ea2783dd809099cfac2168ecab1cb4798e16401fa540342c27.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/4425bd75c4c1d53b045905125792dca6e82acae3d5ab4eaf7a0742d257b40ed3.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/822a488198d9ecc0951292d5e5c651d1e5c50bf42abe971ac93d46e48f76f6e8.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1015069/bc9b67495ab887ec911d02b2dcb4ed29c500388c21daba8a469ecf7b1bd8cc91.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,stalida/blue-sea-village-resort-spa/p18Pch-BoLJ1CSN13w1nqzAAogxv61CAp9jZKo-yfeNyK_yKaPRLE2-mM8x6NDRPQuQU0qBE5LUkEwyKy_2AZI03VQAVjvJ2ADagVNUFRfMWoEV0FXMmoDSEVSch4WDiAKDBGR-j0N0qKXCQ8HG_mSg1cBEmMBDGMBBgt_ohpw/?operator=NKRA&adults=2&children=2020-08-12",
-    "ta_rating": 4.5,
-    "ta_reviews": 1856,
-    "operator": "Nekera",
-    "_resolved_hid": "blue-sea-beach-affiliated-by-melia"
   },
   {
     "hotel_name": "GEORGIOUPOLIS RESORT",
@@ -1707,11 +1740,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/12945/1489b24b0a89f455a2f4762f4c05d50591b5bce0a57257796c8f12db50727022.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/12945/8f3087cebd90672024c9a051975515766de8bcc1f0d9847059a7489e440b8f26.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/georgioupolis-resort/p0UeTQywdSLMylAiQO1TVZAAogtn62M81oRotl3lc12GubbQAAAAAlzgQAP84EAAcAAAAqBFdFWlkwyKy_2AZIynZQQViHKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEZ1hQJAcTIIvTwBL5ZYBUAAb1S0dyKcQIBoNsYDCCQESYwEPYwECDqoQuco/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/georgioupolis-resort/p0UeTQywdSLMylAiQO1TVZAAogtn62M81oRotl3lc12GubbQAAAAAlzgQAP84EAAcAAAAqBFdFWlkwg96_2AZIynZQQViFKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEZ1hQJAcTIIvTwBL5ZYBUAAb1S0dyKcQIBoNsYDCCQESYwEPYwECDnzZpAo/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 363,
     "operator": "Coral Travel",
     "_resolved_hid": "georgioupolis-resort"
+  },
+  {
+    "hotel_name": "BLUE SEA BEACH AFFILIATED BY MELIA",
+    "price": 15186.0,
+    "dates": "2027-07-04 - 2027-07-11",
+    "checkin_date": "2027-07-04",
+    "checkout_date": "2027-07-11",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/13253/b75ff4c1dedfb095463271607f30b6a0ec5e6b833a78e7e9ef1339f15efd9144.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/WEZY/IMG/13253/b75ff4c1dedfb095463271607f30b6a0ec5e6b833a78e7e9ef1339f15efd9144.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/b75ff4c1dedfb095463271607f30b6a0ec5e6b833a78e7e9ef1339f15efd9144.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/1ce0f94fb0ba3d74ecb7c0fb8ab5bc60322d6994a0f91d869c379795265751d0.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/8344083de9241d02978e094d8998cd1369ff109b800fc316b598589a119ccfc6.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/b0c6e283cf4fffec60c82c7ce9c6beb1e33535ebaf34570929eb1ad35c6a478a.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/46ee03f7b254700b474fdb8d88552037858a745c21adc8a0568db71134222227.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/d9b30ebfc4d05215b8e1de85efec21397ce1f1f77f52195b27b7d1991d5379ef.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/87b72acd8ed742e4b2e1d8f8e8faaec835a1ede8464c7275cff7b817ba5e2a0c.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/51fa31b5c791647a2a3d4a92ed0b8b712fb8837bfac452b6910e1b1d429f8137.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/cbefdde9c7f37274214a957ae14eead54f69c111eba119760f55c64cb0b5ef1e.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/3d4d7d81866ba1fa088bbfb4959ea541275dcf49eb91f72563f4377a8ac18360.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/aa2b7fd1b5e9e76d4b8f473ddfefbf0dade1fcefc04372f48a95bf31a45aa28f.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/13253/2caa8b885e0e27ead890e9d57cb5c734a22b182389989be95d5d98d63f185c62.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,stalida/blue-sea-village-resort-spa/p9qPNj2lYr-HOWXcrxbElYAAogdtyNI87jO9XfCme4RsdpCQAAAAAlzgQAP84EAAcAAAAqBFdFWlkwg96_2AZI0nZQQViFKGADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByP54BkwGUAZUBmAEfABwBAgAWBBcCEu0DEdFjQNwZTIIvTwBL5ZYBUAAb_XodoNoPIBoNsYDCCQESYwENYwECDNRaFS8/?operator=WEZY&adults=2&children=2020-08-12",
+    "ta_rating": 4.5,
+    "ta_reviews": 1856,
+    "operator": "Coral Travel",
+    "_resolved_hid": "blue-sea-beach-affiliated-by-melia"
   },
   {
     "hotel_name": "Hotel Michelangelo",
@@ -1740,7 +1806,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSMICH/9dc56e338892fa6f4868743bf17aae6eba6a688d753997dc4236a171eecb53ef.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSMICH/d4bd48420c6a8e481f82c26d584c525c847874624aee682a0053cf1bc50df1d6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,agios-fokas/michelangelo-resort-spa/pGS6xL_VOjfIvRVKIr0Ki2AAogBvB3xu7e7HcAGpeNXEkpnCZMfDsP9IwHqLHiSlicgt4qBEdSQ1MwyKy_2AZI6XZQQVi3KGADcj8XBxUAXANYBVYCHa8BDxhAgwVbloABUqtIUwBe_zNh7UNLAAGF-p4BDeXbswggAFHvp__xpQEBEmMBAmMBAgtGK2bT/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,agios-fokas/michelangelo-resort-spa/pGS6xL_VOjfIvRVKIr0Ki2AAogBvB3xu7e7HcAGpeNXEkpnCZMfDsP9IwHqLHiSlicgt4qBEdSQ1Mwg96_2AZI6XZQQVi1KGADcj8XBxUAXANYBVYCHa8BDxhAgwVbloABUqtIUwBe_zNh7UNLAAGF-p4BDeXbswggAFHvp__xpQEBEmMBAmMBAgt4oP6z/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5021,
     "operator": "Grecos Holiday",
@@ -1773,7 +1839,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSDIMI/6c80ecc5a2478cbcb0c416eb634342cb26a25cc558af7d88af2104f7abb5014d.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSDIMI/28a3e4712c4ece761b264bd2b899a337d6382011044f9555639b90006e9e0ba5.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,agios-fokas/dimitra-beach/pn4CDEXcgUHf-m5yQbdReoAAog-YirC_iXTKmGiIcnL4TbEstoPK6lmcuJOavytsp-8NIqBEdSQ1MwyKy_2AZIlHhQQVjvJ2ADcj4VBxcAWAhWAlwCHdoBDxxA0gRbj3FSsldTAF7_M2HtQ0sAAYCFngEN59C0CCAAUZva5fGlAQESYwECYwECDGQTezk/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,agios-fokas/dimitra-beach/pn4CDEXcgUHf-m5yQbdReoAAog-YirC_iXTKmGiIcnL4TbEstoPK6lmcuJOavytsp-8NIqBEdSQ1Mwg96_2AZIlHhQQVjtJ2ADcj4VBxcAWAhWAlwCHdoBDxxA0gRbj3FSsldTAF7_M2HtQ0sAAYCFngEN59C0CCAAUZva5fGlAQESYwECYwECDIjPnSU/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 3896,
     "operator": "Grecos Holiday",
@@ -1806,7 +1872,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/KVAGRAD/625afbe99cc0cb43e02a7204b7eebe020aa152c8ac6a52a0d844a71f9a47fb99.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/KVAGRAD/f53b5bc8f66a48d26ffaf9ceaebf8d1aad631677698ae087fe7dbc010a8d4d00.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,thassos,aliki/thassos-grand-resort/p3DPShYUoUDSrN6X123bAtAAog6IBvjmNXib4jOUNZdQimOHb4_7eym2zGTzb4J7TcTiwqBFZJVFgwyKy_2AZI93lQQVifKGACckAaABUHFwBcA1gFQI8DW7-DAVPJTFIAXvUvS-1DYQBM-PlEDfHbjQkgAFG0i_iTqQFP_KEsXbj8w9tcAgxjAQYLosbCgw/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,thassos,aliki/thassos-grand-resort/p3DPShYUoUDSrN6X123bAtAAog6IBvjmNXib4jOUNZdQimOHb4_7eym2zGTzb4J7TcTiwqBFZJVFgwg96_2AZI93lQQVidKGACckAaABUHFwBcA1gFQI8DW7-DAVPJTFIAXvUvS-1DYQBM-PlEDfHbjQkgAFG0i_iTqQFP_KEsXbj8w9tcAgxjAQYLhjAmzA/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 495,
     "operator": "Itaka",
@@ -1839,7 +1905,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSBLVI/583382b36973c52e68a70f38f6bcffcb1b8a9a4778ddf736b5e59ea4e418f55d.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSBLVI/a15aa93b9f9d414e65c1a5b83c625e92dc4c5968c106aa548f5e863204d241a9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kefalos/blue-lagoon-village-14/pHhMBpjnieKn1f7IQBb4RnAAogfyC5dw05rf7Iv49eo0A52CZMfDsP9IwHqLHiSlicgt4qBEdSQ1MwyKy_2AZInntQQVi3KGADcj8VBxcAWAhWAlwCHa0BDxhAgwVb5oUBUttCUwBe_zNh7UNLAAHfmZQBDYu8vgggAFGMouDxpQEBEmMBAmMBAg62dMqL/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kefalos/blue-lagoon-village-14/pHhMBpjnieKn1f7IQBb4RnAAogfyC5dw05rf7Iv49eo0A52CZMfDsP9IwHqLHiSlicgt4qBEdSQ1Mwg96_2AZInntQQVi1KGADcj8VBxcAWAhWAlwCHa0BDxhAgwVb5oUBUttCUwBe_zNh7UNLAAHfmZQBDYu8vgggAFGMouDxpQEBEmMBAmMBAg4R2Msw/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2770,
     "operator": "Grecos Holiday",
@@ -1872,7 +1938,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERMIBA/2b8c49fb19a92168f7147d17e6b8de2d8a9fb57778044ab5ff7bf4f46c3038f0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERMIBA/9f3510f7a671f6f89b0012bb6c7e9b11b459c073589155cb040fb81b96a6fb8b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,agios-nikolaos/dessole-mirabello-beach-village-ex-iberostar/pKxnDEY35tnFfVxTR1MR8nAAogYDkskVrfYKlh7hcKxq62eUH9PWCLurantnmcCPY705gqBEdSQ1MwyKy_2AZIpHtQQViHKGADagMwNjVqAzA5NHI-nQGPARUHFwBYCFYCXAJAyAZbioMBU74mUgBe-FJL7UNhAAG4u5sBILCatwgNAFHG9c6NjQEBEmMBAmMBAgtEdHjv/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,agios-nikolaos/dessole-mirabello-beach-village-ex-iberostar/pKxnDEY35tnFfVxTR1MR8nAAogYDkskVrfYKlh7hcKxq62eUH9PWCLurantnmcCPY705gqBEdSQ1Mwg96_2AZIpHtQQViFKGADagMwNjVqAzA5NHI-nQGPARUHFwBYCFYCXAJAyAZbioMBU74mUgBe-FJL7UNhAAG4u5sBILCatwgNAFHG9c6NjQEBEmMBAmMBAgurkiPL/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 3389,
     "operator": "Grecos Holiday",
@@ -1905,7 +1971,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20290/788313092bd619ee2786758ff68a8b0103b2a68a49ff18288d59da249ce907b1.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20290/6f12a8464aa55e67864e6d8c2de545a9f0dd52bb6dc7e5defbcafa04d414c8f7.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,rethymnon/aquila-porto-rethymno/pcPJJO7uPwi7xQ1_-QZcMmAAog0bU5d5E1pLojO6NPpKaYH1FfHOlbRKhP_JtipzyycX8qBEJWQkUwyKy_2AZIzntQAVjvJ2ACagNBSStyIRwRwp4BG_CLRBjU9h6rBOOHJbkEDwG61O3nBAISYwECB_tUhUc/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,rethymnon/aquila-porto-rethymno/pcPJJO7uPwi7xQ1_-QZcMmAAog0bU5d5E1pLojO6NPpKaYH1FfHOlbRKhP_JtipzyycX8qBEJWQkUwg96_2AZIzntQAVjtJ2ACagNBSStyIRwRwp4BG_CLRBjU9h6rBOOHJbkEDwG61O3nBAISYwECB8iRkXk/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2234,
     "operator": "Best Reisen",
@@ -1938,7 +2004,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOROMA/0a505f48b6a59a277551217883cc35300b5494b80f4d0ee6d9e54acf65584566.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOROMA/69e8108dd447f656c2261ce5a2d49eb3947bd49f827755cdc99ed5f66bda0df9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/mitsis-rodos-maris/p5DKoKdKihobbIlL5aY8qQAAogHMPAGesFLhD-yI0hR75qn6AaJO7tnDZHuSgHYk7CmnYqBEdSQ1MwyKy_2AZI4ntQQVinKmADcj8VBxcAWAhWAlwCHYYCDx1ApQRbloABXqp8UpETUwBh3DBLAAGihpYBDdLPvAggAFHmpcTt3gEBEmMBAmMBAwtWuq1K/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/mitsis-rodos-maris/p5DKoKdKihobbIlL5aY8qQAAogHMPAGesFLhD-yI0hR75qn6AaJO7tnDZHuSgHYk7CmnYqBEdSQ1Mwg96_2AZI4ntQQVilKmADcj8VBxcAWAhWAlwCHYYCDx1ApQRbloABXqp8UpETUwBh3DBLAAGihpYBDdLPvAggAFHmpcTt3gEBEmMBAmMBAwuqa9mH/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 5412,
     "operator": "Grecos Holiday",
@@ -1971,44 +2037,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERIRES/4bcf0823d4f6aaf3b6b490a651252976f8418e4d5286d82fdcd5376c6338c2b4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERIRES/062b981a3f48d84bbfffa140bb268d5f7a9b72c360b5e99262ade8f8192f3859.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,stalida/aktia-lounge-hotel-spa-ex-anthoussa/p5gdyBDIBbOIzCKQX_rKXrAAogAIXU92er2cwf83PRUcQmYUH9PWCLurantnmcCPY705gqBEdSQ1MwyKy_2AZInHxQQViHKGADagMwNjVqAzA5NHI-nQGPARUHFwBYCFYCXAJAyAZbgoABU8YpUgBe-FJL7UNhAAGHvJsBIOGZtwgNAFHUn8SNjQEBEmMBAmMBAgsUQA1H/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,stalida/aktia-lounge-hotel-spa-ex-anthoussa/p5gdyBDIBbOIzCKQX_rKXrAAogAIXU92er2cwf83PRUcQmYUH9PWCLurantnmcCPY705gqBEdSQ1Mwg96_2AZInHxQQViFKGADagMwNjVqAzA5NHI-nQGPARUHFwBYCFYCXAJAyAZbgoABU8YpUgBe-FJL7UNhAAGHvJsBIOGZtwgNAFHUn8SNjQEBEmMBAmMBAguAYLbw/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 1028,
     "operator": "Grecos Holiday",
     "_resolved_hid": "hotel-i-resort"
-  },
-  {
-    "hotel_name": "MYTHOS PALACE RESORT & SPA",
-    "price": 15908.0,
-    "dates": "2027-07-05 - 2027-07-12",
-    "checkin_date": "2027-07-05",
-    "checkout_date": "2027-07-12",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "Ultra All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/ECCX/IMG/10758/2944e420c83975de116b200cd9b8d3f83a5dd7926ffb22efb9af0310c8606954.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/ECCX/IMG/10758/2944e420c83975de116b200cd9b8d3f83a5dd7926ffb22efb9af0310c8606954.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/2944e420c83975de116b200cd9b8d3f83a5dd7926ffb22efb9af0310c8606954.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/ec0d9a47bc400b93bce14a2890e9e0b7f1d0419c6124d1c7c20e0b4395661086.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/eb59f9a5d1e683d64b4cde16b5b1962eaa29378cec022c9146f0e53b09fe4d7b.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/caacb74001cc88b9648012a6e3895fc23901ce7121b2cb0219e8b4e3aca3399c.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/86a71cf694b7181312a3ce6a558ae79a8dc604655cde68f9f453be84fc0add33.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/c51aa24f52c70940fb45e1647c81a02f511a318e7d3d6d6bf57bb31aa70f6a96.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/9f9b8cc8c5366cd16a95e55770a29ad3a5a67361107bc6e74a14fc2894efc281.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/f7d01adb300065491a69406abb24a3cc737bb7011278b586e29993b444995adc.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/3d905d9d3b4c9764296c366f8c84a0e4733c08e1bdced76c32655cd1561e3d48.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/8c41724b304bb069bc88e265c0dc48eaefab598c4ac1e7268804e8f78b2d7a89.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/10796a363281f33944a88e29a56f5ae14f048e35bc22432ca6b13b9a5a38b850.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10758/9011744ee52340682698487e96beeae4477cad71ba77d3288a78294b2cb9dbb2.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/mythos-palace-georgioupolis/p3n0vxDIl7haoIa7frmSp1AAogMxHp333K7IVC5K7ViboDD_a4aP0B_--irxa1h1IMoMsqBEVDQ1gwyKy_2AZIpHxQAVifKGACagJVQXIgHBGGVKsEhNoZuQQxGNutNRvIhEIB9LTCwQICEmMBAwwnkv4D/?operator=ECCX&adults=2&children=2020-08-12",
-    "ta_rating": 4.7,
-    "ta_reviews": 793,
-    "operator": "Ecco Holiday",
-    "_resolved_hid": "mythos-palace"
   },
   {
     "hotel_name": "AQUILA RITHYMNA BEACH",
@@ -2037,7 +2070,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6909/95c56a658b921840c2b0b1655136f35decb454e34a26367a4db4b62fdfdeeabf.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6909/730eddca27e8317bfeebe4020cee930d3129e779d7eecd4465c95ade5ab46968.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,adelianos-kampos/aquila-rithymna-beach/ph8mCl-_oQQd2kPgkTkNKsAAogYwHy1sZ4AbONCviI8LOVNgAAAACnzQQAvs0EAAcAAAAqBFdFWlkwyKy_2AZI5HxQQVj3KWADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYkyQKRLTIIvTwBL5ZYBUAAdn9QQIBcb1rdjDebJ3ggBEmMBDmMBAg0gVrVk/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,adelianos-kampos/aquila-rithymna-beach/ph8mCl-_oQQd2kPgkTkNKsAAogYwHy1sZ4AbONCviI8LOVNgAAAACnzQQAvs0EAAcAAAAqBFdFWlkwg96_2AZI5HxQQVj1KWADaglFbnRlciBBaXJqBDAwMDBqBDAwMDBqBDAwMDBqBDAwMDByQJ4BkwGUAZUBmAEfABwBAgAWBBcCEu0DEYkyQKRLTIIvTwBL5ZYBUAAdn9QQIBcb1rdjDebJ3ggBEmMBDmMBAg2MWB9W/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 3937,
     "operator": "Coral Travel",
@@ -2045,7 +2078,7 @@
   },
   {
     "hotel_name": "Rethymno Mare Water Park",
-    "price": 15990.0,
+    "price": 15991.0,
     "dates": "2027-07-25 - 2027-08-01",
     "checkin_date": "2027-07-25",
     "checkout_date": "2027-08-01",
@@ -2070,7 +2103,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4506/8d59b1293875e27cb64d41e8fba52a8ea0f1f8c75f0059fe7379318b060969ba.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/RNBW/IMG/4506/a4fe4aa752746a34bf87af23a2464ebea5d0b2ee6052085088c995e6f433883b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,scaleta/rethymno-mare-royal/p_fZh7zX0Bjl9xK8B9Jo6_AAogWy_JQvznBL9I8nI9tfGJGgvEo1IAXWO49XtjUy-kYG0qBFJOQlcwyKy_2AZI9nxQQVj_K2ACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRwxsZwkNT4hdSABCzFUztPkuqdGEAD8rrRx0vIITqigkNAAIMYwECC_AtTQY/?operator=RNBW&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,scaleta/rethymno-mare-royal/p_fZh7zX0Bjl9xK8B9Jo6_AAogWy_JQvznBL9I8nI9tfGJGgvEo1IAXWO49XtjUy-kYG0qBFJOQlcwg96_2AZI93xQQVj9K2ACagRCd2NEcjifARUHFwBWA1gFCgRAxAcRwxsZwkNT4hdSABCzFUztPkuqdGEAD8rrRx0vIITqigkNAAIMYwECC0cWzKY/?operator=RNBW&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Rainbow Tours",
@@ -2103,7 +2136,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOASBE/181d61dcee00a01811617903b3478c624c9c966e0722f6de8e668ef40b0887cb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOASBE/fc3a371ddfdc96870e9bae1bf87d1d5fc2dd2e7e1e917654246632d670c597b4.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,afandou/lti-asterias-beach/pOQuPZkXVJ-ASJGMLE5juqAAogKBi1CACeZpym544EqI9SSxExQ44YPwrzKTXCov2GvVgqBEdSQ1MwyKy_2AZIkH1QQVj3LGADcj8XBxUAXANYBVYCHYoCDxRArARbloABXqp8UpETUwBh3DBLAAGekJYBDeTFvAggAFHQlpTt3gEBEmMBAmMBAguCvPVu/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,afandou/lti-asterias-beach/pOQuPZkXVJ-ASJGMLE5juqAAogKBi1CACeZpym544EqI9SSxExQ44YPwrzKTXCov2GvVgqBEdSQ1Mwg96_2AZIkH1QQVj1LGADcj8XBxUAXANYBVYCHYoCDxRArARbloABXqp8UpETUwBh3DBLAAGekJYBDeTFvAggAFHQlpTt3gEBEmMBAmMBAgtJJkRZ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 1039,
     "operator": "Grecos Holiday",
@@ -2136,7 +2169,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSRAMI/370e2ed5cf7175b5d8341c6802d54074730670053dfcfde0077068d27e6a5259.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSRAMI/7f5bc923106e67d7b320e6f3daf5b6ce63e768b30be959addb0369183edbe923.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/mitsis-ramira-beach/phePYodbIh260m5Z1wZu0tAAogQ7MYSkG6WrNCFRkvvz0f3MtoPK6lmcuJOavytsp-8NIqBEdSQ1MwyKy_2AZIz31QQVjvJ2ADcj8VBxcAWAhWAlwCHdoBDxxA0gRbloABUqtIUwBe_zNh7UNLAAGlm5QBDcK6vgggAFGb-IzypQEBEmMBAmMBAgs9-NVv/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,psalidi/mitsis-ramira-beach/phePYodbIh260m5Z1wZu0tAAogQ7MYSkG6WrNCFRkvvz0f3MtoPK6lmcuJOavytsp-8NIqBEdSQ1Mwg96_2AZIz31QQVjtJ2ADcj8VBxcAWAhWAlwCHdoBDxxA0gRbloABUqtIUwBe_zNh7UNLAAGlm5QBDcK6vgggAFGb-IzypQEBEmMBAmMBAgsyNdQ2/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3271,
     "operator": "Grecos Holiday",
@@ -2169,7 +2202,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/6850/a13821e5621e4fe13ff9d8be4cdcb78c61cddcd1e0f1311e2d5d6ac6275d730c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/6850/f3560621155f4dab13b3c9e2b8ba3e3ab60448e9c8ff922d484e34ecae9a83e8.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,analipsi/golden-star-analipsis-12/pgxQa6BPwjAYs31kSe1fPiAAog9fMEcLGTr48y37thDLo7x1KUpi_LaiDQi3_ChO6bSo4qBEVDQ1gwyKy_2AZIj35QAVjnKGACagNBSVByIBwRwjW5BNf6GasEFxi7tzAbzqpEAe3-mpkCAgBjAQIMIPktYw/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,analipsi/golden-star-analipsis-12/pgxQa6BPwjAYs31kSe1fPiAAog9fMEcLGTr48y37thDLo7x1KUpi_LaiDQi3_ChO6bSo4qBEVDQ1gwg96_2AZIj35QAVjlKGACagNBSVByIBwRwjW5BNf6GasEFxi7tzAbzqpEAe3-mpkCAgBjAQIM9C-uEg/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 377,
     "operator": "Ecco Holiday",
@@ -2202,11 +2235,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOLEVA/c973c0d97f03c74e04874ad3465c799a1b6b86ecb2cbabf8def4cfc430aecc11.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOLEVA/2ffbd9669c5c8e346ea9943736acca9ec3921c4b920db88f3e5a13a19d0b4482.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,afandu/levante-beach-resort-by-playitas-10/pcRZ4J1TCqJr860I-zZUSaAAogUTp8UjUNNUSkKLBMa_0mRR_GeumyeXNTrFXjda0bUIUqBEdSQ1MwyKy_2AZIqn5QQVjXJ2ADcj8XBxUAXANYBVYCHYYCDx1ApwRbloABXqp8UpETUwBh3DBLAAHLkJYBDZvFvAggAFGYuLLt3gEBEmMBAmMBAgvUPz39/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,afandu/levante-beach-resort-by-playitas-10/pcRZ4J1TCqJr860I-zZUSaAAogUTp8UjUNNUSkKLBMa_0mRR_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwg96_2AZIqn5QQVjVJ2ADcj8XBxUAXANYBVYCHYYCDx1ApwRbloABXqp8UpETUwBh3DBLAAHLkJYBDZvFvAggAFGYuLLt3gEBEmMBAmMBAguJ-U-0/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Grecos Holiday",
     "_resolved_hid": "levante-beach-resort-by-playitas"
+  },
+  {
+    "hotel_name": "Mythos Palace",
+    "price": 16227.0,
+    "dates": "2027-07-10 - 2027-07-17",
+    "checkin_date": "2027-07-10",
+    "checkout_date": "2027-07-17",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/118530/19b661660e942da1f2ed6e43c35b2804c41a25dc3ea9b195042a64597b4206ec.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/118530/19b661660e942da1f2ed6e43c35b2804c41a25dc3ea9b195042a64597b4206ec.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/19b661660e942da1f2ed6e43c35b2804c41a25dc3ea9b195042a64597b4206ec.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/61ef89eae1a4333acae94305ee74a718ee335846d3feb029546a54d067a90666.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/52ecf1625e19c9b6896120c4688ab6c72c9b88d00053be69d98774fb94b68502.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/97f84bb16d13be7b827030275cd98e34546cba7b58a0dd0a035f834f4528bd06.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/e4bde4748abd9a547676f1c87f2eb36dd7f0d00509fc7a4f5a73bfa9ce94af83.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/21e1ff4256ad82ac10925aba352e801e4667cbc93700561ed3dd49894a700f17.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/8a87d369c978a4493e7869c37b30a2b6f61836b068d20db3dc4538b9dc410e8e.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/ae9ccd175c77c0cf8376efa320825d8b23c99ce77bf80d9388db1c4e6470714a.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/8e92e94082280a7f82d970745dad0200eed252f879af07c85498bf244e450e10.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/f4d4b4aba085bd6be12f5734cab4214461cc78e5fa810e45eb3c1995f7e1bfc9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/a0523bbf3055d9a67540ad1661d14a2269b42b4e5ad15d0f4e472c45e4f02b06.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118530/f7c6704f8a2c654077ab4f37061cbd0fcbbeff57114e01607b6c91bb0a69a2e2.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/mythos-palace-georgioupolis/p8eiRPDLDaUEkiaGn701HGAAogLEMPl24yCT5QODufElihD0FOEs1AgpLxyLC33hAUfrkqBEVYSU0wg96_2AZI435QAViVKWACagNBSStyIRwRgp4HqwTk6ku5BBYb5PNCGMKuSAGk9JbPDQISYwEDDDfReh0/?operator=EXIM&adults=2&children=2020-08-12",
+    "ta_rating": 4.7,
+    "ta_reviews": 793,
+    "operator": "Exim Tours",
+    "_resolved_hid": "mythos-palace"
   },
   {
     "hotel_name": "Hotel Mitsis Selection Azure",
@@ -2235,7 +2301,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/SKGAZUR/8c1c5494ac7b65adf79832229f4192562c6ab0ee43b7da63826ba66f3447736c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/SKGAZUR/704d6b83f405b4f0c24d854d4c4361ee7007ba6f2dce37f9cb832d8b96941b02.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,kriopigi/alexander-the-great-beach-kriopigi/pCwIB6NIDp38UgQ5tHDUH3AAogFMCYhP4rUM61N9_fryS-yzZfqMihDrCHbJs9XVFPKk4qBEdSQ1MwyKy_2AZI-X5QQVjvJ2ADagMwNzFqAzA5MnI-nQGPARUHFwBcA1gFVgJAygZbloABXqp8U4UeUgBL6CVhAAHA2Z0BIKf8tAgNAFGUy5zL5wEBEmMBAmMBAgtfJGlF/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,kriopigi/alexander-the-great-beach-kriopigi/pCwIB6NIDp38UgQ5tHDUH3AAogFMCYhP4rUM61N9_fryS-yzZfqMihDrCHbJs9XVFPKk4qBEdSQ1Mwg96_2AZI-X5QQVjtJ2ADagMwNzFqAzA5MnI-nQGPARUHFwBcA1gFVgJAygZbloABXqp8U4UeUgBL6CVhAAHA2Z0BIKf8tAgNAFGUy5zL5wEBEmMBAmMBAgt40_uz/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 3.8,
     "ta_reviews": 2062,
     "operator": "Grecos Holiday",
@@ -2268,7 +2334,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HEROSTR/9532edec0637d5dd5b9d219e7ad551740440c7efc85682dd5a986eea20457f55.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HEROSTR/77545c4a2012313d10aef4fd4f0a9b82310c13fd03760fa6c43afff01c765be4.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/ostria-beach/pabg5VEPVVnXxolWSDy-JkAAogMrEBhRBaG2uiAkpBjdFYs0ULQ41QtLQHBd1RDqil2vEqBFZJVFgwyKy_2AZIlX9QQVjPKGACckAaABUHFwBcA1gFQI8DW5eFAVPuJ1IAXvhSS-1DYQBM-PlEDfPbjQkgAFH8uNWNjQFPs64VXczV8-F4Ag1jAQIM0Q__wA/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/ostria-beach/pabg5VEPVVnXxolWSDy-JkAAogMrEBhRBaG2uiAkpBjdFYs0ULQ41QtLQHBd1RDqil2vEqBFZJVFgwg96_2AZIlX9QQVjNKGACckAaABUHFwBcA1gFQI8DW5eFAVPuJ1IAXvhSS-1DYQBM-PlEDfPbjQkgAFH8uNWNjQFPs64VXczV8-F4Ag1jAQIM0YoEig/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5293,
     "operator": "Itaka",
@@ -2301,7 +2367,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/26830/3cd3a9194c1cf6a4d156ec49c68e229ebc8dab61508884f3e3acb0c58122d048.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/26830/e427695fd4407a51a3196afabb3d94445c16a5312a66ef52994227dca7e766b3.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,acharavi/cyprotel-almyros-ex-almyros-natura/pqQdSU5D7SKqDHyF9cMZUIAAogh5Gp4p_5N_k2ojUMqg2QxDh-DK5KZOnqcsRmr6H8gCkqBEJWQkUwyKy_2AZI6n9QAVi3KGACagNBSStyIRwRztEBG8OqRRjw7xy5BO22JqsEIAHvyY_kBAISYwECC2__KRQ/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,acharavi/cyprotel-almyros-ex-almyros-natura/pqQdSU5D7SKqDHyF9cMZUIAAogh5Gp4p_5N_k2ojUMqg2QxDh-DK5KZOnqcsRmr6H8gCkqBEJWQkUwg96_2AZI6n9QAVi1KGACagNBSStyIRwRztEBG8OqRRjw7xy5BO22JqsEIAHvyY_kBAISYwECC8UZT8Q/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 243,
     "operator": "Best Reisen",
@@ -2334,7 +2400,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/29403/e6c02877ee1cbf8d38eef24b7c488e8268e498ef72369ca8bc7e39663fcc5b22.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/29403/2d4509b57923cd5031751af96b625dc56261bb32639d9737136a28c9c5077920.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,nea-poteidaia/istion-club/pNYE6UE1n38_H9QyAN3td9AAogCOoXkv1vBW2b9p6xvFN37mPlAj9o90uWFlWfpcML5ooqBEJWQkUwyKy_2AZIhoABUAFY1ydgAmoDQUkrciEcEdvlARvf-UQYuokcqwStpSa5BAEB78r92AQCEmMBAgfIfNhO/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,nea-poteidaia/istion-club/pNYE6UE1n38_H9QyAN3td9AAogCOoXkv1vBW2b9p6xvFN37mPlAj9o90uWFlWfpcML5ooqBEJWQkUwg96_2AZIhoABUAFY1SdgAmoDQUkrciEcEdvlARvf-UQYuokcqwStpSa5BAEB78r92AQCEmMBAgc_pR6T/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 517,
     "operator": "Best Reisen",
@@ -2367,7 +2433,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOMYBE/a1d2d92447f4ff92775c182b40857e70e958638fd3b524f5161d7018a53f6250.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOMYBE/ce5dc852b4e7f11ec51e51a06eccee0f0b82f858a77c831fc7515af9bcce829b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,afandu/mythos-beach-resort-10/p6NCLsfseRgiU1VcAhOlOKAAog8uCOyW7tKgYNc0bUHrhyAIBWD2JRiqvKpgiD1ylIyusqBEdSQ1MwyKy_2AZI4IABUEFYnyhgA3I_FwcVAFwDWAVWAh2kAQ8aQIwFW5aAAV6qfFKRE1MAYdwwSwABlviVAQ3T3bwIIABRyem27d4BARJjAQJjAQIL78PcFQ/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,afandu/mythos-beach-resort-10/p6NCLsfseRgiU1VcAhOlOKAAog8uCOyW7tKgYNc0bUHrhyAIBWD2JRiqvKpgiD1ylIyusqBEdSQ1Mwg96_2AZI4IABUEFYnShgA3I_FwcVAFwDWAVWAh2kAQ8aQIwFW5aAAV6qfFKRE1MAYdwwSwABlviVAQ3T3bwIIABRyem27d4BARJjAQJjAQIL3uQh2w/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Grecos Holiday",
@@ -2400,7 +2466,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERKABA/55e51465659e445334432059b9d31c4610ad983c9fc931eca799776ef5d087c4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERKABA/e61f505ea9f4da657e6362fecc49c4d752282e8db678ad104c9caf314d064626.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/kakkos-bay/pfVDyfWVxyIprPjLyRXT4gAAogTVgBxWNvPE10XCr4VUSoL0H9PWCLurantnmcCPY705gqBEdSQ1MwyKy_2AZIhYEBUEFYhyhgA2oDMDY1agMwOTRyPZ0BjwEVBxcAWAhWAlwCQMgGW6RxU6Q4UgBe-FJL7UNhAAGWtp0BINKftQgNAFHGy8iNjQEBEmMBAmMBAgv051Ro/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/kakkos-bay/pfVDyfWVxyIprPjLyRXT4gAAogTVgBxWNvPE10XCr4VUSoL0H9PWCLurantnmcCPY705gqBEdSQ1Mwg96_2AZIhYEBUEFYhShgA2oDMDY1agMwOTRyPZ0BjwEVBxcAWAhWAlwCQMgGW6RxU6Q4UgBe-FJL7UNhAAGWtp0BINKftQgNAFHGy8iNjQEBEmMBAmMBAgv3sAL1/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 283,
     "operator": "Grecos Holiday",
@@ -2433,7 +2499,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/75848/e334277d27d43c5e98d7357f3332108032ff3411f825cff665f831fbb65eccf0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/75848/ef6dd6dd4956550e2a84f24b655fa72796e6c7f82988a403b5c075d9ef1aacfa.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,gerakini/sea-coast-halkidiki-11/peWA0iudTm-ge2UiIqGQgvAAogYKuHxH4AP_Gz8sk0gw5P1QAAAACEImgChOwCPgcAAQAqBFdFWlkwyKy_2AZI0oEBUEFY1ydgA2oTTE9UIFBvbGlzaCBBaXJsaW5lc2oEMDk0MHJIngGTAQIBHAAfABYEFwIS7QMU8wUVZBigAUC2dU__nwFMAEvoJVAAEcCJAhvM_wYN2szJCR2WqMsJIICU69wDARJjAQxjAQIG9ak18w/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,gerakini/sea-coast-halkidiki-11/peWA0iudTm-ge2UiIqGQgvAAogYKuHxH4AP_Gz8sk0gw5P1QAAAACEImgChOwCPgcAAQAqBFdFWlkwg96_2AZI0oEBUEFY1SdgA2oTTE9UIFBvbGlzaCBBaXJsaW5lc2oEMDk0MHJIngGTAQIBHAAfABYEFwIS7QMU8wUVZBigAUC2dU__nwFMAEvoJVAAEcCJAhvM_wYN2szJCR2WqMsJIICU69wDARJjAQxjAQIGRvuJuA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -2466,7 +2532,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQMIRO/80d8d69ec106fa1cb5db4bd077ba22c351c89d9022d29635d16ca1b51eadd126.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQMIRO/575ef6bfdf0846f4cb4ce1568cd4d447a8be9c1abff6e8df88bb7c84a94d8d33.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,platanes/minos-mare-royal/p436wydxsNuVaiw9o2dUYAAAog1gf0M6sz7gpay3w8u_WUpgk9BRf7hFU_ClLq54EEB9YqBEdSQ1MwyKy_2AZImIIBUEFY_ytgA3I9FQcXAFgIVgJcAh2lBg8SQBFS43dTAF7dhAFbqx9hwiRLAAHo0JcBDZWFuwggAFH_77qdZQESYwECYwEGDH4C1fY/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,platanes/minos-mare-royal/p436wydxsNuVaiw9o2dUYAAAog1gf0M6sz7gpay3w8u_WUpgk9BRf7hFU_ClLq54EEB9YqBEdSQ1Mwg96_2AZImIIBUEFY_StgA3I9FQcXAFgIVgJcAh2lBg8SQBFS43dTAF7dhAFbqx9hwiRLAAHo0JcBDZWFuwggAFH_77qdZQESYwECYwEGDHikhGY/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 204,
     "operator": "Grecos Holiday",
@@ -2499,7 +2565,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RHOCOLO/7d33068d58b46bf4509ad81324d2c595d66f5b86e84a32beae0474e3777c6ff0.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/RHOCOLO/4b052820f698d4a84c5f8139a34d0c9809f3b6a2f4d25f6cdacff117a03f0129.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/louis-colossos-beach/pNh7_VxHIPUxkczZNi2gweAAog-ADlbl_Uq-NTzrMYYYMK0l747IdY-3zooDMQ39hSJ6gqBFZJVFgwyKy_2AZIuYIBUEFYnyhgAnJAGgAVBxcAXANYBUCPA1u_gwFevnxSkRNTAEvcMGEATPj5RA3x240JIABRm8qZ7d4BT5XvN12Q3qmCJwIMYwECC6BZO6E/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/louis-colossos-beach/pNh7_VxHIPUxkczZNi2gweAAog-ADlbl_Uq-NTzrMYYYMK0l747IdY-3zooDMQ39hSJ6gqBFZJVFgwg96_2AZIuYIBUEFYnShgAnJAGgAVBxcAXANYBUCPA1u_gwFevnxSkRNTAEvcMGEATPj5RA3x240JIABRm8qZ7d4BT5XvN12Q3qmCJwIMYwECC8Mv6to/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 1992,
     "operator": "Itaka",
@@ -2532,7 +2598,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERROYA/077c63ec3caebd053347753499f09fb53202ac81b4b5851183cfebde2cf4bad3.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERROYA/7b049418ce6c34c06bfa8d4b3f99dfc7dd217cdbc0852ce6d42f08f0587fd63a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/aldemar-royal-mare/pCWPMbHQN7RIn-LjKMrD36AAog718Y9wUxDbEHdSYumHBnAKVc-61ignhElinaH9vNT6QqBEdSQ1MwyKy_2AZI5YIBUEFY9ylgA3I9FQcXAFgIVgJcAh1lDxlAygVbpHFSpDhTAF74UmHtQ0sAAYPQmwEN74W3CCAAUZjX3Y2NAQESYwECYwECC_Ta9AM/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/aldemar-royal-mare/pCWPMbHQN7RIn-LjKMrD36AAog718Y9wUxDbEHdSYumHBnAKVc-61ignhElinaH9vNT6QqBEdSQ1Mwg96_2AZI5YIBUEFY9SlgA3I9FQcXAFgIVgJcAh1lDxlAygVbpHFSpDhTAF74UmHtQ0sAAYPQmwEN74W3CCAAUZjX3Y2NAQESYwECYwECC8thDeQ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5006,
     "operator": "Grecos Holiday",
@@ -2565,7 +2631,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOROVI/2e42926d7bd64b81ac0c6c00589aea0327e47d7c710ef09607ae4af18e03b5e4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOROVI/15203e17497d39c2ea83759df5691aac04de3ea044e510c5b9e2ad0f1fac1c00.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/mitsis-rodos-village/pu4wBr1QctxnPOdynwJWlPAAogI8kAfMu9-Yz49lqMI1aYqB_GeumyeXNTrFXjda0bUIUqBEdSQ1MwyKy_2AZI24MBUEFY1ydgA3I_FQcXAFgIVgJcAh2EAg8dQKcEW9KFAV7udlKRE1MAYdwwSwABkYmWAQ3VzLwIIABRwKjE7d4BARJjAQJjAQMLrJ82tw/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/mitsis-rodos-village/pu4wBr1QctxnPOdynwJWlPAAogI8kAfMu9-Yz49lqMI1aYqB_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwg96_2AZI24MBUEFY1SdgA3I_FQcXAFgIVgJcAh2EAg8dQKcEW9KFAV7udlKRE1MAYdwwSwABkYmWAQ3VzLwIIABRwKjE7d4BARJjAQJjAQMLb4DwSA/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 5026,
     "operator": "Grecos Holiday",
@@ -2598,7 +2664,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6848/fef7be0f0a5b51aaaf401ed92b1841d7721ee46db0f8723e260995bcb271c772.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6848/63fed0dcb30bf053f2198f01639a0b7e01f6199dabf4ee3ca201adaafbfbc557.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ixia/amathus-beach-rhodes/paVlrDLDg01AABKuBBCT_CAAogP8pktfNpT8Q2kRBQC4I2EQAAAABUywQAassEAAcAEgAqBFdFWlkwyKy_2AZIgoQBUEFYnyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxHMMUDhS0yLlQFPAEvcMFAAG72VAR2Pug8gFg2HhsIJARJjAQxjAQILoDX7pQ/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ixia/amathus-beach-rhodes/paVlrDLDg01AABKuBBCT_CAAogP8pktfNpT8Q2kRBQC4I2EQAAAABUywQAassEAAcAEgAqBFdFWlkwg96_2AZIgoQBUEFYnShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxHMMUDhS0yLlQFPAEvcMFAAG72VAR2Pug8gFg2HhsIJARJjAQxjAQILD17kRQ/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 5479,
     "operator": "Coral Travel",
@@ -2631,7 +2697,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/12984/1f6794d91a99510ef071bdd8a95d26da03ca97f92962ff3be8e16f3d4f070583.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/12984/f252ac1bf0ca28bd6c2502771496e2ba8f76b1c960dcf9f6399b85e87bcfa140.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,lavris/iberostar-creta-marine/p2I3nEVMKW05qUetOAQxohAAogcspeuLZCDxO_1sn8PXAIMr9XuuI5KcG0TKEius-gIHIqBEJWQkUwyKy_2AZIsYQBUAFYlylgAmoCQUlyIBwRuGUb6otEGNGtHqsEj4omuQQKAfXav90EAgBjAQIG1yNjxg/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,lavris/iberostar-creta-marine/p2I3nEVMKW05qUetOAQxohAAogcspeuLZCDxO_1sn8PXAIMr9XuuI5KcG0TKEius-gIHIqBEJWQkUwg96_2AZIsYQBUAFYlSlgAmoCQUlyIBwRuGUb6otEGNGtHqsEj4omuQQKAfXav90EAgBjAQIGumdIIA/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 2685,
     "operator": "Best Reisen",
@@ -2664,7 +2730,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/1294/781c075c98475b54e1afd913459739a45f083a4573ec8db655c7cb2fc9981efb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/1294/7863acb04e154e3054d197158aa12e7728c9b6a26e4b12f6c0c7b69b9827fa93.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,fodele/fodele-beach/pU2ZfJLM8k7uP95D6c3XXoAAog5S6Qtt2G8t0f_twY5lvJywAAAAAlzgQAP84EAAcAAAAqBFdFWlkwyKy_2AZI9oUBUEFYhyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj-eAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxGaBkCTd0yCL08AS-WWAVAAG9B_Hc3VDyAaDbGAwgkBEmMBDGMBBguaJLKB/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,fodele/fodele-beach/pU2ZfJLM8k7uP95D6c3XXoAAog5S6Qtt2G8t0f_twY5lvJywAAAAAlzgQAP84EAAcAAAAqBFdFWlkwg96_2AZI9oUBUEFYhShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj-eAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxGaBkCTd0yCL08AS-WWAVAAG9B_Hc3VDyAaDbGAwgkBEmMBDGMBBgv21_8L/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 1737,
     "operator": "Coral Travel",
@@ -2697,7 +2763,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/16663/f437bcc7c4e31f275ab408d2bdbbea7d2b37bb049fa8217078de1a7690f167b8.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/16663/d0dfd6fd692bf3940314fafd3dac3798dd810fba8ccd050ae4008874be521628.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/sentido-apollo-blue/pi9jZFk6YQ_9VMElThpCAnAAogGiOv34ud0116vIXE2teawOts6biDqU4SUh9isb4cbYQqBEJWQkUwyKy_2AZIoYYBUAFYjypgAmoCQUlyIRwRl4IBG-G_Rxjx2ByrBKnDJLkEEwGikIfxBAIAYwEGDLTHdcE/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/sentido-apollo-blue/pi9jZFk6YQ_9VMElThpCAnAAogGiOv34ud0116vIXE2teawOts6biDqU4SUh9isb4cbYQqBEJWQkUwg96_2AZIoYYBUAFYjSpgAmoCQUlyIRwRl4IBG-G_Rxjx2ByrBKnDJLkEEwGikIfxBAIAYwEGDImfveA/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 525,
     "operator": "Best Reisen",
@@ -2730,7 +2796,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERELII/7541d8f1fd0cdbbe8f6807c6aad92ca663163a55fb66dacd2827738fa58d5be2.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERELII/2df1b833678d041cb056e663e248bf719b214a4c81a82e721b264660d9346bf9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,hersonissos/elios-hill-15/pm6KY9p6biqRoWQaMmzJfEAAog2s_yx6Lty65k552fzf5rJB2Wvit1Olw4lL3EqF4Y4OMqBFZJVFgwyKy_2AZIwYYBUEFYhyhgAnJAGgAVBxcAXANYBUCPA1uXhQFT7idSAF74UkvtQ2EATPj5RA3w240JIABR-rG4jY0BT7e1Ml3M1fPheAIMYwECC0lLquU/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,hersonissos/elios-hill-15/pm6KY9p6biqRoWQaMmzJfEAAog2s_yx6Lty65k552fzf5rJB2Wvit1Olw4lL3EqF4Y4OMqBFZJVFgwg96_2AZIwYYBUEFYhShgAnJAGgAVBxcAXANYBUCPA1uXhQFT7idSAF74UkvtQ2EATPj5RA3w240JIABR-rG4jY0BT7e1Ml3M1fPheAIMYwECC8ncD6M/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 688,
     "operator": "Itaka",
@@ -2763,7 +2829,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/10915/cc4c938ea6de9ce172fdcbdfab95a29ae5014334ba90d5a57ddb0806976f9493.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/10915/b7b4d64738dbd24560af4686e5480d411f91674768c156494fd7a2d51c2a1be5.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,kokkini-hani/knossos-beach/pdWEYyF_Ga1Q86PPscl8inAAogV_qzyJrh-Q2clgyzntZMDgAAAAAlzgQAP84EAAcAAAAqBFdFWlkwyKy_2AZIoocBUEFYhyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxGvUUD-K0yCL08AS-WWAVAAHZ3VECAaG_DjSA3BnPkIARJjAQxjAQILo8yytg/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,kokkini-hani/knossos-beach/pdWEYyF_Ga1Q86PPscl8inAAogV_qzyJrh-Q2clgyzntZMDgAAAAAlzgQAP84EAAcAAAAqBFdFWlkwg96_2AZIoocBUEFYhShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxGvUUD-K0yCL08AS-WWAVAAHZ3VECAaG_DjSA3BnPkIARJjAQxjAQILMox3rQ/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 1498,
     "operator": "Coral Travel",
@@ -2796,7 +2862,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERKATE/c57a4ddd1af4dabe3fde6a840681ebf49e26f8cbf5a6f98c7c0109691acd2857.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERKATE/5c6f250c02a40b7d523fdab4183af422b4108179eff82e67a6f601fee8a719fa.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/arion-palace/ppeYqg5W7adMcZku1mlGspAAogA6RX2PWCLwr5vG9OkPv97UH9PWCLurantnmcCPY705gqBEdSQ1MwyKy_2AZIgYgBUEFYhyhgAmoDMDY1agMwOTRyO50BjwEVBxcAWAhWAlwCQMgGW-aFAVPiI1IAXvhSS-1DYQAB8sidASD2jLUIDQBR0tDIjY0BARJjAgJj6GiKDg/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/arion-palace/ppeYqg5W7adMcZku1mlGspAAogA6RX2PWCLwr5vG9OkPv97UH9PWCLurantnmcCPY705gqBEdSQ1Mwg96_2AZIgYgBUEFYhShgAmoDMDY1agMwOTRyO50BjwEVBxcAWAhWAlwCQMgGW-aFAVPiI1IAXvhSS-1DYQAB8sidASD2jLUIDQBR0tDIjY0BARJjAgJjvJGZUQ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 431,
     "operator": "Grecos Holiday",
@@ -2829,7 +2895,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20506/95a886226b9e19bc7803e6adccd4143aa05021fb704bdc0738c7482eadbd1564.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20506/5cb3a5cfd5c33fd6a4edb3a967276448ecf0325fe9d39645c80e978524242ff3.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,malia/high-beach/pDjrG4ewa7I5xgcBOd-3hWAAog8SjWXRmsbAfS0CsJJB2qvVFfHOlbRKhP_JtipzyycX8qBEJWQkUwyKy_2AZI2ogBUAFY7ydgAmoCQUlyIRwRmqABG5DCRBjfwx6rBOCCJbkEDwGal6joBAISYwECC2K-aAw/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,malia/high-beach/pDjrG4ewa7I5xgcBOd-3hWAAog8SjWXRmsbAfS0CsJJB2qvVFfHOlbRKhP_JtipzyycX8qBEJWQkUwg96_2AZI2ogBUAFY7SdgAmoCQUlyIRwRmqABG5DCRBjfwx6rBOCCJbkEDwGal6joBAISYwECC7EjZvk/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 1100,
     "operator": "Best Reisen",
@@ -2862,11 +2928,31 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOELPA/0fc4ab6f553dc361bd251479eb0573531cf4cff3614bb96cbbcb78bd2ad48d0e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOELPA/6a8cae749175f14d1f9e6948853075ac7a9fd8d3c26b88d8e69d4489079f0fb6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ialyssos/electra-palace-ialyssos/pDks4sNGkjzpkJFHBO6h6bAAogfz5yc5mLda9nU2QNm3Tshx_GeumyeXNTrFXjda0bUIUqBEdSQ1MwyKy_2AZImIkBUEFY1ydgA3I_FQcXAFgIVgJcAh2EAg8dQKcEXsD8AVKRE1MAW4kOYdMiSwABwo6WAQ2kx7wIIABR8IWf7d4BARJjAQJjAQILCbqU1A/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ialyssos/electra-palace-ialyssos/pDks4sNGkjzpkJFHBO6h6bAAogfz5yc5mLda9nU2QNm3Tshx_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwg96_2AZImIkBUEFY1SdgA3I_FQcXAFgIVgJcAh2EAg8dQKcEXsD8AVKRE1MAW4kOYdMiSwABwo6WAQ2kx7wIIABR8IWf7d4BARJjAQJjAQILf1cbGA/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 722,
     "operator": "Grecos Holiday",
     "_resolved_hid": "electra-palace-ialyssos"
+  },
+  {
+    "hotel_name": "Village Heights Resort",
+    "price": 17613.0,
+    "dates": "2027-07-17 - 2027-07-24",
+    "checkin_date": "2027-07-17",
+    "checkout_date": "2027-07-24",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "",
+    "image_url": "",
+    "gallery_photos": [],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/village-heights-resort-11/pHs-IHNN_jeA1SP0lddi__AAogY8af0a8XhTkq1h8GqVBc9iCgrlQzYlmrpBGrfZIyKu0qBFRPUFQwg96_2AZIzYkBUEFYvSpgAnI0HQEPABUGFwBcA1gFVgJAygZTyKkBUgBe-FJL7UNhAFv1ECCAxdIJDQBR4MWjBAISYwECDB8jp_c/?operator=TOPT&adults=2&children=2020-08-12",
+    "ta_rating": 4.7,
+    "ta_reviews": 1704,
+    "operator": "TOP Touristik",
+    "_resolved_hid": "village-heights-resort"
   },
   {
     "hotel_name": "Euphoria Resort",
@@ -2895,7 +2981,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQEUPH/5f9c5ed9b1378edb925d4e8bfca5f33a46aa39b6dded54ec2eb1c132ef6c8b1a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/CHQEUPH/96d9e65bbabcd260fb0084d2ad908afb7a965b47721ee16132dabb65a6436145.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kolymvari/euphoria-resort/pVdtnNbkK628FsaFfI3QWZAAog0r9oXd8vDeDP3f026fZPbQpEUa6a_PkE8ky1_d4C0iIqBFZJVFgwyKy_2AZI-YkBUEFYhyhgAnI_GgAVBxcAXANYBUCPA1Oge1IAW58IXr58S-1DYQBMwPpEDajbjQkgAFGFhaWdZU-t2DFdmN_50aABAg1jAQIMYqP5vA/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kolymvari/euphoria-resort/pVdtnNbkK628FsaFfI3QWZAAog0r9oXd8vDeDP3f026fZPbQpEUa6a_PkE8ky1_d4C0iIqBFZJVFgwg96_2AZI-YkBUEFYhShgAnI_GgAVBxcAXANYBUCPA1Oge1IAW58IXr58S-1DYQBMwPpEDajbjQkgAFGFhaWdZU-t2DFdmN_50aABAg1jAQIM0HSRAA/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 1007,
     "operator": "Itaka",
@@ -2928,7 +3014,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/29233/8a7f110012ba8efefce67d3d54afbad09371696505869596e52670608cf15b87.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/29233/0427dc48185b4d4bae9e00e3fd3641fd67f6492df8b4d110104c2342a653887c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,analipsis/atlantica-caldera-palace-resort-spa-ex-atlantica-sensatori-14/pe4AmGD3Ty5W18epGG-83aAAogjCRhWK2Y1uq5q9J_OYewXwAAAAAmzgQAQM4EAAcAAAAqBFdFWlkwyKy_2AZI_4kBUEFYrylgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj6eAZMBlAGVAZgBHwACARwAFgQXAhLtA0CtfU-CL0wAEY40S9diUAAb_G8douUPIBoNt4DCCQESYwEMYwECC_6kgVw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,analipsis/atlantica-caldera-palace-resort-spa-ex-atlantica-sensatori-14/pe4AmGD3Ty5W18epGG-83aAAogjCRhWK2Y1uq5q9J_OYewXwAAAAAmzgQAQM4EAAcAAAAqBFdFWlkwg96_2AZI_4kBUEFYrSlgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj6eAZMBlAGVAZgBHwACARwAFgQXAhLtA0CtfU-CL0wAEY40S9diUAAb_G8douUPIBoNt4DCCQESYwEMYwECCyGKLIc/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 5824,
     "operator": "Coral Travel",
@@ -2961,7 +3047,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/33779/307d7102d583f0effd440d98d9238131b58e4d77a279074253c22534b2eca177.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/33779/63a024b2577b92f2c97fd7d734080bde4245fab3929c4196bf090c7c07f2fbef.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,jennadi/atlantica-dreams-resort-12/ppw0D2KeNIXANOBjjK0RH3AAogj-W2tLcJix-ep_7_KhYUnwAAAABUywQAassEAAcAEgAqBFdFWlkwyKy_2AZIpIoBUEFYnyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtA0CtfRHShgFMuQ5PAEvcMFAAHczPECAWG4fSUA2AtPEIARJjAQxjAQILAKZUOw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,jennadi/atlantica-dreams-resort-12/ppw0D2KeNIXANOBjjK0RH3AAogj-W2tLcJix-ep_7_KhYUnwAAAABUywQAassEAAcAEgAqBFdFWlkwg96_2AZIpIoBUEFYnShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtA0CtfRHShgFMuQ5PAEvcMFAAHczPECAWG4fSUA2AtPEIARJjAQxjAQILQf1Z6Q/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3141,
     "operator": "Coral Travel",
@@ -2994,44 +3080,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/117651/bcc343c3afd2fbdf0c40c12c7be16681809eaf59cb4ec9304571d34c0c32277e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/117651/9a1864f92ff5ed988731981ba28ef41b8e7381e32b1a5fab73bd4faee88310c0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,nea-poteidaia/portes-lithos-luxury-resort/pcNJG4XlwVLFlXIdz0qgwdAAogL9vMk2EsbCQ87VaxiL9eLz6Z_GxQ7f7G8NKsssBWPoMqBEVYSU0wyKy_2AZIqooBUAFY1ydgAmoDVUFJciEcEZOXB7kEvNVNqwQBG8TYQBiVwUwBnIDO9w0CEmMBAgsQA75V/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,chalkidiki,nea-poteidaia/portes-lithos-luxury-resort/pcNJG4XlwVLFlXIdz0qgwdAAogL9vMk2EsbCQ87VaxiL9eLz6Z_GxQ7f7G8NKsssBWPoMqBEVYSU0wg96_2AZIqooBUAFY1SdgAmoDVUFJciEcEZOXB7kEvNVNqwQBG8TYQBiVwUwBnIDO9w0CEmMBAgvl-k9e/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 414,
     "operator": "Exim Tours",
     "_resolved_hid": "portes-lithos-luxury-resort"
-  },
-  {
-    "hotel_name": "ELIROS MARE BEACHFRONT POEM HOTEL",
-    "price": 17737.0,
-    "dates": "2027-07-10 - 2027-07-17",
-    "checkin_date": "2027-07-10",
-    "checkout_date": "2027-07-17",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/116778/ffd0e99c95066377e07990cf79b414bcefc19dbd6b6a3c61dd5ed9919af1c5b9.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/116778/ffd0e99c95066377e07990cf79b414bcefc19dbd6b6a3c61dd5ed9919af1c5b9.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/ffd0e99c95066377e07990cf79b414bcefc19dbd6b6a3c61dd5ed9919af1c5b9.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/6e632fb642ff10b51952a6f8382b27fded3ca4edc191812719a845af8530ee43.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/c2208c1fb4c320336492fdd2d17897d0066238cf57bb64980641b7d4fee475a7.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/005ea82a85a1c77fd48ac601ff70c8b23db1e4c18be9d2883284912ed06a5aee.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/0d2e41b04c241b8167612b14f27d4bad907cca6979eb69422a5c7c9319df0231.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/dde1031fbe4d8d21e6ee1dbe782a3c143db68918d17c557eec66be3d8caa7038.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/1437977960c5467faadef085ca9a90832ac73cf4a5de1960683f901f4098789b.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/ae2d4681e62dd12cb14c0e9b79b66f144032ac4deb51aa92afc62629962520f0.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/34643874df617721aea362fcf5f1c646b6765c905035791015c4ec63d451994d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/3921de75cd93b6e9acf416cde96b314fddf8ae1514d8cb8ac98fcb53733a95a5.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/8d1b5a6c56a02737acf01886ceeff4b17a9c66a6ef58894e483b5668b58740ee.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/75edd99bc84c84bccf755c41cbb22ff478229b05f9022c08f6feed39f0bca726.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/eliros-mare-georgioupolis/pdOfPyFsyVUmiRIvIQUOlSAAoge0NgCauXaZwCKS_tyWua5kFOEs1AgpLxyLC33hAUfrkqBEVYSU0wyKy_2AZIyYoBUAFYlylgAmoDQUkrciEcEaqQB6sEvPhLuQQWG4iySxiFm04B-pXU6w4CAGMBAwyw-HR3/?operator=EXIM&adults=2&children=2020-08-12",
-    "ta_rating": 4.7,
-    "ta_reviews": 382,
-    "operator": "Exim Tours",
-    "_resolved_hid": "eliros-mare-beachfront-poem-hotel"
   },
   {
     "hotel_name": "Leptos Panorama Hotel",
@@ -3060,11 +3113,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10639/f11b6e4ae94d3eca4b8f6d4a8f0b07fdd6e043378f7fc016e7494b3a4b8cfc8f.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10639/782c226b5f1a6bdb4444cf5cf65e1f33736343ccf6c3f63e3398ef4f42d47958.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kato-galatas/panorama-kato-galatas/pDDa4X_sMS9NvQKWGAvwSBAAogRRVarzUzqU2Mq3V-J4EFYPa4aP0B_--irxa1h1IMoMsqBEVDQ1gwyKy_2AZIyYoBUAFYnyhgAmoCQUlyIBwRj1OrBPvaGbkEMRiS-zMb4oFDAfjbtbECAgBjAQILJSFamA/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kato-galatas/panorama-kato-galatas/pDDa4X_sMS9NvQKWGAvwSBAAogRRVarzUzqU2Mq3V-J4EFYPa4aP0B_--irxa1h1IMoMsqBEVDQ1gwg96_2AZIyYoBUAFYnShgAmoCQUlyIBwRj1OrBPvaGbkEMRiS-zMb4oFDAfjbtbECAgBjAQILTpe1Tw/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 1247,
     "operator": "Ecco Holiday",
     "_resolved_hid": "panorama-leptos-kato-galatas"
+  },
+  {
+    "hotel_name": "ELIROS MARE BEACHFRONT POEM HOTEL",
+    "price": 17737.0,
+    "dates": "2027-07-10 - 2027-07-17",
+    "checkin_date": "2027-07-10",
+    "checkout_date": "2027-07-17",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/116778/ffd0e99c95066377e07990cf79b414bcefc19dbd6b6a3c61dd5ed9919af1c5b9.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/116778/ffd0e99c95066377e07990cf79b414bcefc19dbd6b6a3c61dd5ed9919af1c5b9.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/ffd0e99c95066377e07990cf79b414bcefc19dbd6b6a3c61dd5ed9919af1c5b9.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/6e632fb642ff10b51952a6f8382b27fded3ca4edc191812719a845af8530ee43.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/c2208c1fb4c320336492fdd2d17897d0066238cf57bb64980641b7d4fee475a7.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/005ea82a85a1c77fd48ac601ff70c8b23db1e4c18be9d2883284912ed06a5aee.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/0d2e41b04c241b8167612b14f27d4bad907cca6979eb69422a5c7c9319df0231.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/dde1031fbe4d8d21e6ee1dbe782a3c143db68918d17c557eec66be3d8caa7038.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/1437977960c5467faadef085ca9a90832ac73cf4a5de1960683f901f4098789b.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/ae2d4681e62dd12cb14c0e9b79b66f144032ac4deb51aa92afc62629962520f0.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/34643874df617721aea362fcf5f1c646b6765c905035791015c4ec63d451994d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/3921de75cd93b6e9acf416cde96b314fddf8ae1514d8cb8ac98fcb53733a95a5.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/8d1b5a6c56a02737acf01886ceeff4b17a9c66a6ef58894e483b5668b58740ee.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116778/75edd99bc84c84bccf755c41cbb22ff478229b05f9022c08f6feed39f0bca726.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/eliros-mare-georgioupolis/pdOfPyFsyVUmiRIvIQUOlSAAoge0NgCauXaZwCKS_tyWua5kFOEs1AgpLxyLC33hAUfrkqBEVYSU0wg96_2AZIyYoBUAFYlSlgAmoDQUkrciEcEaqQB6sEvPhLuQQWG4iySxiFm04B-pXU6w4CAGMBAwxWFqHH/?operator=EXIM&adults=2&children=2020-08-12",
+    "ta_rating": 4.7,
+    "ta_reviews": 382,
+    "operator": "Exim Tours",
+    "_resolved_hid": "eliros-mare-beachfront-poem-hotel"
   },
   {
     "hotel_name": "Hotel Mitsis Summer Palace",
@@ -3093,7 +3179,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSSUPA/198b63ddca766df9ae00ea96977929dbcc03a69cd6332d281c88255843bc1f26.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSSUPA/b256cf353c48cd58b2a21b275de24e3620a13cecce7da479e1cf5048cb2d51d4.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/mitsis-summer-palace/puXAmJc57ev09mzV__XXgJAAog6R4jmLnEr4g5w9yh6RJoJyZMfDsP9IwHqLHiSlicgt4qBEdSQ1MwyKy_2AZI8YoBUEFYtyhgAnI8FQcXAFgIVgJcAh2tAQ8YQIMFW5eAAVKqSFMAXv8zYe1DSwABs5iUAQ23vb4IIABR_K-R8qUBARJjAgJjiyt3hA/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/mitsis-summer-palace/puXAmJc57ev09mzV__XXgJAAog6R4jmLnEr4g5w9yh6RJoJyZMfDsP9IwHqLHiSlicgt4qBEdSQ1Mwg96_2AZI8YoBUEFYtShgAnI8FQcXAFgIVgJcAh2tAQ8YQIMFW5eAAVKqSFMAXv8zYe1DSwABs5iUAQ23vb4IIABR_K-R8qUBARJjAgJjXw1bLw/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 2896,
     "operator": "Grecos Holiday",
@@ -3126,7 +3212,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10768/1195623a4744efb62962c8fb9b68f45c358a9d29a9aa70fbca08748e85a38664.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10768/036f616bd7dc0657699bc1d42bd942d362e9615096eb0a2aa1c8e90890259b99.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,platanias/porto-platanias-village/p-KDcMa-p25Rv-ssmY1qWRAAogHhSGeuNnlEgktHveI_m0afa4aP0B_--irxa1h1IMoMsqBEVDQ1gwyKy_2AZIposBUAFYnyhgAmoCQUlyIBwRkFSrBPrZGbkEMRiCrjUbhIZCAa7Vx8ECAhJjAQIL-8x5kw/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,platanias/porto-platanias-village/p-KDcMa-p25Rv-ssmY1qWRAAogHhSGeuNnlEgktHveI_m0afa4aP0B_--irxa1h1IMoMsqBEVDQ1gwg96_2AZIposBUAFYnShgAmoCQUlyIBwRkFSrBPrZGbkEMRiCrjUbhIZCAa7Vx8ECAhJjAQILOHa5UA/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Ecco Holiday",
@@ -3159,7 +3245,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/29295/b845fa72da06c57711c4ecc8616821a4ea4362e5476b4660350a46147b86f500.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/29295/b684a2614281690fb21b1acb34bebf7345a4027c70bc7dc4f8cd0eee8c413e33.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/armava/pK5ekET8u7wlZbb8Z8niaUAAogBFsX2yyL3S0ckiPLm8RbWwAAAACmzQQAvc0EAAcAAAAqBFdFWlkwyKy_2AZI8YsBUEFYzyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj-eAZMBlAGVAZgBHwACARwAFgQXAhLtA0CtfU-CL0wAEcw0S5liUAAdntQQIBcbt_9hDf-B4AgBEmMBDWMBAgww6RzY/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/armava/pK5ekET8u7wlZbb8Z8niaUAAogBFsX2yyL3S0ckiPLm8RbWwAAAACmzQQAvc0EAAcAAAAqBFdFWlkwg96_2AZI8YsBUEFYzShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj-eAZMBlAGVAZgBHwACARwAFgQXAhLtA0CtfU-CL0wAEcw0S5liUAAdntQQIBcbt_9hDf-B4AgBEmMBDWMBAgzkyU5E/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 622,
     "operator": "Coral Travel",
@@ -3192,7 +3278,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOPRAN/7ed475b0b9b07865828c2553c2f614cc662951bd9a2db0b12c18071bd0403e37.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOPRAN/e8b01ff48aad72ecdd31d98531f19c6634c66190e2cd9ece7ded9edcf3a9c161.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/princess-andriana/pJnJekovkIns5ee0vOSNBeAAogGhePTLyGWF4xz8jtYbCv0x_GeumyeXNTrFXjda0bUIUqBEdSQ1MwyKy_2AZI9IsBUEFY1ydgA3I_FQcXAFgIVgJcAh2EAg8dQKcEW66GAV6SdlKRE1MAYdwwSwABwYKWAQ2l07wIIABRgei-7d4BARJjAQJjAQMMVCnKUg/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/princess-andriana/pJnJekovkIns5ee0vOSNBeAAogGhePTLyGWF4xz8jtYbCv0x_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwg96_2AZI9IsBUEFY1SdgA3I_FQcXAFgIVgJcAh2EAg8dQKcEW66GAV6SdlKRE1MAYdwwSwABwYKWAQ2l07wIIABRgei-7d4BARJjAQJjAQMM9THpUw/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 5295,
     "operator": "Grecos Holiday",
@@ -3225,7 +3311,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERROCR/0494fea594b30d9fdd44df2163b292995e2b6c646f8ccbeea6953c57fc47f1ac.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ITAK/IMG/HERROCR/4dd44f0cdc43c62f4dd9176dac1d13eb371f97318b09ce68dee95472e7f3aff0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,sitia/aldiana-kreta/py82NldRY649dYflqLkf1VAAogJ1E10hBOs_N4_FdD6X6Iph2Wvit1Olw4lL3EqF4Y4OMqBFZJVFgwyKy_2AZI_YsBUEFYhyhgAnJAGgAVBxcAXANYBUCPA1vXiQFTriNSAF74UkvtQ2EATJz6RA3M240JIABRm9HdjY0BT5aWDV3M1fPheAIMYwECCzrh1PE/?operator=VITX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,sitia/aldiana-kreta/py82NldRY649dYflqLkf1VAAogJ1E10hBOs_N4_FdD6X6Iph2Wvit1Olw4lL3EqF4Y4OMqBFZJVFgwit6_2AZI_YsBUEFYhShgAnJAGgAVBxcAXANYBUCPA1vXiQFTriNSAF74UkvtQ2EATJz6RA3M240JIABRm9HdjY0BT5aWDV3M1fPheAIMYwECCwndZ88/?operator=VITX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Itaka",
@@ -3258,7 +3344,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118524/8d1b5a6c56a02737acf01886ceeff4b17a9c66a6ef58894e483b5668b58740ee.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118524/75edd99bc84c84bccf755c41cbb22ff478229b05f9022c08f6feed39f0bca726.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/eliros-mare/phWtQ57t4Rlx68EWJDvs9gAAogsLZbSZg-1NfZgwxsYkRFzEFOEs1AgpLxyLC33hAUfrkqBEVYSU0wyKy_2AZIm4wBUAFYlylgAmoDVUFJciEcEfydB6sE6upLuQQWG8jzQhj1rEgBzoONzw0CEmMBAgzbPMEQ/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/eliros-mare/phWtQ57t4Rlx68EWJDvs9gAAogsLZbSZg-1NfZgwxsYkRFzEFOEs1AgpLxyLC33hAUfrkqBEVYSU0wit6_2AZIm4wBUAFYlSlgAmoDVUFJciEcEfydB6sE6upLuQQWG8jzQhj1rEgBzoONzw0CEmMBAgxgvGHP/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -3291,7 +3377,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/54611/69ddbe549c62814969daa92a458d5e6f07da4beffb6747527df707a03bbb3753.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/54611/52b077c853929a8a9fd688436d524b7af7ccd0eeffb9e0db5ee98e19b35566aa.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-ioannis-peristeron/valmar-corfu-9/pw2Vrs_ekMoXV31Cjo1RwfAAogva1ayPXc17i5Wbe6qUPA6wAAAADxzgQACc8EAAcAJAAqBFdFWlkwyKy_2AZIvIwBUEFYlylgA2oKU21hcnR3aW5nc2oEMDAwMGoEMDAwMGoEMDAwMGoEMDAwMHJAngGTAZQBlQGYAR8AAgEcABYGFwAS7QNPhnpMAECnA0vnxQFQABHLYx2e8w8gGBvw6x0N_ZKkCQESYwEMYwECCyVOVx8/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-ioannis-peristeron/valmar-corfu-9/pw2Vrs_ekMoXV31Cjo1RwfAAogva1ayPXc17i5Wbe6qUPA6wAAAADxzgQACc8EAAcAJAAqBFdFWlkwit6_2AZIvIwBUEFYlSlgA2oKU21hcnR3aW5nc2oEMDAwMGoEMDAwMGoEMDAwMGoEMDAwMHJAngGTAZQBlQGYAR8AAgEcABYGFwAS7QNPhnpMAECnA0vnxQFQABHLYx2e8w8gGBvw6x0N_ZKkCQESYwEMYwECC4J9FEk/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.0,
     "ta_reviews": 180,
     "operator": "Coral Travel",
@@ -3324,7 +3410,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/3832/f26399b0d963c758aba726dca3d1e0893f121539dfaf0ae23346b6fe02695b70.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/3832/fde2934aa7ea7f41acd24a56403d8e8ccb06fe4c8e5490667e3ae63d1fd1fbe6.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ammoudara/apollonia-beach-ammoudara/p2Jhdr7cJrSeONZ5FTlO46AAogy_4oBCoPyoycInw20MrnEhDTplN5fDPrTf-Y1psvjt4qBEVDQ1gwyqy_2AZIgo0BUAFY7ydgAmoCQUlyIBwR-B25BP2RGqsEERi-gjAblMBDAcDtqJcCAhJjAQIMZ9d27Q/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ammoudara/apollonia-beach-ammoudara/p2Jhdr7cJrSeONZ5FTlO46AAogy_4oBCoPyoycInw20MrnEhDTplN5fDPrTf-Y1psvjt4qBEVDQ1gwit6_2AZIgo0BUAFY7SdgAmoCQUlyIBwR-B25BP2RGqsEERi-gjAblMBDAcDtqJcCAhJjAQIMnthiLA/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 983,
     "operator": "Ecco Holiday",
@@ -3357,7 +3443,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSNORI/8570ca2804f200bc26b9588ceff566bfb8e7eba0adf8c5a5df1befb391b74a96.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSNORI/a50fd3ccbf367d8c655532872084efab3375a3885ec8f2ac9b45e9a385c3394f.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/mitsis-norida/pUsx-O5n0pBXGZqZrPk3KXAAogqLR-PGltOPMNzUgwV3vIUctoPK6lmcuJOavytsp-8NIqBEdSQ1Mwyqy_2AZIt40BUEFY7ydgA3I_FQcXAFgIVgJcAh3aAQ8cQNIEW5aAAVKrSFMAXv8zYe1DSwAB8pqUAQ31ur4IIABRr9WC8qUBARJjAQJjAQMLF_1MVQ/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamena/mitsis-norida/pUsx-O5n0pBXGZqZrPk3KXAAogqLR-PGltOPMNzUgwV3vIUctoPK6lmcuJOavytsp-8NIqBEdSQ1Mwit6_2AZIt40BUEFY7SdgA3I_FQcXAFgIVgJcAh3aAQ8cQNIEW5aAAVKrSFMAXv8zYe1DSwAB8pqUAQ31ur4IIABRr9WC8qUBARJjAQJjAQMLd6qtTg/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 3673,
     "operator": "Grecos Holiday",
@@ -3390,7 +3476,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10783/e553bc7f570cd29ebf69af269347849a883deff45bab59d17653b82ceac4f2a4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10783/5318c619373d0dd9ecd71664d703da113520907e1843bed043817ed1fc0bc1a0.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,acharavi/restia-suites-9/p8O8nmd3KZeO9wpGNlkNJrAAogn_UdPIs2a7a04dFka3R44cm0hqsCOzi187LRldrpaT4qBEVDQ1gwyqy_2AZI4o0BUAFYtyhgAmoCQUlyIBwRn1SrBPLlGbkEHxjHrDUbrYNCAamsocICAhJjAQIRoWLUxw/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,acharavi/restia-suites-9/p8O8nmd3KZeO9wpGNlkNJrAAogn_UdPIs2a7a04dFka3R44cm0hqsCOzi187LRldrpaT4qBEVDQ1gwit6_2AZI4o0BUAFYtShgAmoCQUlyIBwRn1SrBPLlGbkEHxjHrDUbrYNCAamsocICAhJjAQIRI8w1sg/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 719,
     "operator": "Ecco Holiday",
@@ -3423,7 +3509,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQAVRA/b6b564e35229368918004efe53841bb7d18f05225e9f03d29a08e3c3bb7b1b3e.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CHQAVRA/0d77d6daddf7deb589a2ff9797275a1f1251fa1edaf1fb0b06a1ea758a767bbc.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kolymvari/avra-imperial-beach-resort-spa/pFgfAFN_uaBG95-6ImCX0ZAAogWlOgHiBoUlY_X5YRNvNe8lNU1aUhOloOsrFkh1tpG9gqBEdSQ1Mwyqy_2AZIqo4BUEFYhyhgA3I8FwcVAFwDWAVWAh2kBg8bQAtS43dTAFvLDl6SdmHtQ0sAAdD4nAENmN21CCAAUdbdmZ1lARJjAQJjAQIMYJGQYw/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,kolymvari/avra-imperial-beach-resort-spa/pFgfAFN_uaBG95-6ImCX0ZAAogWlOgHiBoUlY_X5YRNvNe8lNU1aUhOloOsrFkh1tpG9gqBEdSQ1Mwit6_2AZIqo4BUEFYhShgA3I8FwcVAFwDWAVWAh2kBg8bQAtS43dTAFvLDl6SdmHtQ0sAAdD4nAENmN21CCAAUdbdmZ1lARJjAQJjAQIMO9k4aQ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 2343,
     "operator": "Grecos Holiday",
@@ -3456,7 +3542,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KVAALEL/7a561d82854a0c5d32eb0b9292cac7572c7f221ff1c1850a8fe5900935a49b4d.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KVAALEL/8dcfc5b84537590ae0149116bda6cfcfdc16522784f7a1e6f16ea2e63225fbbc.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,thassos,potos/alexandra-elegance-13/pJjThjOacI1YXMf8CJEo6cAAogHTn8pKds9vV6y27iTPYRNtgzUdUQTzFcXcaX0wS4VY4qBEdSQ1Mwyqy_2AZIto4BUEFYnyhgA3I-FQcXAFgIVgJcAh15DxVAugVb4cEBUuoKUwBe9S9h7UNLAAGX6ZUBDdLsvAggAFHsxOaTqQEBEmMBAmMBAgsTL1cK/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,thassos,potos/alexandra-elegance-13/pJjThjOacI1YXMf8CJEo6cAAogHTn8pKds9vV6y27iTPYRNtgzUdUQTzFcXcaX0wS4VY4qBEdSQ1Mwit6_2AZIto4BUEFYnShgA3I-FQcXAFgIVgJcAh15DxVAugVb4cEBUuoKUwBe9S9h7UNLAAGX6ZUBDdLsvAggAFHsxOaTqQEBEmMBAmMBAgvykqD0/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.9,
     "ta_reviews": 156,
     "operator": "Grecos Holiday",
@@ -3489,7 +3575,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSASOD/9f497f272e560c67b0c1539ca6582f8ecf287ed89299cd4204fe4465c04b2ef4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSASOD/0e7b409732afce0b29547dbaf65d4e306ad4a62c34277a2b7cc239511efaad6d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,tigaki/astir-odysseus/pWhD_j3DW_sAh5xOIr5kWIAAogSclUt3Sp0_wIGeyLLbU6TMtoPK6lmcuJOavytsp-8NIqBEdSQ1Mwyqy_2AZI0Y4BUEFY7ydgA3I_FwcVAFwDWAVWAh3cAQ8cQNIEW5aAAVKrSFMAXv8zYe1DSwABuqWfAQ2tsLMIIABRvvrd8aUBARJjAQJjAQIGZFHqWw/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,tigaki/astir-odysseus/pWhD_j3DW_sAh5xOIr5kWIAAogSclUt3Sp0_wIGeyLLbU6TMtoPK6lmcuJOavytsp-8NIqBEdSQ1Mwit6_2AZI0Y4BUEFY7SdgA3I_FwcVAFwDWAVWAh3cAQ8cQNIEW5aAAVKrSFMAXv8zYe1DSwABuqWfAQ2tsLMIIABRvvrd8aUBARJjAQJjAQIGkfiCIQ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3313,
     "operator": "Grecos Holiday",
@@ -3522,7 +3608,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOAEBL/7caf6d6a80272ea3ff8dd46300b07bcac391fcc46c5143999331c791650320f9.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOAEBL/e92f0f1c3a8cf1cc2de302c3b742735d76ecc417ca32a0c030fa71e42e665c7a.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kolymbia/atlantica-aegean-blue-14/p9mWQuOY3OLRLGobc99A28AAoghPKMetBQN4bwfbDzudonJR_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwyqy_2AZI7I4BUEFY1ydgA3I-FwcVAFwDWAVWAh2GAg8dQKcEXsD8AVsQUoETUwBh3DBLAAGb0Z8BDcuEswggAFGTiZPt3gEBEmMBAmMBAhHI1gRa/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kolymbia/atlantica-aegean-blue-14/p9mWQuOY3OLRLGobc99A28AAoghPKMetBQN4bwfbDzudonJR_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwit6_2AZI7I4BUEFY1SdgA3I-FwcVAFwDWAVWAh2GAg8dQKcEXsD8AVsQUoETUwBh3DBLAAGb0Z8BDcuEswggAFGTiZPt3gEBEmMBAmMBAhGuzXkl/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 3642,
     "operator": "Grecos Holiday",
@@ -3555,7 +3641,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/1366/d74bdc7ff38a4004bb72b6f6bd8257ca76f6a7122a6b9c779fd380578fe31da4.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/1366/92d03fe4d4016d679dcdbb4dc8d8a7cbcdaae84cce962a2212ce73365c6aec4b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,analipsis/stella-palace/pcgWDYHHzsg24rsZzKX92XAAogBxdCzFCvBtwu3zPZ-WGBrwAAAACnzQQAvs0EAAcAAAAqBFdFWlkwyqy_2AZIlo8BUEFY9ylgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxHiBkDLdkyCL08AS-WWAVAAG6-JBB3wygwgFw28gcIJARJjAQxjAQIL0henGw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,analipsis/stella-palace/pcgWDYHHzsg24rsZzKX92XAAogBxdCzFCvBtwu3zPZ-WGBrwAAAACnzQQAvs0EAAcAAAAqBFdFWlkwit6_2AZIlo8BUEFY9SlgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxHiBkDLdkyCL08AS-WWAVAAG6-JBB3wygwgFw28gcIJARJjAQxjAQILKlUpnA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 3754,
     "operator": "Coral Travel",
@@ -3588,7 +3674,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KVAALGO/79753208a53e75ccfeeb216f57986a6a74b3db7f912902940f1012b0a0f90cee.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KVAALGO/796c982f6e0c924e82b4acffd8ffe55bed1dbe7458d893318ff4b87c0007c556.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,thassos,chrissi-ammoudia/alexandra-beach-golden-thassos-boutique/pZCF0JEB-cvSv7M8TbbEc1AAogg8t4ugF0XKblP4XkHL3ngdgzUdUQTzFcXcaX0wS4VY4qBEdSQ1Mwyqy_2AZI2o8BUEFYnyhgA3I-FQcXAFgIVgJcAh15DxVAugVbioMBUsFJUwBe9S9h7UNLAAG555UBDbDuvAggAFG3xeaTqQEBEmMBAmMBAgsJZ3Mq/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,thassos,chrissi-ammoudia/alexandra-beach-golden-thassos-boutique/pZCF0JEB-cvSv7M8TbbEc1AAogg8t4ugF0XKblP4XkHL3ngdgzUdUQTzFcXcaX0wS4VY4qBEdSQ1Mwit6_2AZI2o8BUEFYnShgA3I-FQcXAFgIVgJcAh15DxVAugVbioMBUsFJUwBe9S9h7UNLAAG555UBDbDuvAggAFG3xeaTqQEBEmMBAmMBAgv3YsWJ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 981,
     "operator": "Grecos Holiday",
@@ -3621,7 +3707,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10767/98aad1d4678b7aab4c7749a2bcd60831dbcda384faf53cbf573d4002119b39c7.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10767/3c86285052cabf192db22958132f5339255fc64634ff86ffdb9c043e36ee4b29.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,platanias/porto-platanias-beach/pNZXQZ0eM34AsPemUFNrSaAAognKLY8qmzW7brp_3dmgAyhfa4aP0B_--irxa1h1IMoMsqBEVDQ1gwyqy_2AZI-I8BUAFYnyhgAmoCQUlyIBwRj1SrBPvZGbkEMRj0rTUbiIZCAYa0xMECAhJjAQIM3SyKCg/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,platanias/porto-platanias-beach/pNZXQZ0eM34AsPemUFNrSaAAognKLY8qmzW7brp_3dmgAyhfa4aP0B_--irxa1h1IMoMsqBEVDQ1gwit6_2AZI-I8BUAFYnShgAmoCQUlyIBwRj1SrBPvZGbkEMRj0rTUbiIZCAYa0xMECAhJjAQIMSTKRlQ/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 3.9,
     "ta_reviews": 1586,
     "operator": "Ecco Holiday",
@@ -3654,11 +3740,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116417/2dbc49931496ff773b6f5c170d73875cd7c30f55f7123a9f8f2cdf782beff9db.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116417/156961193854b082b0de99b9ad3e0b0d0a89b80e5091502edc1134d35776d7f1.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ixia/sentido-ixian-grand/psYvW7xZeuLze298NZqFjkAAoghPHJCMcO4veGhOqDi0VWPfoGu8RgEfZcFLENkXqPfFYqBEVYSU0wyqy_2AZIhZABUAFYtytgAWoCQUlyHhwRwY0HuQSr4kurBBAb-_pFGJyERgHH76LVDQMAY6EIKMI/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ixia/sentido-ixian-grand/psYvW7xZeuLze298NZqFjkAAoghPHJCMcO4veGhOqDi0VWPfoGu8RgEfZcFLENkXqPfFYqBEVYSU0wit6_2AZIhZABUAFYtStgAWoCQUlyHhwRwY0HuQSr4kurBBAb-_pFGJyERgHH76LVDQMAY7c3_00/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 4204,
     "operator": "Exim Tours",
     "_resolved_hid": "the-ixian-grand-ex-sentido-ixian-grand"
+  },
+  {
+    "hotel_name": "Atlantica Dreams Resort",
+    "price": 18559.0,
+    "dates": "2027-07-09 - 2027-07-16",
+    "checkin_date": "2027-07-09",
+    "checkout_date": "2027-07-16",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/RHO56/a68bc5b487ee51921d0f49f0c12d3e55f29783bc8afc3cd19e9694ea48b998d3.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/RHO56/a68bc5b487ee51921d0f49f0c12d3e55f29783bc8afc3cd19e9694ea48b998d3.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/a68bc5b487ee51921d0f49f0c12d3e55f29783bc8afc3cd19e9694ea48b998d3.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/cda95eae4e6d8bbba6a66a2a9a6f3ee14d165a48eb6df51988b181b1153b0173.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/d17e73cbb8bda9219c3dc053cad47c4fc437a7623a5bab6434bf7fc61573e15b.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/906d1a869378f337197492e28d5651272d5e810e249b89113b4ae0fb5ca6e7c1.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/668674724935babc7606d40134e8fd317399845dc5c4c7adab2167b89b5d6d97.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/3956e2b62a1aad5dddae6dc0b620dd1654b999d2f0b5562f966351dce5f3d7ff.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/a29745336682fa9669b3f525e7cd30c3cf61526bab949b4a1761fa7957359c74.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/021942be3cacd984ac3c812849409e0bc36dca5f166e165d901c6d73743d3252.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/e97fc02c067ae51c428bb5f286b91c0e9637eefef249d3ffa0e85c0b00342857.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/346c26955aab8de875f792d9883c3c8ce43dbba91d70d91b8544bad7c33498f2.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/a68bfa67c0e1edc935f1138370ba8ff4636b665ee1cd646216900f52f822a499.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/RHO56/3af1d41f7e95e5076d7203d1a44f4161b4e5d73135efb18817623b828de89619.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kolymbia/atlantica-dreams-resort/pvTtpHWa3xehPESCDFg4p0AAoghABF3AhD5Dy8AHtvSvEYfQ2JdZ1_OSidw15fP33-CyEqBFRPUFQwit6_2AZI_5ABUEFY_ShgAnI0HQEPABUGFwBcA1gFVgJAygZbpYUBXpt3UpETUwBL3DBhAA3t1dIJIABRhYKtDAINYwECC_Vboxs/?operator=TOPT&adults=2&children=2020-08-12",
+    "ta_rating": null,
+    "ta_reviews": null,
+    "operator": "TOP Touristik",
+    "_resolved_hid": "atlantica-dreams-resort"
   },
   {
     "hotel_name": "KING MINOS RETREAT RESORT & SPA",
@@ -3687,7 +3806,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6963/753c2ffe1d739439a68a4cf52c009007678aecbaf05177e51e6e6f8787c3f3e8.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6963/ed4554db464960389e00ddc229f91e947167505df619df700ef5f3ecf58c3fba.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/king-minos-palace/p9E5Wt9ACf0fBP1o3N3GT8AAogxOoc0k5RjTs-bKgxLY_5pgAAAACmzQQAvc0EAAcAAAAqBFdFWlkwyqy_2AZIhZEBUEFYzyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFwYWABLtAxG_MkDuSkyCL08AS-WWAVAAHZ7UECAXG4XMMg2xtY8JARJjAQ1jAQIM61Q5cw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/king-minos-palace/p9E5Wt9ACf0fBP1o3N3GT8AAogxOoc0k5RjTs-bKgxLY_5pgAAAACmzQQAvc0EAAcAAAAqBFdFWlkwit6_2AZIhZEBUEFYzShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFwYWABLtAxG_MkDuSkyCL08AS-WWAVAAHZ7UECAXG4XMMg2xtY8JARJjAQ1jAQIMIAQOSA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 934,
     "operator": "Coral Travel",
@@ -3720,7 +3839,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERLAGU/7871e03d9a11bf87824cee08222bc881c5403958b96754a6400ea30d0154143b.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERLAGU/9a4fb811ce4b6ceb9a6942aaee34e2b10dcb7dd2723c6a5a7cf9b4d75da3ed37.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/mitsis-laguna-resort-spa/p3Riw7ftTdBazPP2DKuJ1XAAogByxIvwdOT4lPCaRrwL6xAEH9PWCLurantnmcCPY705gqBEdSQ1Mwyqy_2AZIs5IBUEFYhyhgA2oDMDY1agMwOTRyPZ0BjwEVBxcAWAhWAlwCQMgGW6RxU6Q4UgBe-FJL7UNhAAHhv5sBIIeWtwgNAFHOucuNjQEBEmMBAmMBAgvKOMKM/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,anissaras/mitsis-laguna-resort-spa/p3Riw7ftTdBazPP2DKuJ1XAAogByxIvwdOT4lPCaRrwL6xAEH9PWCLurantnmcCPY705gqBEdSQ1Mwit6_2AZIs5IBUEFYhShgA2oDMDY1agMwOTRyPZ0BjwEVBxcAWAhWAlwCQMgGW6RxU6Q4UgBe-FJL7UNhAAHhv5sBIIeWtwgNAFHOucuNjQEBEmMBAmMBAgvnvbjp/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 5090,
     "operator": "Grecos Holiday",
@@ -3753,7 +3872,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6819/efa2e26ce0145fef64c83c48caa1ae533977da17c5df3927c7a1ba4c5306c9fb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6819/2a3e28c2bbb1d919c73d7ab4c7f8ff7eebd92fbaf08362618f4031a5876cacac.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,dassia/grecotel-lux-me-daphnila-bay-dassia-10/pBN2ve6TkVaIEf-6xfcP-EAAogCDL38yMxt-kJA9vmr5n9TgAAAADwzgQACM8EAAcAJAAqBFdFWlkwyqy_2AZIuZIBUEFY7ydgA2oKU21hcnR3aW5nc2oEMDAwMGoEMDAwMGoEMDAwMGoEMDAwMHJAngGTAZQBlQGYAR8AHAECABYEFwIS7QMRrzFM10hPAECnA0vnxQFQAB3o1hAgGBvl7X4NgpHDCAESYwEMYwECC1w9BVg/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,dassia/grecotel-lux-me-daphnila-bay-dassia-10/pBN2ve6TkVaIEf-6xfcP-EAAogCDL38yMxt-kJA9vmr5n9TgAAAADwzgQACM8EAAcAJAAqBFdFWlkwit6_2AZIuZIBUEFY7SdgA2oKU21hcnR3aW5nc2oEMDAwMGoEMDAwMGoEMDAwMGoEMDAwMHJAngGTAZQBlQGYAR8AHAECABYEFwIS7QMRrzFM10hPAECnA0vnxQFQAB3o1hAgGBvl7X4NgpHDCAESYwEMYwECC25una4/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Coral Travel",
@@ -3786,7 +3905,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118207/883df98e0248f6744a9bbe16860d319e654834f40ca4f3a41a1881d28d09e042.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118207/0758c9db31dfadc11f18f233b6e306fe50770f75ad827ff9520207117ee0c992.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kolymbia/atlantica-holiday-village-rhodes-11/p8kwDMD2abjPqnRT8nMJ7xAAogEaEmHCA3iulke9jfpWPVTUizRXSfGtrwBaAEV4p-2QYqBEVYSU0wyqy_2AZI6ZUBUAFY_yhgAmoCQUlyIRwRv5sHuQSN10urBBYbtPFCGL-NSAHuvrTKDQISYwECC2y7qmc/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kolymbia/atlantica-holiday-village-rhodes-11/p8kwDMD2abjPqnRT8nMJ7xAAogEaEmHCA3iulke9jfpWPVTUizRXSfGtrwBaAEV4p-2QYqBEVYSU0wit6_2AZI6ZUBUAFY_ShgAmoCQUlyIRwRv5sHuQSN10urBBYbtPFCGL-NSAHuvrTKDQISYwECC6iru3c/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Exim Tours",
@@ -3819,7 +3938,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118092/7b49d7a5a23c26bfb5b65836f7d28105c6ccc870dc1dd3f34adf2af899aebad9.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118092/231d81ba3cf87f415ec61a32be76c0030a6405e9afd05092bc8c7f5549cf7855.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/mitsis-faliraki-beach/pgMPo9887bX0OAfWCB04azAAogU-BFVZZVH6TUz_oUwac4EfoGu8RgEfZcFLENkXqPfFYqBEVYSU0wyqy_2AZIzZYBUAFYtytgAmoDVUFJciEcEcyaB7kEoNVLqwQQG_ToQhiom0gBo-27yg0CEmMBAgusB1nq/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/mitsis-faliraki-beach/pgMPo9887bX0OAfWCB04azAAogU-BFVZZVH6TUz_oUwac4EfoGu8RgEfZcFLENkXqPfFYqBEVYSU0wit6_2AZIzZYBUAFYtStgAmoDVUFJciEcEcyaB7kEoNVLqwQQG_ToQhiom0gBo-27yg0CEmMBAgtP3zgP/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 3153,
     "operator": "Exim Tours",
@@ -3852,11 +3971,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116759/084089a87cdf843af44582c5cc201925a1ef3f0d15956e8553f19d0643c2558c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116759/3fa16f83acf1631dc040d5345f1b689baadc04aef4695b2014fda01708104c66.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/anemos-luxury-grand-resort/pkVGWby8MKHWs2zIDh768XAAog6198QHf466ou3Vr4Mv6T5kFOEs1AgpLxyLC33hAUfrkqBEVYSU0wyqy_2AZInZcBUAFYlylgAmoDQUkrciEcEZeQB6sEz_hLuQQWG-DwTRjRm1ABjsLipQ8CAGMBAwzQWJYr/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/anemos-luxury-grand-resort/pkVGWby8MKHWs2zIDh768XAAog6198QHf466ou3Vr4Mv6T5kFOEs1AgpLxyLC33hAUfrkqBEVYSU0wit6_2AZInZcBUAFYlSlgAmoDQUkrciEcEZeQB6sEz_hLuQQWG-DwTRjRm1ABjsLipQ8CAGMBAwykRbvC/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 2223,
     "operator": "Exim Tours",
     "_resolved_hid": "anemos-luxury-grand-resort"
+  },
+  {
+    "hotel_name": "Arina Beach Resort",
+    "price": 19449.0,
+    "dates": "2027-07-17 - 2027-07-24",
+    "checkin_date": "2027-07-17",
+    "checkout_date": "2027-07-24",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/HER368/f2626cde8dde3745a40573042cba88bcf0cfe8187cca0b1061e4b3c6d581f3c5.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/HER368/f2626cde8dde3745a40573042cba88bcf0cfe8187cca0b1061e4b3c6d581f3c5.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/f2626cde8dde3745a40573042cba88bcf0cfe8187cca0b1061e4b3c6d581f3c5.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/dab64fc73a3561d5d03ee2cba3f78e52f9d73a705a589d4cc0d0fda25c3406ee.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/77133eec080e09e349cbf0aad70033b2452043556c576743d0b5df9823150960.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/dd95127c5c7e010fd68b235d009feb7c2aa5219c81845f99b961ebe5c5115a05.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/71bd480125e8609b4d49f83b46ff1f6a5b3ee8f8836a40f0a8074c580366bc42.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/e761e771364d4c6a257d81e588047d2300b5b176d232e7ef03c64a197dc1cc4e.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/6deb5f59c8d31abe58e452343fbf7905a64881bb486cdbac21aefc2d4d886d19.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/b932a3d7db303e3e87a1fd8ff6723a963c7002c2ad291997c9c09f1cb0c954dd.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/e09ef99a65833edb23adc2c7da8378df2d8c3407d4f672136522c27a9503b46d.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/5a424ef0ef77985117fa83d3ea5eda30bb3ce90f17a26ea588b4c3436c0ad1d7.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/d68756d973e9b4c401f1e57d2c0dda0137a82a2e36d59efd8aecdfec3dbee2ce.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/HER368/c77630066516ccb2343690cb23eb667437dc0a392de6996c4ec2bdfdabeb200c.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,kokkini-hani/aquis-arina-sand/pBxYaIR4_nHfWDUqildg6-AAogdKyjRIukuCcyu4W18kNLvCCgrlQzYlmrpBGrfZIyKu0qBFRPUFQwit6_2AZI-ZcBUEFYvSpgAnI1HQEPABUGFwBcA1gFVgJAygZbl4ABUrEpUwBe-FJL7UNhAA311dIJIABR09im7AMCDWMBAgu9ZcLn/?operator=TOPT&adults=2&children=2020-08-12",
+    "ta_rating": 4.8,
+    "ta_reviews": 1140,
+    "operator": "TOP Touristik",
+    "_resolved_hid": "arina-beach-resort-ex-aquis-arina-sand"
   },
   {
     "hotel_name": "Hotel Mitsis Selection Blue Domes",
@@ -3885,7 +4037,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSBLDO/b257b47f9fbd3c1d89a1b7221c3fcaa79990e432a8595e13d8f30eda2e7366ea.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/KGSBLDO/071f508865be9b89258291113a4887ca279ff6b4d77d483e55bf931bac311e2f.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamaina/mitsis-blue-domes-resort/pHpNZLOGTYW_FWyPcVrSYrAAogmLpuL5kfjuWsWVfUk92T8IhdBdh5v0hrdWpBexhU43kqBEdSQ1Mwyqy_2AZInpgBUEFYlylgA3I_FQcXAFgIVgJcAh3bAQ8cQNEEW-aFAVLbQlMAXv8zYe1DSwABjpqUAQ3gu74IIABRhp3g8aUBARJjAQJjAQIL1fHKTQ/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kos,kardamaina/mitsis-blue-domes-resort/pHpNZLOGTYW_FWyPcVrSYrAAogmLpuL5kfjuWsWVfUk92T8IhdBdh5v0hrdWpBexhU43kqBEdSQ1Mwit6_2AZInpgBUEFYlSlgA3I_FQcXAFgIVgJcAh3bAQ8cQNEEW-aFAVLbQlMAXv8zYe1DSwABjpqUAQ3gu74IIABRhp3g8aUBARJjAQJjAQILYQ8_-Q/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.4,
     "ta_reviews": 6614,
     "operator": "Grecos Holiday",
@@ -3918,44 +4070,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/7370/9b57305c1fecbbd6f7f0bb762b5e5c7b1923f4119a4f92aec223b6b391f8fc37.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/7370/a5d05a33ef818c8b1f9f58c94598a6c1df200b9f6140d08d4481b6c11bfa2683.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/pilot-beach-resort/pl_1WhPG0BI_yVbzq-h0RpAAogwxygJlNmDMmHL5Bvz8YiAwAAAAAlzgQAP84EAAcAAAAqBFdFWlkwyqy_2AZItJgBUEFYhyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxHWNUDXR0yCL08AS-WWAVAAG6qFDB3zzwQgGg2xgMIJARJjAQ5jAQINQ3eVvw/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/pilot-beach-resort/pl_1WhPG0BI_yVbzq-h0RpAAogwxygJlNmDMmHL5Bvz8YiAwAAAAAlzgQAP84EAAcAAAAqBFdFWlkwit6_2AZItJgBUEFYhShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxHWNUDXR0yCL08AS-WWAVAAG6qFDB3zzwQgGg2xgMIJARJjAQ5jAQINySOhig/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 2505,
     "operator": "Coral Travel",
     "_resolved_hid": "pilot-beach-resort"
-  },
-  {
-    "hotel_name": "Arina Beach Resort",
-    "price": 19537.0,
-    "dates": "2027-07-17 - 2027-07-24",
-    "checkin_date": "2027-07-17",
-    "checkout_date": "2027-07-24",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/118735/ab59d6c861928edd5213de0199b688fca7dfe175a151b52c303b9743e1384611.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/EXIM/IMG/118735/ab59d6c861928edd5213de0199b688fca7dfe175a151b52c303b9743e1384611.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/ab59d6c861928edd5213de0199b688fca7dfe175a151b52c303b9743e1384611.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/5f8cb7c812bd9e7712a600caae09f486efe086e6632e6455b860175fcafa9dee.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/88e1481af1f204287a0f9627d0eb5a244c4ddc7b99db359a552e3515cb549795.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/6d7e66ed54a6432632191d6c6adffb07f1929f3ecc8d8815da0f51ca67bf9d36.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/ca3464f93658581e5df6d6f29dd5e9c4d4e7d417f16e43b33b05ae71fc5cd866.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/39cf0ddcf18b93eaf4422b1a818be38bda6fcf7041c19ad80480964605e51822.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/5fa3db923f2b883b484eb9ac3a4134d1d02976835b69465ea8bd228d8a5a2a2d.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/c51a1f029f9d73475dbd3315e4cb79adbd6d3b3eaa77d57aeac9fc1ac60fee44.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/223d480b8225e640add9c3d033f99a081b79d4a5cc3708748d88b4596d62cb5c.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/83663c6bb00b0af0aed0ebccce0b10a7e65c387dbe5dcd61b16be198637f6f7e.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/a87c4cf59bfce9b1ac9f59ed583d9cf18c8bd2ab00ad8708d6f929fba4da049e.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/118735/daceb03d218b7b51e70eeaaafe6404cd18f95ce0dd884dec6b9edd9384037586.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,kokkini-hani/aquis-arina-sand/pI_gV6nIPrsCd2IyUL9lb1AAog42aToJqTaTyU3dgAfRboqBCgQWIg85kt7XLHE71LNnUqBEVYSU0wyqy_2AZI0ZgBUAFYvypgAmoCQUlyIRwRz58HqwSY6Uu5BBYbgqtDGKzrRwGf7cnODQISYwECC2Vq9Ss/?operator=EXIM&adults=2&children=2020-08-12",
-    "ta_rating": 4.8,
-    "ta_reviews": 1140,
-    "operator": "Exim Tours",
-    "_resolved_hid": "arina-beach-resort-ex-aquis-arina-sand"
   },
   {
     "hotel_name": "GEORGIOUPOLIS SUITES",
@@ -3984,7 +4103,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/50041/9697e34d49ef614af5bdc0edb15f3651a547915c162bc643815010026698ab18.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/50041/6007743c67b26640a4e6295f0da6d2a82c20c4077775f35333ebb106720bc4ed.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/georgioupolis-suites-9/pS-tS_1pbDR4Loks3Qr6YKAAogYYiYM05w387jJf33_ez2WgAAAACmzQQAvc0EAAcAAAAqBFdFWlkwyqy_2AZIrZkBUEFYzyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwACARwAFgQXAhLtA0CtfU-CL0wAS-WWAVAAEfE_G8fAAh3m0w0gFw22gcIJARJjAQ1jAQIMflOrPQ/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,georgioupolis/georgioupolis-suites-9/pS-tS_1pbDR4Loks3Qr6YKAAogYYiYM05w387jJf33_ez2WgAAAACmzQQAvc0EAAcAAAAqBFdFWlkwit6_2AZIrZkBUEFYzShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwACARwAFgQXAhLtA0CtfU-CL0wAS-WWAVAAEfE_G8fAAh3m0w0gFw22gcIJARJjAQ1jAQIMxPnEag/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 37,
     "operator": "Coral Travel",
@@ -4017,7 +4136,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/SMIDOR/aa4d539983f10705db260703abb871db51fbf48b45ae27c79453839b4647871c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/SFPL/IMG/SMIDOR/0f6e38a3615715699c635cd1da9b1f9e67dbf274423302ec296de601ee5b3f26.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,samos,pythagorion/doryssa-seaside-resort/p2BnrRhyCPBcpt-J2Hl30AAAogh6Oi6o1QrghVeWEHuXAF5W60XQa8boU5xonzy9VUv0oqBFNGUEwwyqy_2AZI150BUEFY7ydgAnIoCwIVBSIEQJ0DEo0EDbqV1Qlcq9f7Clup2_DtAlGI6Om2AwISYwECCwcZba8/?operator=SFPL&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,samos,pythagorion/doryssa-seaside-resort/p2BnrRhyCPBcpt-J2Hl30AAAogh6Oi6o1QrghVeWEHuXAF5W60XQa8boU5xonzy9VUv0oqBFNGUEwwit6_2AZI150BUEFY7SdgAnIoCwIVBSIEQJ0DEo0EDbqV1Qlcq9f7Clup2_DtAlGI6Om2AwISYwECC3nQxrE/?operator=SFPL&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 1045,
     "operator": "Sun&Fun",
@@ -4050,7 +4169,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/21095/7bedefb48387501b0ba9aad9e925773a3b60b536d6f5deafd1e5e2f12708c500.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/21095/19ef70f72354d99de2ad3ca8d8f7e5d0e57e8b649a470ad9e027b18b953d764c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kallithea/kresten-royal-villas/p8SeE_8j4ke_scF_f3PuaUAAog_4BZUZxJwkRoq3Prfy46TGTchCR36Y9s8a1ESLM_UYsqBEJWQkUwyqy_2AZImp8BUAFYtytgAmoDVUFJciEcEeekARvegEQYhrceuQSxgSarBAEBn6zw4gQCEmMBAgsp8r3j/?operator=BVBE&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kallithea/kresten-royal-villas/p8SeE_8j4ke_scF_f3PuaUAAog_4BZUZxJwkRoq3Prfy46TGTchCR36Y9s8a1ESLM_UYsqBEJWQkUwit6_2AZImp8BUAFYtStgAmoDVUFJciEcEeekARvegEQYhrceuQSxgSarBAEBn6zw4gQCEmMBAguL51oJ/?operator=BVBE&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 3356,
     "operator": "Best Reisen",
@@ -4083,7 +4202,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CFUCOBO/1410ab910cf4c2f5d06a715bf186704235d0b9139db5d11eef65535da7cc8298.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CFUCOBO/2fd8e02e49a622373b849cc2e681dc4ff66a20dc7df4fb537c3cd267c3e39e7c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,acharavi/gelina-village/ps2ePBwOsTEIjCXsQdT8RLAAog5Y5sMOC-YSnPrid_4D98TYqK3hzlGMizy9UjykdcptIqBEdSQ1Mwyqy_2AZIrZ8BUEFYzyhgA3I9FQcXAFgIVgJcAh2aAg8UQJoEUp93UwBb9wheqnxh7UNLAAGikpMBDcnDvwggAFGx4-PmZAESYwECYwECC3iB4jo/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,acharavi/gelina-village/ps2ePBwOsTEIjCXsQdT8RLAAog5Y5sMOC-YSnPrid_4D98TYqK3hzlGMizy9UjykdcptIqBEdSQ1Mwit6_2AZIrZ8BUEFYzShgA3I9FQcXAFgIVgJcAh2aAg8UQJoEUp93UwBb9wheqnxh7UNLAAGikpMBDcnDvwggAFGx4-PmZAESYwECYwECC6ZHR_c/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 533,
     "operator": "Grecos Holiday",
@@ -4116,7 +4235,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9571/6c2f02cb9d1adfa9ff0da2628b0a1f1e230f54139886e313457d3d4863419b17.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/9571/6e9b15777369b610812ef2782a4748b37acef1d89b56197fa38e26f487ef21fb.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,kato-gouves/gouves-park-holiday-resort/pKTZ-W6vtobNbqFz5Rtvw1AAogvHNTKdJ0VrqPGg8XB6lZDBDTplN5fDPrTf-Y1psvjt4qBEVDQ1gwyqy_2AZI3J8BUAFY7ydgAmoCQUlyIBwR40q5BJLlGasEERj5_y8bh89CAdewjZcCAhJjAQILtJtcgg/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,kato-gouves/gouves-park-holiday-resort/pKTZ-W6vtobNbqFz5Rtvw1AAogvHNTKdJ0VrqPGg8XB6lZDBDTplN5fDPrTf-Y1psvjt4qBEVDQ1gwit6_2AZI3J8BUAFY7SdgAmoCQUlyIBwR40q5BJLlGasEERj5_y8bh89CAdewjZcCAhJjAQILT2OkwA/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 3713,
     "operator": "Ecco Holiday",
@@ -4149,11 +4268,44 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10750/861663bb95d30074bb93ced6fff10ec9ac924b230abdc88a78a6d6b8e3d7345c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10750/2e3ba7163757e449f433c3b59caafa2c1481085e2db83c701f17bee1172b28e1.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,analipsis/lyttos-beach/phhHrU-gkCBHvZkBZZSrtiAAogK7k_Uq5Re1IShqA_DUn_Gb1HO0YD4V2XWB4Gfv2wUcQqBEVDQ1gwyqy_2AZIpKABUAFYvydgAmoCVUFyIBwR_lO5BJncGasEARjwrTUbyYFCAZT23MECAhJjAQIMvft0Lw/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,analipsis/lyttos-beach/phhHrU-gkCBHvZkBZZSrtiAAogK7k_Uq5Re1IShqA_DUn_Gb1HO0YD4V2XWB4Gfv2wUcQqBEVDQ1gwit6_2AZIpKABUAFYvSdgAmoCVUFyIBwR_lO5BJncGasEARjwrTUbyYFCAZT23MECAhJjAQIM3y_R-w/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 2690,
     "operator": "Ecco Holiday",
     "_resolved_hid": "lyttos-beach"
+  },
+  {
+    "hotel_name": "Kerkyra Blue Hotel and Spa Elegant colle",
+    "price": 20782.0,
+    "dates": "2027-07-06 - 2027-07-13",
+    "checkin_date": "2027-07-06",
+    "checkout_date": "2027-07-13",
+    "duration": "7 nocy",
+    "duration_nights": 7,
+    "departure_airport": "WAW",
+    "board_basis": "All Inclusive",
+    "stars": 5,
+    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/CFU166/10ae8eb982184edd389cbeb7385401d5fe0473232f7afcbc850684933914ca4c.webp@webp",
+    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/TOPT/IMG/CFU166/10ae8eb982184edd389cbeb7385401d5fe0473232f7afcbc850684933914ca4c.webp@webp",
+    "gallery_photos": [
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/10ae8eb982184edd389cbeb7385401d5fe0473232f7afcbc850684933914ca4c.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/7435b3d83f47c388f8f3ddc0dac1e2e48bd6ed599228f4482a5ca8016c7cac4f.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/7e12bc1f8214b9e8ba2709722948d5ce50489df126c40924926a5ef669a3344b.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/83a700a7a2d0282cd14d58bc6c9951a614fc2b407bec0baf93514f59f0e621a2.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/5aebba2e6cb3c2b56a495d3d8b00e60734b2b678a9be7f440ebd5b3d100d05f8.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/121bfc71e2cc38ae90edc7adbd276f6307bd9e44c40887ec30012369c0d03051.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/6cb66513c6c460b2995bed955dcc06ae828d5f707f47796f2f671bf1fba000de.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/27eca2193f175389f9a17e143a3c7a6e2ae85d8f2ca0573cdd522c5322db1cf8.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/98500029ebcb3391a1b5e0ed9b9eace5021d8fa15b29dff8211d7345fc349599.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/abe3afb9466ae8d865f99420b0696537b23d96e4043c0d7a974b86ed94e344c7.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/db79f4fffd30b7eacc4a8126550b5bf3ebba422921acb947166793bb1e0c3ef3.webp@webp",
+      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/TOPT/IMG/CFU166/af8e62bb069d75a98f85e02f16dd318a5a865039f1248d956e6e205717bde0fb.webp@webp"
+    ],
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,alykes/louis-kerkyra-golf/pZs6GkjYV9E20HPnAfAUcJAAognwLLpGNTnIoNr-3LjDA_Z6UWsiVEZrfaRPv0tfrUbkwqBFRPUFQwit6_2AZIrqIBUEFYtShgAnI0HQEPABUGFwBcA1gFVgJAygZTn3dSAFuCB16ffkvtQ2EAIOrV0gkNAFH844DdAgINYwECCyBAoqM/?operator=TOPT&adults=2&children=2020-08-12",
+    "ta_rating": 4.5,
+    "ta_reviews": 3135,
+    "operator": "TOP Touristik",
+    "_resolved_hid": "kerkyra-blue-hotel-and-spa-elegant-colle"
   },
   {
     "hotel_name": "CRETA MARIS RESORT",
@@ -4182,44 +4334,11 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6916/c82f2db0bf15216631e3f2559fb6e3d371f943d78bb14fdec2a7babbbb400d23.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6916/0b01f0950cf442f5456838a74a925469024ce51d1fbb0237033991d84c2e9479.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/creta-maris-beach-resort-ex-terra-maris/pbMukWCWVvAaxuxUh3ggY5AAogEcCnsYD1G1G1nA7CVtpjTAAAAACnzQQAvs0EAAcAAAAqBFdFWlkwyqy_2AZI06IBUEFY9ylgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj-eAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxGQMkCdS0yCL08AS-WWAVAAG79_HeDUDyAXDbyBwgkBEmMBDGMBAguDLTW-/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,hersonissos/creta-maris-beach-resort-ex-terra-maris/pbMukWCWVvAaxuxUh3ggY5AAogEcCnsYD1G1G1nA7CVtpjTAAAAACnzQQAvs0EAAcAAAAqBFdFWlkwit6_2AZI06IBUEFY9SlgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwcj-eAZMBlAGVAZgBHwAcAQIAFgQXAhLtAxGQMkCdS0yCL08AS-WWAVAAG79_HeDUDyAXDbyBwgkBEmMBDGMBAgsJGosG/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 6668,
     "operator": "Coral Travel",
     "_resolved_hid": "creta-maris-beach-resort-ex-terra-maris"
-  },
-  {
-    "hotel_name": "Kerkyra Blue Hotel & Spa Elegant collection by Louis Hotels",
-    "price": 20841.0,
-    "dates": "2027-07-13 - 2027-07-20",
-    "checkin_date": "2027-07-13",
-    "checkout_date": "2027-07-20",
-    "duration": "7 nocy",
-    "duration_nights": 7,
-    "departure_airport": "WAW",
-    "board_basis": "All Inclusive",
-    "stars": 5,
-    "main_image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/BVBE/IMG/20444/15898e3366b9d301280b8f55a12b2543445e1f5be4288dfff6b765cce026c5d5.webp@webp",
-    "image_url": "https://cdn-1.fly.pl/_/rs:fill:400:300/plain/BVBE/IMG/20444/15898e3366b9d301280b8f55a12b2543445e1f5be4288dfff6b765cce026c5d5.webp@webp",
-    "gallery_photos": [
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/15898e3366b9d301280b8f55a12b2543445e1f5be4288dfff6b765cce026c5d5.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/4456315a42f5526746505447a4e1cf84b8895fde7af977f9958ab6f71e60a359.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/e8838665d7f318f6a9fe8feece6610bd6d80e714e2c30fb41684e58787bb6c72.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/002cffb8b1cd8c2405ce7578989acd37afaaf18e70b7af26c17cfc283e0c8731.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/abce763e28003dca7fe3f2137c907c79286fdc8cdc591f0f85afa7d035e469b7.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/b018e77d751665bea3ff7fb070df900a452cb55d32365e4c48d6e5e9f4186679.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/f1c6f5a16284722549b04a3ab46f0b7dbdb8ac527005b6053d92e0f129790770.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/447fb100f99d13a23234d19c7d6d0508e9a1ce0e95a0ebf166aa4dad85b70abc.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/0373325240b1c46d6139d7110b1b7734fa55370a50776b52846a82135d774100.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/12e2702c13419a7e143e150b7d1d84930a42fa727f4433d5c2026ffba60c507b.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/e34d7b8c49f2a350386154ce0cb47974544e16c8de8cfa02324e6c1700caf157.webp@webp",
-      "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVBE/IMG/20444/935dd970357c3b311c25252a24347029bf422e149e25861e4d0759e6ec414a2c.webp@webp"
-    ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,alykes/louis-kerkyra-golf/puF2bzCv4TgNq-Bv3g3rorAAog7ghIzepBgQ1Bnp_q3O76p5GCIcTam0mlpMi2VTZAhm0qBEJWQkUwyqy_2AZI6aIBUAFY3ylgAmoCQUlyIRwR3J8BG5THSRjynB-5BKWfIKsEDwHXn_3GBQISYwECCyk8A3s/?operator=BVBE&adults=2&children=2020-08-12",
-    "ta_rating": 4.5,
-    "ta_reviews": 3135,
-    "operator": "Best Reisen",
-    "_resolved_hid": "kerkyra-blue-hotel-spa-elegant-collection-by-louis-hotels"
   },
   {
     "hotel_name": "Nana Golden Beach",
@@ -4248,7 +4367,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVPR/IMG/10834/39ba7700e2b751b10cc5b420d7818bfdd606b41fdf81903297f4a3f83000d839.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVPR/IMG/10834/2ba80e7c51d6287947f144da75a4aded050a32469ea7c3fe2b91748833a48ee5.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,hersonissos/nana-beach/pygOfL3WTx2btuAFO4i58bAAogR3Z7MoMJs5-0F-xHpq7QxLld9zg9ilQU5-DMITFlFOkqBEJWUFIwyqy_2AZIyaMBUAFY5yhgAmoNQWxsIGluY2x1c2l2ZXIgHBHSVBvdrggYtNwRqwSarhO5BBMB4pnLugICEmMBAgs5m171/?operator=BVPR&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,hersonissos/nana-beach/pygOfL3WTx2btuAFO4i58bAAogR3Z7MoMJs5-0F-xHpq7QxLld9zg9ilQU5-DMITFlFOkqBEJWUFIwit6_2AZIyaMBUAFY5ShgAmoNQWxsIGluY2x1c2l2ZXIgHBHSVBvdrggYtNwRqwSarhO5BBMB4pnLugICEmMBAgs_-I4Q/?operator=BVPR&adults=2&children=2020-08-12",
     "ta_rating": 4.9,
     "ta_reviews": 4045,
     "operator": "Prima Holiday",
@@ -4281,7 +4400,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERKABE/5bdca1f68868d36611bc784c8992c55e7ec4c234650c05a85a7abda9a111d6ab.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERKABE/2b3835ed2b544a9703189c8cae2673f724d87534cf11d347e8c54c326a308016.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/kakkos-beach/pWqoPAlZxR-hYWkqtUY2gIAAogvNWc1aquLyj2Ml7mAoJmEkH9PWCLurantnmcCPY705gqBEdSQ1Mwyqy_2AZIw6QBUEFYhyhgAmoDMDY1agMwOTRyO50BjwEVBxcAWAhWAlwCQMgGW9KFAVP2I1IAXvhSS-1DYQABxL-dASCklrUIDQBRysvIjY0BARJjAgJjSLewLA/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,ierapetra/kakkos-beach/pWqoPAlZxR-hYWkqtUY2gIAAogvNWc1aquLyj2Ml7mAoJmEkH9PWCLurantnmcCPY705gqBEdSQ1Mwit6_2AZIw6QBUEFYhShgAmoDMDY1agMwOTRyO50BjwEVBxcAWAhWAlwCQMgGW9KFAVP2I1IAXvhSS-1DYQABxL-dASCklrUIDQBRysvIjY0BARJjAgJjVHPGgQ/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 192,
     "operator": "Grecos Holiday",
@@ -4314,7 +4433,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1020541/60d9eec7bd9a80586819b37b1a5398afea135e4f3b11b40a1d4e404dcd4261e9.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1020541/b9fd49353d8a9c62d1bfbd7d645b169bfd666b535f84d9e4ee96a8ab4c21bb07.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ialysos/sheraton-rodos-resort-ex-imperial/pi1nzkzGSmPSokCvZa8goUAAogYryx9nkwAK9Zpe4wbZaqU24EVki7r0So70FjQdcF7E0qBE5LUkEwyqy_2AZI4aQBUAFYtytgA2oFTVBUXzFqBFdBVzBqA1JIT3IeFg4gCgwR8aQ-DYX4lgkPBxuShoNXARJjAQxjAQYLc3pC9A/?operator=NKRA&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,ialysos/sheraton-rodos-resort-ex-imperial/pi1nzkzGSmPSokCvZa8goUAAogYryx9nkwAK9Zpe4wbZaqU24EVki7r0So70FjQdcF7E0qBE5LUkEwit6_2AZI4aQBUAFYtStgA2oFTVBUXzFqBFdBVzBqA1JIT3IeFg4gCgwR8aQ-DYX4lgkPBxuShoNXARJjAQxjAQYLnBkxoA/?operator=NKRA&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 2593,
     "operator": "Nekera",
@@ -4347,7 +4466,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1026893/b3c5256f168123053297c5833cfcb37b4ecb997cae87af12ca436998745e4eee.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/NKRA/IMG/1026893/95427a91bef2697c62419bb8a7e73c82e7a51d41665cce82e4a3e685c52ce14b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,maleme/louis-creta-princess/p2L_Aam5R2r6ZSagQTm19_AAogadetiRe_y_5iuyq4JA-kG1pxg9szi9dxIX9WBLVidMEqBE5LUkEwyqy_2AZItKYBUAFY1ydgA2oIRE9ST0lOVklqA0FMTGoEV0FXMGoDQ0hRchobFg4gCgwRwdY-DaHGlgkPBwESYwEMYwEGC-XJqAc/?operator=NKRA&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-zachodnia,maleme/louis-creta-princess/p2L_Aam5R2r6ZSagQTm19_AAogadetiRe_y_5iuyq4JA-kG1pxg9szi9dxIX9WBLVidMEqBE5LUkEwit6_2AZItKYBUAFY1SdgA2oIRE9ST0lOVklqA0FMTGoEV0FXMGoDQ0hRchobFg4gCgwRwdY-DaHGlgkPBwESYwEMYwEGC478hzM/?operator=NKRA&adults=2&children=2020-08-12",
     "ta_rating": 4.3,
     "ta_reviews": 2627,
     "operator": "Nekera",
@@ -4380,7 +4499,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CFUALLI/7db093e202244dc7354f9b82ddc5a606ab5eadbb636b00d552770c2a07782545.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/CFUALLI/5bb3ba6edda39fd8101d234afbc32db5c28129aa367145e2f2dec0845bfa86d9.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-gordios/aquis-agios-gordios-beach/phkSSAcHDv2BHHWOFn1BYAAAogcI678ZpZyVwNyQS1XCdicHP2olKyiGAo50Ni0ksmSKwqBEdSQ1Mwyqy_2AZIpa0BUEFY7ydgAnI6FwcVAFwDWAVWAh3CAg8aQO4DUp93UwBbxUpe3Dph7UNLAAHIm5MBDZ-6vwggAFHn7t3mZAESYwICY2tsUw0/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-gordios/aquis-agios-gordios-beach/phkSSAcHDv2BHHWOFn1BYAAAogcI678ZpZyVwNyQS1XCdicHP2olKyiGAo50Ni0ksmSKwqBEdSQ1Mwit6_2AZIpa0BUEFY7SdgAnI6FwcVAFwDWAVWAh3CAg8aQO4DUp93UwBbxUpe3Dph7UNLAAHIm5MBDZ-6vwggAFHn7t3mZAESYwICY4pm9DA/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Grecos Holiday",
@@ -4413,7 +4532,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116552/e5dbf0d91ea7242682eb38a206298002d6e4491f2b1d34433aa4ba0cbf45741c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/EXIM/IMG/116552/d1d1f01c2b5729d47cf13cb855bd67c4c81d2306985de889f18f01a6b1fca38d.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,analipsi/lyttos-mare-13/plf1N0qASCcaxanH9hCbRKAAogLYJ41fAjgZSfnLvzcSNbBxk1iihwN4JKBN8P7gxRdI4qBEVYSU0wyqy_2AZI364BUAFY7ydgAWoCQUlyHhwRyI4HqwSd-ku5BBYblelHGOmqSAGluZCBDgMAY13Ip2Q/?operator=EXIM&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta,analipsi/lyttos-mare-13/plf1N0qASCcaxanH9hCbRKAAogLYJ41fAjgZSfnLvzcSNbBxk1iihwN4JKBN8P7gxRdI4qBEVYSU0wit6_2AZI364BUAFY7SdgAWoCQUlyHhwRyI4HqwSd-ku5BBYblelHGOmqSAGluZCBDgMAY_U87z8/?operator=EXIM&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 1152,
     "operator": "Exim Tours",
@@ -4446,7 +4565,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/5591/6e7512a3f7cc225a845671aa6a720e323e6e17bc5dbd7767407ecbcd8fafa6c7.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/5591/40b6efda4915b6d35a34c1713fa596f351ecc06024e373b22e0a9b68de8d1a05.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kalathos/atrium-palace-kalathos/piwXI_u6zkyj91cHDDgejhAAogqTCPdvJAi8XyQV3royypgQAAAABUywQAassEAAcAEgAqBFdFWlkwyqy_2AZI4LIBUEFYnyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFwYWABLtAxHjJ0DKVUyLlQFPAEvcMFAAG9qFAR3yyQ8gFg2HhsIJARJjAQxjAQILxolSxg/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kalathos/atrium-palace-kalathos/piwXI_u6zkyj91cHDDgejhAAogqTCPdvJAi8XyQV3royypgQAAAABUywQAassEAAcAEgAqBFdFWlkwit6_2AZI4LIBUEFYnShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFwYWABLtAxHjJ0DKVUyLlQFPAEvcMFAAG9qFAR3yyQ8gFg2HhsIJARJjAQxjAQILDOKemA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.8,
     "ta_reviews": 7223,
     "operator": "Coral Travel",
@@ -4479,7 +4598,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10778/209a645aca4344f076cd0f92a541da39fe10552d79a17933bd7768f6e4c05498.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/10778/e280ba8c2dd8a1b5aaba13fea0a71af54d6d537c9bc9685e489af8f1ce3d505c.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,gouvia/ionian-park-gouvia/po3wpUO48_jI6BP3CxcMOkAAogHvpro4WU4145CnYDVl-9acm0hqsCOzi187LRldrpaT4qBEVDQ1gwyqy_2AZI97MBUAFYtyhgAmoCQUlyIBwRmlSrBPflGbkEHxiZrDUbkINCAbHgosICAhJjAQBjZXxA_Q/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,gouvia/ionian-park-gouvia/po3wpUO48_jI6BP3CxcMOkAAogHvpro4WU4145CnYDVl-9acm0hqsCOzi187LRldrpaT4qBEVDQ1gwit6_2AZI97MBUAFYtShgAmoCQUlyIBwRmlSrBPflGbkEHxiZrDUbkINCAbHgosICAhJjAQBjrwqvzg/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": 4.2,
     "ta_reviews": 1041,
     "operator": "Ecco Holiday",
@@ -4512,7 +4631,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERRINE/3fb2efbfb7d5be31a5fe463b0d37f83ec0abb8d4e08447386ecee80d24f6c892.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/HERRINE/2e4cd638539de10ad02352cefba64d600e924729064febeac038c409ecf98a9b.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,kokkini-hani/mitsis-rinela-beach-resort-spa/pG1dQ6_fT4r7eiRYi0AhGGAAog8tTL5FnxQkZ7T1uo30AqIkH9PWCLurantnmcCPY705gqBEdSQ1Mwyqy_2AZIubQBUEFYhyhgA2oDMDY1agMwOTRyPp0BjwEVBxcAWAhWAlwCQMgGU8ipAVIAXvhSW6sfS8IkYQABsMCbASC4lbcIDQBRupfdjY0BARJjAQJjAQIL2KI8eA/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,kreta-wschodnia,kokkini-hani/mitsis-rinela-beach-resort-spa/pG1dQ6_fT4r7eiRYi0AhGGAAog8tTL5FnxQkZ7T1uo30AqIkH9PWCLurantnmcCPY705gqBEdSQ1Mwit6_2AZIubQBUEFYhShgA2oDMDY1agMwOTRyPp0BjwEVBxcAWAhWAlwCQMgGU8ipAVIAXvhSW6sfS8IkYQABsMCbASC4lbcIDQBRupfdjY0BARJjAQJjAQIL07BnmA/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 7149,
     "operator": "Grecos Holiday",
@@ -4545,7 +4664,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/5543/6233c80b3fa08b3c48f34b468e1c45c21ac41260548081e65aec265f1c0afe7b.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/ECCX/IMG/5543/70a003eec5b6ce44b445ae1bee7759e811206db88235cc980647dcaa7a53d122.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,gouvia/louis-corcyra-beach/pnt6deItWpjpJFQjue11kEAAogWnX0WF2M3srm4granAh3PMm0hqsCOzi187LRldrpaT4qBEVDQ1gwyqy_2AZIhrUBUAFYtyhgAmoCQUlyIBwRpyurBOqOGrkEHxit_S8bre5BAdDI2pcCAgBjAQIMXRoVEg/?operator=ECCX&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,gouvia/louis-corcyra-beach/pnt6deItWpjpJFQjue11kEAAogWnX0WF2M3srm4granAh3PMm0hqsCOzi187LRldrpaT4qBEVDQ1gwit6_2AZIhrUBUAFYtShgAmoCQUlyIBwRpyurBOqOGrkEHxit_S8bre5BAdDI2pcCAgBjAQIMGTUrMg/?operator=ECCX&adults=2&children=2020-08-12",
     "ta_rating": null,
     "ta_reviews": null,
     "operator": "Ecco Holiday",
@@ -4578,7 +4697,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOALIL/d0ed92db59e6d6bfa3d15a1f700132eca9738c80dc83ddc47102761453a2ec1a.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/GRCS/IMG/RHOALIL/e87b2470cf2175e1ea9a44ae93db5742e7a3d1e747a2b9dcb4b5e22954c9b746.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/mitsis-alila-resort-spa/pxdnoMR3ybV0vObxNXKi_YAAogj-fCKhdAKyqk1FahUlIeSB_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwyqy_2AZIrLcBUEFY1ydgA3I_FQcXAFgIVgJcAh2EAg8dQKcEW6-XAV6RZVKRE1MAYdwwSwAB6YWWAQ39z7wIIABR_9GT7d4BARJjAQJjAQILkTS-MQ/?operator=GRCS&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,faliraki/mitsis-alila-resort-spa/pxdnoMR3ybV0vObxNXKi_YAAogj-fCKhdAKyqk1FahUlIeSB_GeumyeXNTrFXjda0bUIUqBEdSQ1Mwit6_2AZIrLcBUEFY1SdgA3I_FQcXAFgIVgJcAh2EAg8dQKcEW6-XAV6RZVKRE1MAYdwwSwAB6YWWAQ39z7wIIABR_9GT7d4BARJjAQJjAQILy2gjow/?operator=GRCS&adults=2&children=2020-08-12",
     "ta_rating": 4.7,
     "ta_reviews": 4798,
     "operator": "Grecos Holiday",
@@ -4611,7 +4730,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6824/25a785439681458d1f99c0abbfb3e11a2667398c58ad7de2572342df397cc3ca.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6824/00a5224f55b72a7606d8cd00d841533dfb8bbfc7d7d146ec0281869a3787e8ff.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-ioannis-peristeron/marbella-beach/pAZpzJNVdoiCn116_Tpj5PAAog7iXRdsR_84JXsXffaDk6aQAAAADwzgQACM8EAAcAJAAqBFdFWlkwyqy_2AZIrbcBUEFY7ydgA2oKU21hcnR3aW5nc2oEMDAwMGoEMDAwMGoEMDAwMGoEMDAwMHJAngGTAZQBlQGYAR8AHAECABYEFwIS7QMRtDFM0khPAECnA0vnxQFQAB3o1hAgGBumhUgNwfn5CAESYwENYwECDG1Le1A/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,korfu,agios-ioannis-peristeron/marbella-beach/pAZpzJNVdoiCn116_Tpj5PAAog7iXRdsR_84JXsXffaDk6aQAAAADwzgQACM8EAAcAJAAqBFdFWlkwit6_2AZIrbcBUEFY7SdgA2oKU21hcnR3aW5nc2oEMDAwMGoEMDAwMGoEMDAwMGoEMDAwMHJAngGTAZQBlQGYAR8AHAECABYEFwIS7QMRtDFM0khPAECnA0vnxQFQAB3o1hAgGBumhUgNwfn5CAESYwENYwECDAtH78s/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.5,
     "ta_reviews": 4511,
     "operator": "Coral Travel",
@@ -4644,7 +4763,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVPR/IMG/11051/1878096f4b83500b71f171dbce74ce65d4ff97b56519b3ccf6f1a2a4ac8477bb.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/BVPR/IMG/11051/bf225ab26f85ffe2fc968cfe65788845d9d878200d2327fdd8aeaec92d803f41.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/gennadi-grand-resort/pCISJG5SX2eW5K8zYboX-TAAog4qEKLi3BjiWbgFBUVXPshnnvICoJCK2osRnxpvTthOoqBEJWUFIwyqy_2AZI6bkBUAFY_yhgAmoNQWxsIGluY2x1c2l2ZXIgHBGrVhutmQYYlK8PuQT-vRarBBoBraj29wECEmMBAgvRQY36/?operator=BVPR&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,kiotari/gennadi-grand-resort/pCISJG5SX2eW5K8zYboX-TAAog4qEKLi3BjiWbgFBUVXPshnnvICoJCK2osRnxpvTthOoqBEJWUFIwit6_2AZI6bkBUAFY_ShgAmoNQWxsIGluY2x1c2l2ZXIgHBGrVhutmQYYlK8PuQT-vRarBBoBraj29wECEmMBAgt-gV1r/?operator=BVPR&adults=2&children=2020-08-12",
     "ta_rating": 4.6,
     "ta_reviews": 1228,
     "operator": "Prima Holiday",
@@ -4677,7 +4796,7 @@
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6842/4e46377bc6b8f976078bdad5e44a0e0293c9d6bd52203c03ba3c8a888485221c.webp@webp",
       "https://cdn-1.fly.pl/_/rs:fit:1280:720/plain/WEZY/IMG/6842/92755cf7c4bf8120544f68766272f0a27c7337c42bb06ec577cb88b5deb7f78e.webp@webp"
     ],
-    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lardos/lindian-village/pYAXsWj0KQ5anLtu4P9bQCAAogIVlYNoqkI7dtG_g2yRa-mgAAAABUywQAassEAAcAEgAqBFdFWlkwyqy_2AZImr8BUEFYnyhgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgAXBhLtAxHGMUDnS0yLlQFPAEvcMFAAHczPECAWG4KTbw2F89IIARJjAQxjAQILpnSF5Q/?operator=WEZY&adults=2&children=2020-08-12",
+    "offer_url": "https://fly.pl/wycieczka/grecja,rodos,lardos/lindian-village/pYAXsWj0KQ5anLtu4P9bQCAAogIVlYNoqkI7dtG_g2yRa-mgAAAABUywQAassEAAcAEgAqBFdFWlkwit6_2AZImr8BUEFYnShgA2oJRW50ZXIgQWlyagQwMDAwagQwMDAwagQwMDAwagQwMDAwckCeAZMBlAGVAZgBHwAcAQIAFgAXBhLtAxHGMUDnS0yLlQFPAEvcMFAAHczPECAWG4KTbw2F89IIARJjAQxjAQIL64AkpA/?operator=WEZY&adults=2&children=2020-08-12",
     "ta_rating": 4.1,
     "ta_reviews": 446,
     "operator": "Coral Travel",
