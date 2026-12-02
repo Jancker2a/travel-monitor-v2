@@ -715,11 +715,17 @@ class LiveScraperService:
                         filtered = party_matched
                     hist_map[cand_hid] = filtered[:35]
 
-                # Also query normalized_price_snapshots for all candidate and alias IDs only when raw history is sparse
+                # Also query normalized_price_snapshots for candidate/alias IDs (capped at latest 30 per hotel)
                 norm_sql = f"""
+                    WITH ranked_norm AS (
+                        SELECT hotel_id, recorded_at, normalized_price_1p_8n, pure_hotel_night_rate,
+                               ROW_NUMBER() OVER (PARTITION BY hotel_id ORDER BY recorded_at DESC) as rn
+                        FROM normalized_price_snapshots
+                        WHERE hotel_id IN ({placeholders})
+                    )
                     SELECT hotel_id, recorded_at, normalized_price_1p_8n, pure_hotel_night_rate
-                    FROM normalized_price_snapshots
-                    WHERE hotel_id IN ({placeholders})
+                    FROM ranked_norm
+                    WHERE rn <= 30
                     ORDER BY recorded_at DESC
                 """
                 n_res = await db.execute(text(norm_sql), h_params)

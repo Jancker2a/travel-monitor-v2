@@ -1,8 +1,8 @@
-name: Hourly Travel Monitor & Crawler
+name: Hourly Travel Monitor & Crawler (Manual Fallback)
 
+# Automated 2-hourly monitoring now runs inside Railway over postgres.railway.internal
+# (`InternalCronService`) to eliminate public PostgreSQL egress charges.
 "on":
-  schedule:
-    - cron: "17 */2 * * *"
   workflow_dispatch:
     inputs:
       crawler_max_offers:

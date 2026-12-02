@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 import httpx
-from sqlalchemy import select
+from sqlalchemy import select, func, text
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm.attributes import flag_modified
 
@@ -424,41 +424,96 @@ class HotelGalleryService:
         """
         Finds active DB hotels (present in `offer_cohorts`) missing multi-photo galleries
         and enriches up to `limit` hotels per run. Safe for hourly cron execution.
+        Uses grouped distinct hotel lookup without pulling `Hotel.specs` blobs per cohort row.
         """
+        import json as _json
         from app.models.cohort import OfferCohort
         from app.services.hotel_knowledge_service import HotelKnowledgeService
 
         HotelKnowledgeService.load_kb(load_specs=False, load_rep=False, load_galleries=True, load_images=False)
 
+        # 1. Lightweight grouped lookup (1 row per hotel, NO Hotel.specs/reputation JSON blobs)
         stmt = (
-            select(Hotel.hotel_id, Hotel.display_name, Hotel.main_image_url, Hotel.specs, OfferCohort.offer_url)
+            select(
+                Hotel.hotel_id,
+                Hotel.display_name,
+                Hotel.main_image_url,
+                func.min(OfferCohort.offer_url).label("offer_url"),
+            )
             .join(OfferCohort, OfferCohort.hotel_id == Hotel.hotel_id)
             .where(OfferCohort.offer_url.isnot(None))
             .where(OfferCohort.offer_url.ilike("%fly.pl/wycieczka/%"))
+            .group_by(Hotel.hotel_id, Hotel.display_name, Hotel.main_image_url)
         )
         rows = (await db.execute(stmt)).fetchall()
 
-        candidate_urls: Dict[str, str] = {}
-        for hid, disp_name, main_img, specs, url in rows:
-            if hid in candidate_urls:
-                continue
-            specs_d = specs if isinstance(specs, dict) else {}
-            if specs_d.get("gallery_checked_at"):
-                try:
-                    dt = datetime.fromisoformat(str(specs_d["gallery_checked_at"]).replace("Z", "+00:00"))
-                    if dt.tzinfo is None:
-                        dt = dt.replace(tzinfo=timezone.utc)
-                    if (datetime.now(timezone.utc) - dt) < timedelta(days=GALLERY_RECHECK_DAYS):
-                        continue
-                except Exception:
-                    pass
-            existing_raw = list(specs_d.get("gallery_photos") or [])
-            if not existing_raw and isinstance(specs_d.get("passport"), dict):
-                existing_raw = list(specs_d["passport"].get("gallery_photos") or [])
+        kb_miss_rows: List[Tuple[str, str, Optional[str], str, List[str]]] = []
+        for hid, disp_name, main_img, url in rows:
             kb_gal = HotelKnowledgeService._match_entry(
                 disp_name, HotelKnowledgeService._galleries_cache or {}
             )
-            known = normalize_gallery_urls(existing_raw + list(kb_gal or []), primary_url=main_img)
+            kb_known = normalize_gallery_urls(list(kb_gal or []), primary_url=main_img)
+            if len(kb_known) >= 2:
+                continue
+            kb_miss_rows.append((hid, disp_name, main_img, url, list(kb_gal or [])))
+
+        if not kb_miss_rows:
+            return {"checked": 0, "enriched": 0, "photos_added": 0}
+
+        # 2. Check persisted gallery fields only for KB-miss hotels (avoid downloading full specs JSON)
+        bind = db.bind or db.get_bind()
+        dialect_name = str(getattr(getattr(bind, "dialect", None), "name", "")).lower()
+        is_pg = "postgresql" in dialect_name
+
+        specs_meta: Dict[str, Tuple[Optional[str], List[str]]] = {}
+        miss_ids = [r[0] for r in kb_miss_rows]
+        batch_size = 200
+        for i in range(0, len(miss_ids), batch_size):
+            batch_ids = miss_ids[i : i + batch_size]
+            if is_pg:
+                meta_stmt = select(
+                    Hotel.hotel_id,
+                    text("hotels.specs->>'gallery_checked_at'"),
+                    text("hotels.specs->>'gallery_photos'"),
+                    text("hotels.specs->'passport'->>'gallery_photos'"),
+                ).where(Hotel.hotel_id.in_(batch_ids))
+                for m_hid, checked_at_raw, gal_raw, pass_gal_raw in (await db.execute(meta_stmt)).fetchall():
+                    combined_raw: List[str] = []
+                    for raw_json in (gal_raw, pass_gal_raw):
+                        if raw_json:
+                            try:
+                                parsed = _json.loads(raw_json)
+                                if isinstance(parsed, list):
+                                    combined_raw.extend(parsed)
+                            except Exception:
+                                pass
+                    specs_meta[m_hid] = (checked_at_raw, combined_raw)
+            else:
+                meta_stmt = select(Hotel.hotel_id, Hotel.specs).where(Hotel.hotel_id.in_(batch_ids))
+                for m_hid, specs in (await db.execute(meta_stmt)).fetchall():
+                    specs_d = specs if isinstance(specs, dict) else {}
+                    existing_raw = list(specs_d.get("gallery_photos") or [])
+                    if not existing_raw and isinstance(specs_d.get("passport"), dict):
+                        existing_raw = list(specs_d["passport"].get("gallery_photos") or [])
+                    specs_meta[m_hid] = (
+                        str(specs_d["gallery_checked_at"]) if specs_d.get("gallery_checked_at") else None,
+                        existing_raw,
+                    )
+
+        candidate_urls: Dict[str, str] = {}
+        now_utc = datetime.now(timezone.utc)
+        for hid, disp_name, main_img, url, kb_gal in kb_miss_rows:
+            checked_at_raw, existing_raw = specs_meta.get(hid, (None, []))
+            if checked_at_raw:
+                try:
+                    dt = datetime.fromisoformat(str(checked_at_raw).replace("Z", "+00:00"))
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if (now_utc - dt) < timedelta(days=GALLERY_RECHECK_DAYS):
+                        continue
+                except Exception:
+                    pass
+            known = normalize_gallery_urls(list(existing_raw) + kb_gal, primary_url=main_img)
             if len(known) < 2:
                 candidate_urls[hid] = url
                 if len(candidate_urls) >= limit:

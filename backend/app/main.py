@@ -231,17 +231,21 @@ async def lifespan(app: FastAPI):
         logger.info("Starting background scheduler...")
         await scheduler.start()
 
-    gh_dispatch_task = None
-    if (settings.GH_DISPATCH_TOKEN or "").strip() and not os.environ.get("PYTEST_CURRENT_TEST"):
-        from app.services.github_dispatch_service import GitHubDispatchService
-        gh_dispatch_task = asyncio.create_task(GitHubDispatchService.run_dispatch_loop())
+    cron_tasks = []
+    if not os.environ.get("PYTEST_CURRENT_TEST"):
+        if settings.ENABLE_INTERNAL_MONITORING_CRON and settings.is_production:
+            from app.services.internal_cron_service import InternalCronService
+            cron_tasks.append(asyncio.create_task(InternalCronService.run_loop()))
+        elif settings.ENABLE_GITHUB_DISPATCH_CRON and (settings.GH_DISPATCH_TOKEN or "").strip():
+            from app.services.github_dispatch_service import GitHubDispatchService
+            cron_tasks.append(asyncio.create_task(GitHubDispatchService.run_dispatch_loop()))
 
     yield
 
-    if gh_dispatch_task is not None:
-        gh_dispatch_task.cancel()
+    for task in cron_tasks:
+        task.cancel()
         try:
-            await gh_dispatch_task
+            await task
         except asyncio.CancelledError:
             pass
 
@@ -821,6 +825,28 @@ async def _run_precomputed_cache_refresh_bg() -> None:
         logger.warning(f"⚠️ Background showcase cache refresh failed: {exc}")
 
 
+def _authorize_admin_or_cron(
+    x_cron_secret: Optional[str],
+    current_user: Optional[User],
+) -> None:
+    import hmac
+
+    is_admin = bool(current_user and getattr(current_user, "role", "").upper() == "ADMIN")
+    expected = (settings.CRON_REFRESH_SECRET or "").strip()
+    is_cron = bool(expected and x_cron_secret and hmac.compare_digest(x_cron_secret.strip(), expected))
+    if not (is_admin or is_cron):
+        raise HTTPException(status_code=401, detail="Unauthorized cron/cache request.")
+
+
+async def _run_internal_monitoring_cron_bg() -> None:
+    try:
+        from app.services.internal_cron_service import InternalCronService
+        res = await InternalCronService.run_full_cycle()
+        logger.info(f"✅ On-demand internal cron finished: {res}")
+    except Exception as exc:
+        logger.error(f"⚠️ Background internal cron failed: {exc}", exc_info=True)
+
+
 @app.post("/api/v2/monitors/refresh-cache")
 async def refresh_precomputed_showcase_cache(
     x_cron_secret: Optional[str] = Header(default=None, alias="X-Cron-Secret"),
@@ -831,16 +857,26 @@ async def refresh_precomputed_showcase_cache(
     Authorized via ADMIN JWT or X-Cron-Secret header.
     """
     import asyncio
-    import hmac
 
-    is_admin = bool(current_user and getattr(current_user, "role", "").upper() == "ADMIN")
-    expected = (settings.CRON_REFRESH_SECRET or "").strip()
-    is_cron = bool(expected and x_cron_secret and hmac.compare_digest(x_cron_secret.strip(), expected))
-    if not (is_admin or is_cron):
-        raise HTTPException(status_code=401, detail="Unauthorized cache refresh request.")
-
+    _authorize_admin_or_cron(x_cron_secret, current_user)
     asyncio.create_task(_run_precomputed_cache_refresh_bg())
     return {"status": "accepted", "message": "Showcase cache refresh started inside Railway private network."}
+
+
+@app.post("/api/v2/monitors/run-cron")
+async def trigger_internal_monitoring_cron(
+    x_cron_secret: Optional[str] = Header(default=None, alias="X-Cron-Secret"),
+    current_user: Optional[User] = Depends(get_optional_current_user),
+):
+    """
+    Triggers the full monitoring + gallery backfill + cache refresh + alert cycle inside Railway
+    over the private Postgres network (0 GB public egress).
+    """
+    import asyncio
+
+    _authorize_admin_or_cron(x_cron_secret, current_user)
+    asyncio.create_task(_run_internal_monitoring_cron_bg())
+    return {"status": "accepted", "message": "Full monitoring cycle started inside Railway private network."}
 
 
 @app.post("/api/v2/filter-monitors", dependencies=[Depends(require_admin)])

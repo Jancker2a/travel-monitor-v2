@@ -71,3 +71,28 @@ async def test_refresh_cache_endpoint_auth_and_cron_secret(setup_test_db, monkey
         )
         assert r_ok.status_code == 200
         assert r_ok.json()["status"] == "accepted"
+
+
+@pytest.mark.asyncio
+async def test_run_internal_cron_endpoint_auth_and_cron_secret(setup_test_db, monkeypatch):
+    from httpx import AsyncClient, ASGITransport
+    from app.config import settings
+    from app.main import app
+
+    monkeypatch.setattr(settings, "CRON_REFRESH_SECRET", "cron-secret-test-value-2026")
+    monkeypatch.setattr("app.main._run_internal_monitoring_cron_bg", lambda: _noop_async())
+
+    async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
+        r_unauth = await client.post("/api/v2/monitors/run-cron")
+        assert r_unauth.status_code == 401
+
+        r_bad = await client.post("/api/v2/monitors/run-cron", headers={"X-Cron-Secret": "wrong"})
+        assert r_bad.status_code == 401
+
+        r_ok = await client.post(
+            "/api/v2/monitors/run-cron",
+            headers={"X-Cron-Secret": "cron-secret-test-value-2026"},
+        )
+        assert r_ok.status_code == 200
+        assert r_ok.json()["status"] == "accepted"
+

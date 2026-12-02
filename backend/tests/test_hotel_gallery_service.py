@@ -162,3 +162,86 @@ def test_knowledge_service_skips_heavy_kb_when_db_json_supplied(monkeypatch):
     assert dossier["beach_line"] == 1
     assert HotelKnowledgeService._specs_cache is None
     assert HotelKnowledgeService._rep_cache is None
+
+
+@pytest.mark.asyncio
+async def test_backfill_active_hotels_grouped_skips_checked_and_enriches_missing(setup_test_db, monkeypatch):
+    from datetime import datetime, timezone
+    from app.models.cohort import OfferCohort
+    from app.services.hotel_gallery_service import HotelGalleryService
+
+    monkeypatch.setattr(HotelKnowledgeService, "load_kb", classmethod(lambda cls, **kw: None))
+    monkeypatch.setattr(HotelKnowledgeService, "_galleries_cache", {})
+
+    captured_urls = {}
+
+    async def fake_enrich(cls, db, url_map, **kw):
+        captured_urls.update(url_map)
+        return {"checked": len(url_map), "enriched": len(url_map), "photos_added": 2 * len(url_map)}
+
+    monkeypatch.setattr(HotelGalleryService, "enrich_hotels_from_urls", classmethod(fake_enrich))
+
+    async with setup_test_db() as db:
+        dep = date.today() + timedelta(days=10)
+        h_checked = Hotel(
+            hotel_id="checked-hotel",
+            display_name="Checked Resort",
+            country="Египет",
+            stars=5,
+            specs={"gallery_checked_at": datetime.now(timezone.utc).isoformat()},
+        )
+        h_missing = Hotel(
+            hotel_id="missing-hotel",
+            display_name="Missing Gallery Resort",
+            country="Египет",
+            stars=4,
+            specs={"beach_line": 1},
+        )
+        db.add_all([h_checked, h_missing])
+        db.add_all([
+            OfferCohort(
+                cohort_hash="ch_1",
+                filter_id="egypt_7_10",
+                hotel_id="checked-hotel",
+                destination_code="egypt",
+                checkin_date=dep,
+                duration_nights=7,
+                airport_code="WAW",
+                board_basis="All Inclusive",
+                adults=2,
+                children=1,
+                offer_url="https://fly.pl/wycieczka/checked-1",
+            ),
+            OfferCohort(
+                cohort_hash="ch_2",
+                filter_id="egypt_7_10",
+                hotel_id="missing-hotel",
+                destination_code="egypt",
+                checkin_date=dep,
+                duration_nights=7,
+                airport_code="WAW",
+                board_basis="All Inclusive",
+                adults=2,
+                children=1,
+                offer_url="https://fly.pl/wycieczka/missing-1",
+            ),
+            OfferCohort(
+                cohort_hash="ch_3",
+                filter_id="egypt_7_10",
+                hotel_id="missing-hotel",
+                destination_code="egypt",
+                checkin_date=dep + timedelta(days=1),
+                duration_nights=7,
+                airport_code="KTW",
+                board_basis="All Inclusive",
+                adults=2,
+                children=1,
+                offer_url="https://fly.pl/wycieczka/missing-2",
+            ),
+        ])
+        await db.commit()
+
+        stats = await HotelGalleryService.backfill_active_hotels(db, limit=10, concurrency=2)
+        assert stats["checked"] == 1
+        assert list(captured_urls.keys()) == ["missing-hotel"]
+

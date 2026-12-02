@@ -35,10 +35,12 @@ class Settings(BaseSettings):
     GH_DISPATCH_INTERVAL_HOURS: int = 2
     CRON_REFRESH_SECRET: Optional[str] = None
 
-    # Live Crawler settings
+    # Live Crawler & Zero-Egress Internal Cron settings
     SCRAPER_TIMEOUT_SECONDS: float = 12.0
     CACHE_SEARCH_TTL_SECONDS: int = 7200  # 2 hours
-    ENABLE_BACKGROUND_SCHEDULER: bool = False  # Disabled on web servers; scraping is handled by GitHub Actions cron
+    ENABLE_BACKGROUND_SCHEDULER: bool = False  # Legacy hourly loop; superseded by 2h InternalCronService
+    ENABLE_INTERNAL_MONITORING_CRON: bool = True  # Runs inside Railway over postgres.railway.internal (0 GB egress)
+    ENABLE_GITHUB_DISPATCH_CRON: bool = False  # Disabled by default to prevent public Postgres proxy egress
 
     @property
     def is_production(self) -> bool:
