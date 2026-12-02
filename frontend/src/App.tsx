@@ -598,10 +598,10 @@ export const App: React.FC = () => {
       setFilterType(fType);
       if (catResp.hotels && catResp.hotels.length > 0) {
         setResults(catResp.hotels.map((h) => catalogCardToSearchItem(h, preset, fType)));
-        // DB stores first ~150 cheapest offers (pages 1-2); allow loading page 3+ live from Fly.pl
-        setSearchPage(2);
-        setTotalFound(0);
-        setHasMore(catResp.hotels.length >= 100);
+        // Monitored dashboards load the full DB catalog up to priceTo; no live Fly.pl pagination needed
+        setSearchPage(1);
+        setTotalFound(catResp.hotels.length);
+        setHasMore(false);
         return;
       }
       const resp = await searchTours(effReq);
@@ -1033,9 +1033,10 @@ export const App: React.FC = () => {
     setSortField(field);
     setSortAsc(nextAsc);
 
-    // When sorting by price descending, query Fly.pl globally with order_by=priceDesc
-    // so the user gets the actual most expensive hotels, not just the top of the cheapest slice.
-    if (field === "price" && !nextAsc && lastSearchReq && (activeTab === "search" || activeTab === "filter")) {
+    // In interactive search mode only, query Fly.pl globally with order_by=priceDesc
+    // so the user gets the actual most expensive hotels, not just the top of the current page.
+    // Monitored filter dashboards already have the full DB catalog and sort client-side.
+    if (field === "price" && !nextAsc && lastSearchReq && activeTab === "search") {
       const descReq: SearchRequest = {
         ...lastSearchReq,
         order_by: "priceDesc",
