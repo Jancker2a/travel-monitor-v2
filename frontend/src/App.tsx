@@ -551,12 +551,27 @@ export const App: React.FC = () => {
 
   const filterRequestIdRef = useRef<number>(0);
 
+  const buildEffectiveSearchReq = (preset: any): SearchRequest => {
+    if (!preset?.isRolling) return preset.searchReq;
+    const now = new Date();
+    const offset = preset.rollingOffsetDays ?? 0;
+    const win = preset.rollingWindowDays ?? 20;
+    const dMin = new Date(now.getTime() + offset * 86400000).toISOString().slice(0, 10);
+    const dMax = new Date(now.getTime() + (offset + win) * 86400000).toISOString().slice(0, 10);
+    return {
+      ...preset.searchReq,
+      dates: { start_date_min: dMin, start_date_max: dMax },
+    };
+  };
+
   const loadFilterResults = async (filterId: string) => {
     const reqId = ++filterRequestIdRef.current;
     setIsLoading(true);
     setResults([]);
     try {
       const preset = FILTER_PRESETS[filterId] || FILTER_PRESETS["turkey_7_10_days"];
+      const effReq = buildEffectiveSearchReq(preset);
+      setLastSearchReq(effReq);
       const catResp = await getFilterHotelsCatalog(filterId, {
         maxPrice: 0, // Retrieve full catalog from backend; client controls comfortable ceiling and full view
       });
@@ -577,21 +592,33 @@ export const App: React.FC = () => {
       setFilterType(fType);
       if (catResp.hotels && catResp.hotels.length > 0) {
         setResults(catResp.hotels.map((h) => catalogCardToSearchItem(h, preset, fType)));
+        // DB stores first ~150 cheapest offers (pages 1-2); allow loading page 3+ live from Fly.pl
+        setSearchPage(2);
+        setTotalFound(0);
+        setHasMore(catResp.hotels.length >= 100);
         return;
       }
-      const resp = await searchTours(preset.searchReq);
+      const resp = await searchTours(effReq);
       if (filterRequestIdRef.current !== reqId) return;
       setDashboardLastUpdated(new Date().toISOString());
       setResults(resp.results);
+      setTotalFound(resp.total_found || resp.results.length);
+      setSearchPage(resp.page || 1);
+      setHasMore(Boolean(resp.has_more));
     } catch (err: any) {
       if (filterRequestIdRef.current !== reqId) return;
       console.warn("Catalog fetch failed, falling back to search:", err);
       try {
         const preset = FILTER_PRESETS[filterId] || FILTER_PRESETS["turkey_7_10_days"];
-        const resp = await searchTours(preset.searchReq);
+        const effReq = buildEffectiveSearchReq(preset);
+        setLastSearchReq(effReq);
+        const resp = await searchTours(effReq);
         if (filterRequestIdRef.current !== reqId) return;
         setDashboardLastUpdated(new Date().toISOString());
         setResults(resp.results);
+        setTotalFound(resp.total_found || resp.results.length);
+        setSearchPage(resp.page || 1);
+        setHasMore(Boolean(resp.has_more));
       } catch (e) {
         console.error("Filter search error:", e);
       }
@@ -1668,8 +1695,10 @@ export const App: React.FC = () => {
               </div>
             )}
 
-            {/* Load More Button for Interactive Search */}
-            {activeTab === "search" && (hasMore || (totalFound > 0 && results.length < totalFound)) && (
+            {/* Load More Button for Interactive Search and Filter Dashboards */}
+            {(activeTab === "search" || activeTab === "filter") &&
+              viewMode !== "arbitrage" &&
+              (hasMore || (totalFound > 0 && results.length < totalFound)) && (
               <div className="flex flex-col items-center justify-center py-6 gap-2">
                 <button
                   type="button"
@@ -1686,13 +1715,15 @@ export const App: React.FC = () => {
                     <>
                       <span>🔄 Загрузить ещё предложения</span>
                       <span className="bg-blue-700 px-2.5 py-0.5 rounded-full text-xs font-black">
-                        +{Math.min(100, Math.max(1, totalFound - results.length))}
+                        +{totalFound > results.length ? Math.min(100, totalFound - results.length) : 100}
                       </span>
                     </>
                   )}
                 </button>
                 <span className="text-xs text-slate-500 font-medium">
-                  Показано {results.length} из {totalFound} найденных отелей
+                  {totalFound > 0
+                    ? `Показано ${results.length} из ${totalFound} найденных отелей`
+                    : `Показано ${results.length} отелей • можно подгрузить следующие с Fly.pl`}
                 </span>
               </div>
             )}
