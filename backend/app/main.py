@@ -145,6 +145,24 @@ async def _async_background_db_maintenance():
                    OR email LIKE '%@test.com'
                    OR email LIKE '%@example.com';
             """))
+            # Purge isolated 2026-12-02T11:xxZ live-UI priceDesc pollution from lastminute_egypt_0_4 timeline
+            if "postgresql" in str(engine.dialect.name).lower():
+                del_res = await conn.execute(text("""
+                    DELETE FROM price_snapshots
+                    WHERE filter_id IN ('lastminute_egypt_0_4', 'filter_lastminute_egypt_0_4')
+                      AND (
+                          (recorded_at >= TIMESTAMPTZ '2026-12-02T11:00:00Z' AND recorded_at < TIMESTAMPTZ '2026-12-02T12:00:00Z')
+                          OR total_price_pln > 18000
+                      );
+                """))
+                if del_res.rowcount:
+                    await conn.execute(text("""
+                        DELETE FROM precomputed_cache
+                        WHERE cache_key LIKE 'timeline:lastminute_egypt_0_4%'
+                           OR cache_key LIKE 'catalog:lastminute_egypt_0_4%';
+                    """))
+                    logger.info(f"🧹 Purged {del_res.rowcount} live-UI spike snapshots from lastminute_egypt_0_4.")
+
             logger.info("✅ Canonical geo consistency, cohort party integrity & admin ownership verified.")
     except Exception as geo_err:
         logger.warning(f"Note on background geo sanitization: {geo_err}")

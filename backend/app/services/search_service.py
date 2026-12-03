@@ -65,7 +65,15 @@ class SearchService:
             total_remote_count = len(raw_offers)
 
         if raw_offers:
-            live_items = await LiveScraperService.process_and_persist_offers(db, req, raw_offers)
+            # Never persist partial interactive UI slices (priceDesc, page>1, force_live_refresh)
+            # under a canonical filter_id, or they will distort the filter's Top-10 timeline.
+            is_partial_ui_slice = bool(
+                req.force_live_refresh
+                or (req.page or 1) > 1
+                or (req.order_by and "desc" in req.order_by.lower())
+            )
+            persist_req = req.model_copy(update={"filter_id": None}) if is_partial_ui_slice else req
+            live_items = await LiveScraperService.process_and_persist_offers(db, persist_req, raw_offers)
             # Deduplicate by hotel_id
             best_by_hotel: Dict[str, SearchHotelItem] = {}
             for item in live_items:
