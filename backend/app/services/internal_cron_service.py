@@ -256,6 +256,9 @@ class InternalCronService:
             logger.info(f"🏁 [TRAVEL MONITOR 2.0] Monitoring Cron Completed in {duration:.1f}s")
             logger.info("==================================================================")
 
+            from app.services.memory_manager import release_heavy_runtime_memory
+            release_heavy_runtime_memory(clear_showcase=True, clear_kb=True, clear_aliases=True)
+
             if monitor_results and monitor_success_count == 0:
                 from app.services.telegram_service import TelegramService
 

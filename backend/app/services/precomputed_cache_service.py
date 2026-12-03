@@ -117,22 +117,15 @@ class PrecomputedCacheService:
         filter_ids: Optional[List[str]] = None,
     ) -> Dict[str, Any]:
         """Recomputes and persists showcase caches for all canonical filters."""
-        from app.services.analytics_service import (
-            AnalyticsService,
-            _FILTER_ANALYTICS_CACHE,
-            _FILTER_DEPARTURES_CACHE,
-        )
+        from app.services.analytics_service import AnalyticsService
         from app.services.canonical_filters import CANONICAL_FILTERS
-        from app.services.catalog_service import CatalogService, _CATALOG_CACHE
-        from app.services.oracle_service import OracleService, _ORACLE_CACHE
-        from app.services.timeline_service import TimelineService, _TIMELINE_CACHE
+        from app.services.catalog_service import CatalogService
+        from app.services.memory_manager import clear_showcase_caches, release_heavy_runtime_memory
+        from app.services.oracle_service import OracleService
+        from app.services.timeline_service import TimelineService
 
         target_ids = list(filter_ids) if filter_ids is not None else list(CANONICAL_FILTERS.keys())
-        _CATALOG_CACHE.clear()
-        _FILTER_ANALYTICS_CACHE.clear()
-        _FILTER_DEPARTURES_CACHE.clear()
-        _TIMELINE_CACHE.clear()
-        _ORACLE_CACHE.clear()
+        clear_showcase_caches()
 
         refreshed = 0
         errors: List[str] = []
@@ -147,5 +140,9 @@ class PrecomputedCacheService:
             except Exception as exc:
                 logger.warning(f"Showcase cache refresh failed for {fid}: {exc}")
                 errors.append(f"{fid}: {exc}")
+
+        # Payloads are persisted in Postgres `precomputed_cache`; drop 39-filter RAM copies + KB dicts
+        if filter_ids is None:
+            release_heavy_runtime_memory(clear_showcase=True, clear_kb=True, clear_aliases=False)
 
         return {"filters_refreshed": refreshed, "total_filters": len(target_ids), "errors": errors}

@@ -96,3 +96,23 @@ async def test_run_internal_cron_endpoint_auth_and_cron_secret(setup_test_db, mo
         assert r_ok.status_code == 200
         assert r_ok.json()["status"] == "accepted"
 
+
+def test_release_heavy_runtime_memory_clears_caches():
+    from app.services.catalog_service import _CATALOG_CACHE
+    from app.services.hotel_knowledge_service import HotelKnowledgeService
+    from app.services.memory_manager import release_heavy_runtime_memory
+    from app.services import arbitrage_service as _arb
+
+    _CATALOG_CACHE["dummy"] = (0.0, None, [], None)
+    HotelKnowledgeService._specs_cache = {"Sample": {"beach_line": 1}}
+    HotelKnowledgeService._rep_cache = {"Sample": {"pros": ["Great"]}}
+    _arb._CHECK24_KB = {"offers": [{"hotel_name": "Sample"}]}
+
+    stats = release_heavy_runtime_memory(clear_showcase=True, clear_kb=True, clear_aliases=True)
+    assert isinstance(stats, dict)
+    assert "dummy" not in _CATALOG_CACHE
+    assert HotelKnowledgeService._specs_cache is None
+    assert HotelKnowledgeService._rep_cache is None
+    assert _arb._CHECK24_KB is None
+
+

@@ -204,6 +204,8 @@ async def _async_background_db_maintenance():
             await ArbitrageService.get_arbitrage_deals(db, filter_id="turkey_7_10", country="Турция")
             await ArbitrageService.get_arbitrage_deals(db, filter_id="lastminute_egypt_0_4", country="Египет")
             logger.info("✅ Cache prewarming completed successfully.")
+            from app.services.memory_manager import release_heavy_runtime_memory
+            release_heavy_runtime_memory(clear_showcase=False, clear_kb=True, clear_aliases=True)
         except Exception as e:
             logger.warning(f"Note on cache prewarming: {e}")
 

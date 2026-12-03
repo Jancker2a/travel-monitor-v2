@@ -105,6 +105,16 @@ class HotelKnowledgeService:
                 cls._images_cache = {}
 
     @classmethod
+    def release_heavy_caches(cls) -> None:
+        """Releases multi-MB JSON knowledge caches from RAM; next call reloads lazily if needed."""
+        cls._specs_cache = None
+        cls._rep_cache = None
+        cls._galleries_cache = None
+        cls._images_cache = None
+        cls._clean_index_cache.clear()
+        cls._match_memo.clear()
+
+    @classmethod
     def _get_cache_index(cls, cache: Dict[str, Any]) -> Tuple[Dict[str, str], List[str]]:
         cid = id(cache)
         if cid in cls._clean_index_cache:

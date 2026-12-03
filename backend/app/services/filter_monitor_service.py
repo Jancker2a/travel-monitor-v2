@@ -5,6 +5,7 @@ tracks price drops, and allows users to register custom monitor presets.
 """
 import asyncio
 import logging
+import os
 import re
 from datetime import datetime, timezone, date, timedelta
 from typing import Dict, Any, List, Optional
@@ -12,6 +13,7 @@ import httpx
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy import select, desc
 
+from app.config import settings
 from app.database import AsyncSessionLocal
 from app.models.filter_monitor import FilterMonitor
 from app.models.cohort import OfferCohort
@@ -191,31 +193,18 @@ class FilterMonitorService:
             await db.commit()
 
             # Invalidate in-memory API caches so manual/live scrapes reflect immediately
-            try:
-                from app.services.catalog_service import _CATALOG_CACHE
-                from app.services.timeline_service import _TIMELINE_CACHE
-                from app.services.oracle_service import _ORACLE_CACHE
-                from app.services.arbitrage_service import _ARBITRAGE_CACHE
-                from app.services import analytics_service as _as
-                _CATALOG_CACHE.clear()
-                _TIMELINE_CACHE.clear()
-                _ORACLE_CACHE.clear()
-                _ARBITRAGE_CACHE.clear()
-                _as._TOP_DROPS_CACHE.clear()
-                _as._AIRPORT_CACHE.clear()
-                _as._TOP10_ANALYTICS_CACHE.clear()
-                _as._FILTER_ANALYTICS_CACHE.clear()
-                _as._FILTER_DEPARTURES_CACHE.clear()
-                _as._OFFERS_COUNT_CACHE = None
-                _as._MARKET_OVERVIEW_CACHE = None
-            except Exception:
-                pass
+            from app.services.memory_manager import clear_showcase_caches
+            clear_showcase_caches()
 
-            # Synchronize HTML dashboard, Plotly charts, and hotel series
-            try:
-                SiteRebuilderService.record_monitor_scrape_run(monitor.id, raw_offers, monitor.last_scraped_at)
-            except Exception as re_err:
-                logger.warning(f"Could not update site artifacts for monitor {monitor.id}: {re_err}")
+            # Only mutate static V1 HTML artifacts outside production containers (unless explicitly enabled)
+            should_rebuild_site = (not settings.is_production) or (
+                os.environ.get("RUN_SITE_REBUILD", "false").lower() in ("1", "true", "yes")
+            )
+            if should_rebuild_site:
+                try:
+                    SiteRebuilderService.record_monitor_scrape_run(monitor.id, raw_offers, monitor.last_scraped_at)
+                except Exception as re_err:
+                    logger.warning(f"Could not update site artifacts for monitor {monitor.id}: {re_err}")
 
             logger.info(f"✅ Monitor '{monitor.id}' completed: {len(saved_items)} offers saved (min: {monitor.last_min_price_pln} zł)")
             return {
